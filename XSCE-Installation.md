@@ -16,6 +16,7 @@
     * [Zims](#zims)
     * [RACHEL](#rachel)
     * [Khan Academy Lite](#khan-academy-lite)
+    * [Copy KA Lite Videos Manually](#copy-ka-lite-videos)
     * [Open Street Maps](#open-street-maps)
     * [Other Content](#other-content)
 
@@ -246,7 +247,14 @@ You can monitor the progress with Utilities->Display Job Status.
 
 Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.
 
-### Add Manually
+### Add Content Manually
+
+#### Copy KA Lite Videos
+
+If KA Lite videos have been obtained from another install or on some storage medium they can be copied directly to KA Lite without going through the admin interface.
+
+1. Copy to /library/ka-lite/content/
+1. Issue the command ``systemctl restart kalite-serve`` to restart the server
 
 #### Open Street Maps
 
@@ -256,13 +264,6 @@ OSM is part of the Internet in a Box set of content.  To include it copy the fol
 * openstreetmap to /library/knowledge/modules/openstreetmap
 
 The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10 or some other level less than 15.
-
-#### Khan Academy Lite Videos
-
-If KA Lite videos have been obtained from another install or on some storage medium they can be copied directly to KA Lite without going through the admin interface.
-
-1. Copy to /library/ka-lite/content/
-1. Issue the command ``systemctl restart kalite-serve`` to restart the server
 
 #### Other Content
 
