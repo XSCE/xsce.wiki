@@ -47,7 +47,8 @@ be files available for every platform and every configuration and the files may 
 
 Here is the complete list of the steps required. Some may already be done.
 
-   1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.  (See [link] on Networking.
+   1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
+      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
    1. Install Fedora or Centos on that hardware. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
@@ -127,7 +128,7 @@ While these images have been developed on the Intel NUC (Next Unit of Computing)
 You can create an iso file that will contain all the required rpms and other packages and will allow you to do a livecd type installation of XSCE.
 It will contain all of the steps in Do Everything from Scratch and be ready for Configuring the Server.
 
-The steps for doing this are detailed at [link].
+The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/master/installer/livecd/readme.
 
 #### How To Install XSCE on an XO to Create Your Own Image
 
