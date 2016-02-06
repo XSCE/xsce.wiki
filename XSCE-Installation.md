@@ -128,7 +128,7 @@ While these images have been developed on the Intel NUC (Next Unit of Computing)
 You can create an iso file that will contain all the required rpms and other packages and will allow you to do a livecd type installation of XSCE.
 It will contain all of the steps in Do Everything from Scratch and be ready for Configuring the Server.
 
-The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/master/installer/livecd/readme.
+The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/master/installer/livecd.
 
 #### How To Install XSCE on an XO to Create Your Own Image
 
@@ -276,4 +276,4 @@ Similarly, any such content put onto a USB stick in a directory
 * /Share
 * /PirateShare
 
-will appear under the /content URL when it is plugged into a USB port on the server.  See [link] for more details.
+will appear under the /content URL when it is plugged into a USB port on the server.  See https://github.com/XSCE/xsce/tree/master/roles/usb-lib for more details.
