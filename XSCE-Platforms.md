@@ -50,6 +50,8 @@ For large disks we recommend the following partitions:
 
 For smaller disks and sd cards we recommend not creating a separate /library partition and reducing or eliminating swap.
 
+Please note that installers for Fedora often put the remaining disk space into /home.  You will need to remove this partition and create /library.  This can be done through the graphical installer that comes with Fedora.
+
 ## Network Adapters
 
 Each of the above devices may have one or more network adapters.  These may be internal ethernet, internal or external wifi, or ethernet dongles.  The role the server is able to play in the network will depend on what adapters and connections it has.
