@@ -92,7 +92,9 @@ Detailed instructions for specific platforms follow.
 
 #### Raspberry Pi 2
 
-Images in various sizes and flavors can be downloaded from [link]
+Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/images/release6.0/rpi2/.
+
+There is also a ReadMe with instructions.
 
 The original image, which was used as a basis for the XSCE install came from:
 
