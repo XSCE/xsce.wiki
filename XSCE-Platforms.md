@@ -38,6 +38,18 @@ Virtual machines with varying configurations, especially Centos 7 and Fedora, of
 
 A number of users have successfully deployed XSCE on late model desktop and laptop computers.
 
+## Disk Partitioning
+
+For large disks we recommend the following partitions:
+
+* Use standard partitioning, not LVM.
+* /boot - 500M
+* swap - 2G
+* / - 50G
+* /library - the remainder
+
+For smaller disks and sd cards we recommend not creating a separate /library partition and reducing or eliminating swap.
+
 ## Network Adapters
 
 Each of the above devices may have one or more network adapters.  These may be internal ethernet, internal or external wifi, or ethernet dongles.  The role the server is able to play in the network will depend on what adapters and connections it has.
