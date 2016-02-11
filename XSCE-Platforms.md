@@ -3,12 +3,12 @@
 ## Operating Systems
 
 * CentOS 7 64 bit version
-* Fedora 22 and 23 (experimental) both 64 bit and 32 bit versions
+* Fedora 22 64 bit
 * Fedora 18 32 bit on XO laptops
 
 ## Hardware Platforms
 
-Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22 and 23.
+Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22.
 
 In practice, XSCE has been tested on the following platforms and configurations.
 
@@ -16,7 +16,7 @@ In practice, XSCE has been tested on the following platforms and configurations.
 
 Typically configured with 4 to 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal wifi adapter.
 
-- Tested with Centos 7.1 and Fedora 22 and 23.
+- Tested with Centos 7.2 and Fedora 22.
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
