@@ -98,7 +98,7 @@ There is also a ReadMe with instructions.
 
 The original image, which was used as a basis for the XSCE install came from:
 
-   https://drive.google.com/folderview?id=0B_SJ4cta4MaYQjA0bjQ0RkF4ZG8&usp&tid=0B_SJ4cta4MaYflA3cVdHeUZjeFZyTHFBWmVlRWtvSHhpZGpod1dlU2phTzgwbzdDY2U3amc
+   https://www.kraxel.org/repos/rpi2/images/c
 
 There is information for how to copy a downloaded image onto a SD card at::
 
@@ -114,7 +114,7 @@ The instructions for writing the image to an sd card are the same a for a Raspbe
 
 #### Intel-based NUC
 
-Centos 7 and Fedora 22 images can be downloaded from [link].
+Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/images/release6.0/nuc/.
 
 1. There are two types of images, a livecd type image that walks through install of Linux and also install the XSCE Server software.
 1. A prebuilt image that installs automatically when booted on the target machine.
