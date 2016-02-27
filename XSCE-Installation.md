@@ -94,7 +94,7 @@ Detailed instructions for specific platforms follow.
 
 #### Raspberry Pi 2
 
-Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/images/release6.0/rpi2/.
+Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/images/release-6.0/rpi2/.
 
 There is also a ReadMe with instructions.
 
@@ -116,7 +116,7 @@ The instructions for writing the image to an sd card are the same a for a Raspbe
 
 #### Intel-based NUC
 
-Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/images/release6.0/nuc/.
+Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/images/release-6.0/nuc/.
 
 1. There are two types of images, a livecd type image that walks through install of Linux and also install the XSCE Server software.
 1. A prebuilt image that installs automatically when booted on the target machine.
