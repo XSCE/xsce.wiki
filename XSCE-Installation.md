@@ -164,7 +164,7 @@ The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/maste
     cd /opt
     mkdir -p schoolserver
     cd schoolserver
-    git clone --branch stable --depth 1 https://github.com/XSCE/xsce
+    git clone --branch release-6.0 --depth 1 https://github.com/XSCE/xsce
     cd xsce
 
 * Verify all the network interfaces are visible and have the correct interface label::
