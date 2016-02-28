@@ -61,7 +61,7 @@ Here is the complete list of the steps required. Some may already be done.
        cd /opt<BR>
        mkdir -p schoolserver<BR>
        cd schoolserver<BR>
-       git clone https://github.com/XSCE/xsce --branch stable --depth 1<BR>
+       git clone https://github.com/XSCE/xsce --branch release-6.0 --depth 1<BR>
        cd xsce
 
    1. Run the installation by typing:
