@@ -100,7 +100,7 @@ There is also a ReadMe with instructions.
 
 The original image, which was used as a basis for the XSCE install came from:
 
-   https://www.kraxel.org/repos/rpi2/images/c
+   https://www.kraxel.org/repos/rpi2/images/rpi2-f23-generic-20151121.raw.xz
 
 There is information for how to copy a downloaded image onto a SD card at::
 
