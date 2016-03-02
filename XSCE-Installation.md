@@ -94,7 +94,7 @@ Detailed instructions for specific platforms follow.
 
 #### Raspberry Pi 2
 
-Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/images/release-6.0/rpi2/.
+Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/xsce-release-6.0/rpi2-images/.
 
 There is also a ReadMe with instructions.
 
@@ -110,16 +110,17 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
 #### OLPC XO 1.5, XO-1.75, or XO-4 laptop
 
-Images in various sizes and flavors can be downloaded from [link]
+Images in various sizes and flavors are in the works and will be downloadable via http://xsce.org/downloads/xsce-release-6.0/
 
 The instructions for writing the image to an sd card are the same a for a Raspberry Pi.
 
 #### Intel-based NUC
 
-Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/images/release-6.0/nuc/.
+Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/xsce-release-6.0/.
 
-1. There are two types of images, a livecd type image that walks through install of Linux and also install the XSCE Server software.
-1. A prebuilt image that installs automatically when booted on the target machine.
+1. There are two types of images, a livecd type image that walks through install of Linux and also install the XSCE Server software, downloadable at http://xsce.org/downloads/xsce-release-6.0/nuc-liveiso/
+
+1. A pre-built image that installs automatically when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.0/nuc-images/
 
 In both cases the image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XOs.
 
