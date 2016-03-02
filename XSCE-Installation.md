@@ -87,10 +87,11 @@ Each set of images linked below has its own ReadMe file.
 * Windows - download
     * Win32 Disk Imager from https://sourceforge.net/projects/win32diskimager/
     * 7Zip from http://www.7-zip.org/
+    * Optionally Filezilla from https://filezilla-project.org/
 
 Naturally, while the everything-from-scratch steps are generic and apply to any platform, short cuts are for a specific platform.
 
-Detailed instructions for specific platforms follow.
+Instructions for specific platforms follow.  Please also see the readme files accompanying each download.
 
 #### Raspberry Pi 2
 
@@ -102,7 +103,7 @@ The original image, which was used as a basis for the XSCE install came from:
 
    https://www.kraxel.org/repos/rpi2/images/rpi2-f23-generic-20151121.raw.xz
 
-There is information for how to copy a downloaded image onto a SD card at::
+You can also have a look at
 
    https://www.raspberrypi.org/documentation/installation/installing-images/
 
