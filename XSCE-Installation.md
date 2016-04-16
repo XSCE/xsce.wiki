@@ -57,6 +57,9 @@ Here is the complete list of the steps required. Some may already be done.
    1. Prepare for installation by typing the following commands:
 
        yum -y update<BR>
+  
+       yum -y install epel-release (CentOS only)<br>
+
        yum -y install wget git ansible<BR>
        cd /opt<BR>
        mkdir -p schoolserver<BR>
