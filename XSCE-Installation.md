@@ -60,7 +60,7 @@ Here is the complete list of the steps required. Some may already be done.
   
        yum -y install epel-release (CentOS only)<br>
 
-       yum -y install wget git ansible<BR>
+       yum -y install wget git ansible1.9<BR> (Note release 6.0 does not work with ansible 2.x
        cd /opt<BR>
        mkdir -p schoolserver<BR>
        cd schoolserver<BR>
