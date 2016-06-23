@@ -48,8 +48,8 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
-      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
-   1. Install Fedora or Centos on that hardware. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
+      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
+   1. Install Fedora or Centos on that hardware using a **minimal** install. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
