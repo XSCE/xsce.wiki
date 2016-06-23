@@ -6,6 +6,8 @@
 * Fedora 22 64 bit
 * Fedora 18 32 bit on XO laptops
 
+You should start with a **minimal** install of your chosen OS and read the partition scheme below.
+
 ## Hardware Platforms
 
 Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22.
