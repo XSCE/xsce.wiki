@@ -1,4 +1,4 @@
-Welcome to the xsce wiki!
+## Welcome to the xsce wiki!
 
 The best place to start is [XSCE Intallation](https://github.com/XSCE/xsce/wiki/XSCE-Installation) which has detailed information on installing the server by several different means.
 
