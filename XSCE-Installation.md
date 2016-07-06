@@ -58,7 +58,7 @@ Here is the complete list of the steps required. Some may already be done.
 
        yum -y update<BR>
   
-       yum -y install epel-release (CentOS only)<br>
+       yum -y install epel-release libselinux-python (CentOS only)<br>
 
        yum -y install nano wget git ansible1.9<BR> (Note release 6.0 does not work with ansible 2.x)<BR>
        (Also Note that if you somehow already have ansible 2.x you can use rpm -e ansible to remove that version.)<BR>
