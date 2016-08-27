@@ -49,6 +49,9 @@ Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
       See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
+      
+      If you are using VirtualBox to set up your server, please note that the default partitioning scheme, LVM, will not work. 
+
    1. Install Fedora or Centos on that hardware using a **minimal** install. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
@@ -58,10 +61,18 @@ Here is the complete list of the steps required. Some may already be done.
 
        yum -y update<BR>
   
-       yum -y install epel-release libselinux-python (CentOS only)<br>
+       yum -y install epel-release libselinux-python (CentOS only)<BR>
 
-       yum -y install nano wget git ansible1.9<BR> (Note release 6.1 does not work with ansible 2.x)<BR>
-       (Also Note that if you somehow already have ansible 2.x you can use rpm -e ansible to remove that version.)<BR>
+       yum -y install nano wget git <BR>
+
+       Check if ansible is installed: <BR>
+       yum list installed |grep ansible <BR>
+
+       If ansible 2.x is installed, uninstall ansible (Release 6.1 does not work with ansible 2.x): <BR>
+       yum remove ansible <BR>
+
+       Install ansible 1.9: <BR>
+       yum -y install ansible1.9 <BR>
 
        cd /opt<BR>
        mkdir -p schoolserver<BR>
