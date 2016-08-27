@@ -50,7 +50,7 @@ Here is the complete list of the steps required. Some may already be done.
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
       See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
       
-      If you are using VirtualBox to set up your server, please note that the default partitioning scheme, LVM, will not work. 
+      **If you are using VirtualBox to set up your server, please note that the default partitioning scheme, LVM, will not work.**
 
    1. Install Fedora or Centos on that hardware using a **minimal** install. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
@@ -77,7 +77,7 @@ Here is the complete list of the steps required. Some may already be done.
        cd /opt<BR>
        mkdir -p schoolserver<BR>
        cd schoolserver<BR>
-       git clone https://github.com/XSCE/xsce --branch release-6.0 --depth 1<BR>
+       git clone https://github.com/XSCE/xsce --branch release-6.1 --depth 1<BR>
        cd xsce
 
    1. Run the installation by typing:
