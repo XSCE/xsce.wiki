@@ -63,16 +63,12 @@ Here is the complete list of the steps required. Some may already be done.
   
        yum -y install epel-release libselinux-python (CentOS only)<BR>
 
-       yum -y install nano wget git <BR>
+       yum -y install nano wget git ansible1.9<BR>
 
-       Check if ansible is installed: <BR>
-       yum list installed |grep ansible <BR>
-
-       If ansible 2.x is installed, uninstall ansible (Release 6.1 does not work with ansible 2.x): <BR>
+       NOTE: If you are upgrading an existing xsce installation, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9: (Release 6.1 does not work with ansible 2.x) <BR>
+       yum list installed | grep ansible <BR>
        yum remove ansible <BR>
-
-       Install ansible 1.9: <BR>
-       yum -y install ansible1.9 <BR>
+       yum -y install ansible1.9<BR>
 
        cd /opt<BR>
        mkdir -p schoolserver<BR>
