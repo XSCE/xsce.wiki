@@ -66,9 +66,9 @@ Here is the complete list of the steps required. Some may already be done.
        yum -y install nano wget git ansible1.9<BR>
 
        NOTE: If you are upgrading an existing xsce installation, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9 (Release 6.1 does not work with ansible 2.x): <BR>
-           yum list installed | grep ansible <BR>
-           yum remove ansible <BR>
-           yum -y install ansible1.9<BR>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum list installed | grep ansible <BR>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum remove ansible <BR>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum -y install ansible1.9<BR>
 
        cd /opt<BR>
        mkdir -p schoolserver<BR>
