@@ -63,6 +63,8 @@ Here is the complete list of the steps required. Some may already be done.
   
        yum -y install epel-release libselinux-python (CentOS only)<BR>
 
+       dnf -y install yum (F22 only)<BR>
+
        yum -y install nano wget git ansible1.9<BR>
 
        NOTE: If you are upgrading an existing xsce installation, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9 (Release 6.1 does not work with ansible 2.x): <BR>
