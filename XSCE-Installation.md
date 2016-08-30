@@ -63,7 +63,7 @@ Here is the complete list of the steps required. Some may already be done.
   
        yum -y install epel-release libselinux-python (CentOS only)<BR>
 
-       dnf -y install yum (F22 and possibly later Fedora)<BR>
+       dnf -y install yum (Fedora 22+ only)<BR>
 
        yum -y install nano wget git ansible1.9<BR>
 
