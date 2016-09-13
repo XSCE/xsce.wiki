@@ -78,6 +78,11 @@ Here is the complete list of the steps required. Some may already be done.
        git clone https://github.com/XSCE/xsce --branch release-6.1 --depth 1<BR>
        cd xsce
 
+       **Please note that if it has been some time since you cloned XSCE you should do the following:**
+
+      cd /opt/schoolser/xsce<BR>
+      git clone<BR>
+
    1. Run the installation by typing:
 
       ./install-console
