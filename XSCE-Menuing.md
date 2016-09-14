@@ -28,7 +28,7 @@ There is also a menu-def json file named _menudef-template.json which has the va
 
 Editing these definitions is problematic in that a git pull will currently wipe out changes (this is not an easy problem as we have no idea how to merge possible changes from developers with possible changes from users).  So the best course for an end user is to copy the menu def you want and put a unique prefix on the name, e.g. my-kn-wikipedia_kn_medicine.json or create an entirely new name not already taken, my-cool-mod.json and then edit it.
 
-The html fragments are mostly extracted from RACHEL and are all <ul></ul> structures, but they can be created manually as long as they don't break ajax.  The php href code was replaced with ##HREF-BASE## when the file was extracted from rachel-index.php and is dynamically rewritten with the appropriate href at run time.
+The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> structures, but they can be created manually as long as they don't break ajax.  The php href code was replaced with ##HREF-BASE## when the file was extracted from rachel-index.php and is dynamically rewritten with the appropriate href at run time.
 
 Here is the template as of this writing:
 
