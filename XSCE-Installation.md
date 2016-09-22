@@ -120,25 +120,15 @@ Instructions for specific platforms follow.  Please also see the readme files ac
 
 #### Raspberry Pi 2
 
-Images in various sizes and flavors can be downloaded from http://xsce.org/downloads/xsce-release-6.0/rpi-images/.
+The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.1/rpi/.
 
 There is also a README with instructions.
-
-The original image, which was used as a basis for the XSCE install came from:
-
-   https://www.kraxel.org/repos/rpi2/images/rpi2-f23-generic-20151121.raw.xz
 
 You can also have a look at
 
    https://www.raspberrypi.org/documentation/installation/installing-images/
 
 Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
-
-#### OLPC XO 1.5, XO-1.75, or XO-4 laptop
-
-Images in various sizes and flavors are in the works and will be downloadable via http://xsce.org/downloads/xsce-release-6.0/
-
-The instructions for writing the image to an sd card are the same a for a Raspberry Pi.
 
 #### Intel-based NUC
 
@@ -174,7 +164,7 @@ The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/maste
     su -
     yum install -y wget git ansible
 
-  **Note**: ansible version 1.4.1 or higher is required. Verify the version number with::
+  **Note**: ansible version 1.4.1 or higher (but less than 2.0) is required. Verify the version number with::
 
     ansible --version
 
@@ -183,7 +173,7 @@ The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/maste
     cd ~/
     git clone https://github.com/ansible/ansible.git
     cd ansible
-    git checkout release1.4.1
+    git checkout release1.9
     python setup.py install
 
 * Clone the XSCE git repo and cd into it::
