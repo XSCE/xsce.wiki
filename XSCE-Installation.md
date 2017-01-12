@@ -3,6 +3,7 @@
 ## Quick Links
 
 * [Overview](#overview)
+* [Expert Mode](#expert-mode)
 * [Installing the Software](#installing-the-software)
     * [Do Everything from Scratch](#do-everything-from-scratch)
     * [Take a Short Cut](#take-a-short-cut)
@@ -27,6 +28,10 @@ Setting up a working XSCE School Server requires activities that may be grouped 
 * Installing the Software
 * Configuring the Server - Enabling Services and Setting Parameters
 * Adding Content
+
+## Expert Mode
+
+This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. If you are an expert, at least read about PARTITIONING as many miss this part.  Reading about networking will probably come in handy as well.
 
 ## Installing the Software
 
