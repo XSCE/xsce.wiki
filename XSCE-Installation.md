@@ -65,9 +65,9 @@ Here is the complete list of the steps required. Some may already be done.
 
        dnf -y install yum (Fedora 22+ only)<BR>
 
-       yum -y install nano wget git ansible1.9<BR>
+       yum -y install nano wget git ansible<BR>
 
-       NOTE: If you are upgrading an existing xsce installation, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9 (Release 6.1 does not work with ansible 2.x): <BR>
+       NOTE: Previously we recommended ansible 1.9, but as of now (1/12/2017) the latest version works. If find that it does not, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9. <BR><BR>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum list installed | grep ansible <BR>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum remove ansible <BR>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum -y install ansible1.9<BR>
