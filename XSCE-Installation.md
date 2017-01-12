@@ -83,9 +83,11 @@ Here is the complete list of the steps required. Some may already be done.
       cd /opt/schoolser/xsce<BR>
       git pull<BR>
 
+      yum update is also recommended<BR>
+
    1. Run the installation by typing:
 
-      ./install-console
+      ./runansible
 
       **Please note that if selinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new ip address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
