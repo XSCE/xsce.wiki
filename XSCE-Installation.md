@@ -77,7 +77,7 @@ Here is the complete list of the steps required. Some may already be done.
         curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
         
 
-       NOTE: Browse to the above urls to inspect the automated steps of the installation process.
+       NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before XSCE becomes functional. Browse to the above urls to inspect the automated steps of the installation process.
 
        **Please note that if you need to reinstall and it has been some time since you cloned XSCE you should do the following:**
 
@@ -152,8 +152,7 @@ It will contain all of the steps in Do Everything from Scratch and be ready for 
 
 The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/master/installer/livecd.
 
-#### How To Install XSCE on an XO to Create Your Own Image
-
+#### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 * Flash the XO laptop with a stable image, currently 13.2.8.
 
 * In ``My Settings->Power`` turn off Automatic Power Management
@@ -162,40 +161,34 @@ The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/maste
 
 * Install git and ansible (for dependencies)::
 
-    su -
-    yum install -y wget git ansible
+         su -
+         git clone https://github.com/ansible/ansible --branch stable-2.2 --recursive
+         cd ansible
+         python setup.py install
 
-  **Note**: ansible version 1.4.1 or higher (but less than 2.0) is required. Verify the version number with::
+  **Note**: ansible version 2.2 is required. Verify the version number with::
 
-    ansible --version
-
-  If the ansible version installed via yum is older than 1.4.1, install 1.4.1 from source::
-
-    cd ~/
-    git clone https://github.com/ansible/ansible.git
-    cd ansible
-    git checkout release1.9
-    python setup.py install
-
+         ansible --version
+ 
 * Clone the XSCE git repo and cd into it::
 
-    cd /opt
-    mkdir -p schoolserver
-    cd schoolserver
-    git clone --branch release-6.0 --depth 1 https://github.com/XSCE/xsce
-    cd xsce
+         cd /opt
+         mkdir -p schoolserver
+         cd schoolserver
+         git clone --branch release-6.2 --depth 1 https://github.com/XSCE/xsce
+         cd xsce
 
 * Verify all the network interfaces are visible and have the correct interface label::
 
-    ifconfig
+         ifconfig
 
 * Optionally, verify that all network interfaces are properly autodetected::
 
-    sh roles/common/library/xsce_facts
+         bash roles/common/library/xsce_facts
 
 * From the xsce directory, run initial setup.  The XO will automatically reboot upon completion::
 
-    ./install-console
+        ./runansible
 
 ## Configuring the Server
 
@@ -217,8 +210,9 @@ Once the password has been set you should start with the Configure menu item.  T
 
 1. Select each sub-menu item and enter any desired parameters.  **Help** is available for each screen and parameter.
 1. Click **Save Configuration**
-1. Click **Install Configured Options**
+1. Click **Install Configured Options** 
 1. Monitor the progress of the Configuration job in Utilities->Display Job Status.
+1. ***Note*** that after Display Job Status shows "Success", in may be necessary to reboot, to enable all the selected changes.
 
 This job can take a substantial amount of time depending on the capacity of the platform involved and how much of the software was included in the initial image.
 
@@ -228,9 +222,9 @@ At this point you are ready to proceed to [Adding Content](#adding-content)
 
 A user can select one of three server roles:
 
-   * Lan-Controller (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines schoolserver for all clients)
-   * Gateway -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to block porn(dansguardian), site "whitelists" if wanted
-   * Appliance -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
+   * **Lan-Controller** (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines schoolserver for all clients)
+   * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to block porn(dansguardian), site "whitelists" if wanted
+   * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
 Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of ip addresses, that adapter will be the internet, and the other the wifi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
 
