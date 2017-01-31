@@ -31,14 +31,14 @@ Setting up a working XSCE School Server requires activities that may be grouped 
 
 ## Expert Mode
 
-This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. If you are an expert, at least read about PARTITIONING as many miss this part.  Reading about networking will probably come in handy as well.
+This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/XSCE-Platforms#disk-partitioning) as many miss this part.  Reading about [networking](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview) will probably come in handy as well.
 
 ## Installing the Software
 
 There are basically two ways to install the XSCE software:
 
-   1. Do everything from scratch.
-   2. Take a short cut by getting files from someone else who did everything from scratch or at least some of the steps.
+   1. Do everything from scratch. (Note that XSCE install on [raspbian]() is a combination of #1 and #2).
+   2. Take a short cut by getting files from someone else who did everything from scratch or at least some of the steps. 
 
       There are also tools to help you create short cut files for yourself or others.
 
@@ -53,46 +53,38 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
-      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
+      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms#disk-partitioning) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
       
-      **Please note that the default partitioning scheme for Fedora/CentOS, LVM, will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
+      **Please note that the default partitioning scheme for CentOS, LVM, will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
-   1. Install Fedora or Centos on that hardware using a **minimal** install. We currently support Centos 7 and Fedora 22, along with Fedora 18 on XOs.
+   1. Install Debian or Centos on that hardware using a **minimal** install. We currently support Centos 7.3 and Debian 8.6, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
        ping yahoo.com
-   1. Prepare for installation by typing the following commands:
+   1. Installation of XSCE on CentOS can be achieved by typing the following command:
 
-       yum -y update<BR>
-  
-       yum -y install epel-release libselinux-python (CentOS only)<BR>
+        yum install -y curl
+        curl http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt | sudo bash
 
-       dnf -y install yum (Fedora 22+ only)<BR>
+   1. On Debian the command is:
 
-       yum -y install nano wget git ansible<BR>
+        apt-get install -y curl
+        curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
+      
+   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberrypi Foundation (see https://www.raspberrypi.org/downloads/raspbian/)
 
-       NOTE: Previously we recommended ansible 1.9, but as of now (1/12/2017) the latest version works. If you find that it does not, check if ansible 2.x is installed, uninstall if it is, and install ansible1.9. <BR><BR>
-       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum list installed | grep ansible <BR>
-       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum remove ansible <BR>
-       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yum -y install ansible1.9<BR>
+        curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
+        
 
-       cd /opt<BR>
-       mkdir -p schoolserver<BR>
-       cd schoolserver<BR>
-       git clone https://github.com/XSCE/xsce --branch release-6.1 --depth 1<BR>
-       cd xsce
+       NOTE: Browse to the above urls to inspect the automated steps of the installation process.
 
        **Please note that if you need to reinstall and it has been some time since you cloned XSCE you should do the following:**
 
       cd /opt/schoolser/xsce<BR>
       git pull<BR>
 
-      yum update is also recommended<BR>
-
-   1. Run the installation by typing:
-
-      ./runansible
+      yum update (CentOS) or apt-get upgrade (Debian or Raspbian) is also recommended<BR>
 
       **Please note that if selinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new ip address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
@@ -127,7 +119,7 @@ Instructions for specific platforms follow.  Please also see the readme files ac
 
 #### Raspberry Pi 2
 
-The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.1/rpi/.
+The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
 
 There is also a README with instructions.
 
@@ -139,13 +131,15 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
 #### Intel-based NUC
 
-Centos 7 and Fedora 22 (coming soon) images can be downloaded from http://xsce.org/downloads/xsce-release-6.0/.
+Note that the most recent intel NUC has a soldered in wifi chip that only supports 12 clients. On the other hand the Gigabyte Brix has a wifi socket (factory loaded with an intel chip with the same limitations). But Atheros wifi cards, available for less than $10, are tested and are not similarly constrained.
 
-1. There are two types of images, a livecd type image that walks through install of Linux and also install the XSCE Server software, downloadable at http://xsce.org/downloads/xsce-release-6.0/nuc-liveiso/
+Centos 7 (coming soon) images can be downloaded from http://xsce.org/downloads/xsce-release-6.2/.
 
-1. A pre-built image that installs automatically when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.0/nuc-images/
+1. A pre-built image that installs automatically when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.2/nuc-images/. 
 
-In both cases the image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XOs.
+Note that these images will write two partitions to a USB stick.  The first partition contains a clonezilla tool, which uses the data from the second partition to initialize your hard disk
+
+The image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XOs.
 
 While these images have been developed on the Intel NUC (Next Unit of Computing), they may well work on other Intel machines.
 
@@ -160,7 +154,7 @@ The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/maste
 
 #### How To Install XSCE on an XO to Create Your Own Image
 
-* Flash the XO laptop with a stable image, currently 13.2.6.
+* Flash the XO laptop with a stable image, currently 13.2.8.
 
 * In ``My Settings->Power`` turn off Automatic Power Management
 
@@ -300,8 +294,9 @@ Content such as pdfs, doc files, videos, images, and html can be copied to /libr
 
 Similarly, any such content put onto a USB stick in a directory
 
+* /usb
 * /share
 * /Share
 * /PirateShare
 
-will appear under the /content URL when it is plugged into a USB port on the server.  See https://github.com/XSCE/xsce/tree/master/roles/usb-lib for more details.
+will appear under the /usb URL when it is plugged into a USB port on the server.  See https://github.com/XSCE/xsce/tree/master/roles/usb-lib for more details.
