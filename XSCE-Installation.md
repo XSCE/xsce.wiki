@@ -143,15 +143,6 @@ The image should be written to a USB thumb drive using the same software as for 
 
 While these images have been developed on the Intel NUC (Next Unit of Computing), they may well work on other Intel machines.
 
-### Create Your Own Short Cut
-
-#### Intel-based Machines
-
-You can create an iso file that will contain all the required rpms and other packages and will allow you to do a livecd type installation of XSCE.
-It will contain all of the steps in Do Everything from Scratch and be ready for Configuring the Server.
-
-The steps for doing this are detailed at https://github.com/XSCE/xsce/blob/master/installer/livecd.
-
 #### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 * Flash the XO laptop with a stable image, currently 13.2.8.
 
