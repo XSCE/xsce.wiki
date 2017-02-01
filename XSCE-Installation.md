@@ -55,18 +55,14 @@ Here is the complete list of the steps required. Some may already be done.
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
       See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms#disk-partitioning) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
       
-      **Please note that the default partitioning scheme for CentOS, LVM, will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
+      **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
-   1. Install Debian or Centos on that hardware using a **minimal** install. We currently support Centos 7.3 and Debian 8.6, along with Fedora 18 on XOs.
+   1. Install Debian on that hardware using a **minimal** install. We currently support Centos 7.3 and Debian 8.6, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
        ping yahoo.com
-   1. Installation of XSCE on CentOS can be achieved by typing the following command:
-
-        yum install -y curl
-        curl http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt | sudo bash
-
+   
    1. On Debian the command is:
 
         apt-get install -y curl
@@ -81,8 +77,8 @@ Here is the complete list of the steps required. Some may already be done.
 
        **Please note that if you need to reinstall and it has been some time since you cloned XSCE you should do the following:**
 
-      cd /opt/schoolser/xsce<BR>
-      git pull<BR>
+          cd /opt/schoolser/xsce
+          git pull
 
       yum update (CentOS) or apt-get upgrade (Debian or Raspbian) is also recommended<BR>
 
