@@ -57,7 +57,7 @@ Here is the complete list of the steps required. Some may already be done.
       
       **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
-   1. Install Debian on that hardware using a **minimal** install. We currently support Centos 7.3 and Debian 8.6, along with Fedora 18 on XOs.
+   1. Install Debian on that hardware using a **minimal** install. We currently support rpi2 and Debian 8.6, along with Fedora 18 on XOs.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
@@ -80,7 +80,7 @@ Here is the complete list of the steps required. Some may already be done.
           cd /opt/schoolser/xsce
           git pull
 
-      yum update (CentOS) or apt-get upgrade (Debian or Raspbian) is also recommended<BR>
+      Apt-get upgrade (on Debian or Raspbian) is also recommended<BR>
 
       **Please note that if selinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new ip address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
@@ -125,27 +125,23 @@ You can also have a look at
 
 Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
-#### Intel-based NUC
+#### Intel-based NUC and Gigabyte Brix
 
 Note that the most recent intel NUC has a soldered in wifi chip that only supports 12 clients. On the other hand the Gigabyte Brix has a wifi socket (factory loaded with an intel chip with the same limitations). But Atheros wifi cards, available for less than $10, are tested and are not similarly constrained.
 
-Centos 7 (coming soon) images can be downloaded from http://xsce.org/downloads/xsce-release-6.2/.
+1. A pre-built image that installs via clonezilla when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.2/nuc. 
 
-1. A pre-built image that installs automatically when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.2/nuc-images/. 
-
-Note that these images will write two partitions to a USB stick.  The first partition contains a clonezilla tool, which uses the data from the second partition to initialize your hard disk
+Note that these images will write two partitions to a USB stick.  The first partition contains the clonezilla tool, which uses the data from the second partition to initialize your hard disk
 
 The image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XOs.
 
 While these images have been developed on the Intel NUC (Next Unit of Computing), they may well work on other Intel machines.
 
 #### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
+
 * Flash the XO laptop with a stable image, currently 13.2.8.
-
 * In ``My Settings->Power`` turn off Automatic Power Management
-
 * Connect all the network interfaces and reboot
-
 * Install git and ansible (for dependencies)::
 
          su -
