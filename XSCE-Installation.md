@@ -63,12 +63,25 @@ Here is the complete list of the steps required. Some may already be done.
 
        ping yahoo.com
    
-   1. On Debian the command is:
+   1. On Debian, everything from scratch involves a few simple steps:
 
-        apt-get install -y curl
-        curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
+         apt-get -y update
+         apt-get -y upgrade
+         apt-get install -y git
+         mkdir -p /opt/schoolserver
+         cd /opt/schoolserver
+         git clone https://github.com/xsce/xsce --branch release-6.2 --depth 1
+         cd /opt/schoolserver/xsce
+         # install ansible
+         ./scripts/ansible
+         ./runansible
+
+      Or this can be automated via the following:
+   
+           apt-get install -y curl
+           curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
       
-   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberrypi Foundation (see https://www.raspberrypi.org/downloads/raspbian/)
+   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberrypi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
 
         curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
         
