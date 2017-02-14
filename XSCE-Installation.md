@@ -254,13 +254,13 @@ When you have finished installing ZIM's, click Install Content->**Restart Kiwix 
 
 #### RACHEL
 
-As of release 6.0 a single set of RACHEL modules can be downloaded, unzipped, and moved to the proper directory by taking the Install Content->Get RACHEL menu option.
+As of release 6.0 a single set of [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) can be downloaded, unzipped, and moved to the proper directory by taking the Install Content->Get RACHEL menu option.
 
 You can monitor the progress with Utilities->Display Job Status.
 
 #### Khan Academy Lite
 
-Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at http://schoolserver:8008
+Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://schoolserver:8008](http://schoolserver:8008).
 
 ### Add Content Manually
 
@@ -282,7 +282,7 @@ The openstreetmap directory is structured by zoom levels from level 0 to 15.  Yo
 
 #### Local Content
 
-Content such as PDF's, DOC files, videos, images, and HTML can be copied to `/library/www/html/local_content` so that users can browse any content there with a URL like [http://schoolserver/usb](http://schoolserver/usb)
+Content such as PDF's, DOC files, videos, images, and HTML can be copied to `/library/www/html/local_content` so that users can browse any content there with a URL like [http://schoolserver/usb](http://schoolserver/usb).
 
 #### External USB/Drive Content
 
