@@ -141,7 +141,7 @@ You can also have a look at
 
 Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
-#### Intel-based NUC and Gigabyte Brix
+#### Intel-based NUC and Gigabyte BRIX
 
 Note that the most recent intel NUC has a soldered in wifi chip that only supports 12 clients. On the other hand the Gigabyte Brix has a wifi socket (factory loaded with an intel chip with the same limitations). But Atheros wifi cards, available for less than $10, are tested and are not similarly constrained.
 
@@ -155,7 +155,7 @@ While these images have been developed on the Intel NUC (Next Unit of Computing)
 
 #### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 
-* Flash the XO laptop with a stable image, currently 13.2.8.
+* Flash the XO laptop with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
 * In ``My Settings->Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
 * Install git and ansible (for dependencies)::
