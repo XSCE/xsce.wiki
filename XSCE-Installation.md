@@ -130,15 +130,13 @@ Instructions for specific platforms follow.  Please also see the README files ac
 
 Raspberry Pi 2 should also work, but is slower, and lacks internal Wi-Fi.
 
-The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
+The most recent images (based on Raspian Pixel Lite, or the full Raspbian Pixel including X Windows and desktop apps) can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
 
-There is also a README with instructions.
-
-You can also have a look at
+There is also a README with instructions. You can also have a look at:
 
    https://www.raspberrypi.org/documentation/installation/installing-images/
 
-Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
+Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support Raspbian but not NOOBS!)
 
 #### Intel-based NUC and Gigabyte BRIX
 
