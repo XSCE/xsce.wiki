@@ -7,7 +7,6 @@
 * [Installing the Software](#installing-the-software)
     * [Do Everything from Scratch](#do-everything-from-scratch)
     * [Take a Short Cut](#take-a-short-cut)
-    * [Create Your Own Short Cut](#create-your-own-short-cut)
 * [Configuring the Server](#configuring-the-server)
     * [Server Security](#server-security)
     * [Configure Menu](#configure-menu)
