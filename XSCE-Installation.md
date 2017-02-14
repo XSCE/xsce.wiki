@@ -129,7 +129,7 @@ Instructions for specific platforms follow.  Please also see the readme files ac
 
 #### Raspberry Pi 3
 
-Raspberry Pi 2 should also work, but is not recommended as it lacked internal WiFi.
+Raspberry Pi 2 should also work, but is slower, and lacks internal WiFi.
 
 The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
 
