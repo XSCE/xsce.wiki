@@ -82,7 +82,7 @@ Here is the complete list of the steps required. Some may already be done.
            apt-get install -y curl
            curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
       
-   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberrypi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
+   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
 
         curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
         
@@ -94,7 +94,7 @@ Here is the complete list of the steps required. Some may already be done.
           cd /opt/schoolserver/xsce
           git pull
 
-      Apt-get upgrade (on Debian or Raspbian) is also recommended<BR>
+      `apt-get update` followed by `apt-get upgrade` (on Debian or Raspbian) is also recommended.<BR>
 
       **Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
