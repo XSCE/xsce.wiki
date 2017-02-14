@@ -282,7 +282,7 @@ The openstreetmap directory is structured by zoom levels from level 0 to 15.  Yo
 
 #### Local Content
 
-Content such as PDF's, DOC files, videos, images, and HTML can be copied to `/library/www/html/local_content` so that users can browse any content there with a URL like [http://schoolserver/usb](http://schoolserver/usb).
+Schools/Clinics often have custom/legacy content they want shared with everyone on site. PDF's, DOC files, videos, images, audio recordings and HTML (etc!) can be copied to `/library/www/html/local_content` so that users can browse it, with a URL like [http://schoolserver/usb](http://schoolserver/usb).
 
 #### External USB/Drive Content
 
