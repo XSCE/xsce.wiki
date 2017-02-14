@@ -58,7 +58,7 @@ Here is the complete list of the steps required. Some may already be done.
       
       **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
-   1. Install Debian on that hardware using a **minimal** install. We currently support Raspbian Pixel (on RPi3) and Debian 8.x (8.6+ and 8.7.1+) along with Fedora 18 on XO laptops.
+   1. Install Debian on that hardware using a **minimal** install. We currently support Raspbian Pixel (on RPi3) and Debian Jessie (8.6+ and 8.7.1+) along with Fedora 18 on XO laptops.
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
