@@ -296,4 +296,4 @@ As above, teacher content (handouts, lessons, etc) placed on a USB stick or driv
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to unmount USB sticks/drives cleanly and automatically.
 
-See [Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) within the [Schoolserver FAQ](http://schoolserver.org/FAQ) for more information.
+See "[Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F)" within the [Schoolserver FAQ](http://schoolserver.org/FAQ) for more information.
