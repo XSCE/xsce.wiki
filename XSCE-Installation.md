@@ -91,7 +91,7 @@ Here is the complete list of the steps required. Some may already be done.
 
        **Please note that if you need to reinstall and it has been some time since you cloned XSCE you should do the following:**
 
-          cd /opt/schoolser/xsce
+          cd /opt/schoolserver/xsce
           git pull
 
       Apt-get upgrade (on Debian or Raspbian) is also recommended<BR>
