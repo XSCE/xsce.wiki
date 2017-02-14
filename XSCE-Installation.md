@@ -127,7 +127,9 @@ Naturally, while the everything-from-scratch steps are generic and apply to any 
 
 Instructions for specific platforms follow.  Please also see the readme files accompanying each download.
 
-#### Raspberry Pi 2
+#### Raspberry Pi 3
+
+Raspberry Pi 2 should also work, but is not recommended as it lacked internal WiFi.
 
 The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
 
