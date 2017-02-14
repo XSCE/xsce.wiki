@@ -111,7 +111,7 @@ In general the process of using one of these files is to download it to a separa
 
 You will need tools to decompress these files and write them to storage.  On Linux and MacOS these tools will already likely be there. On Windows you will need to download them.
 
-Each set of images linked below has its own ReadMe file.
+Each set of images linked below has its own README file.
 
 #### Tools
 
@@ -124,11 +124,11 @@ Each set of images linked below has its own ReadMe file.
 
 Naturally, while the everything-from-scratch steps are generic and apply to any platform, short cuts are for a specific platform.
 
-Instructions for specific platforms follow.  Please also see the ReadMe files accompanying each download.
+Instructions for specific platforms follow.  Please also see the README files accompanying each download.
 
 #### Raspberry Pi 3
 
-Raspberry Pi 2 should also work, but is slower, and lacks internal WiFi.
+Raspberry Pi 2 should also work, but is slower, and lacks internal Wi-Fi.
 
 The most recent image can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
 
