@@ -14,7 +14,7 @@
     * [Supported Network Modes](#supported-network-modes)
     * [Enable Services](#enable-services)
 * [Adding Content](#adding-content)
-    * [Zims](#zims)
+    * [ZIM Files](#zim-files)
     * [RACHEL](#rachel)
     * [Khan Academy Lite](#khan-academy-lite)
     * [Copy KA Lite Videos Manually](#copy-ka-lite-videos)
