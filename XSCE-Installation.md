@@ -96,7 +96,7 @@ Here is the complete list of the steps required. Some may already be done.
 
       Apt-get upgrade (on Debian or Raspbian) is also recommended<BR>
 
-      **Please note that if selinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new ip address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
+      **Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
       You can see the log of the last install by typing:
 
@@ -125,7 +125,7 @@ Each set of images linked below has its own ReadMe file.
 
 Naturally, while the everything-from-scratch steps are generic and apply to any platform, short cuts are for a specific platform.
 
-Instructions for specific platforms follow.  Please also see the readme files accompanying each download.
+Instructions for specific platforms follow.  Please also see the ReadMe files accompanying each download.
 
 #### Raspberry Pi 3
 
@@ -143,15 +143,15 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
 #### Intel-based NUC and Gigabyte BRIX
 
-Note that the most recent intel NUC has a soldered in wifi chip that only supports 12 clients. On the other hand the Gigabyte Brix has a wifi socket (factory loaded with an intel chip with the same limitations). But Atheros wifi cards, available for less than $10, are tested and are not similarly constrained.
+Note that most Intel Mini PC's shipping since since 2015, including the 5th and 6th generation Intel NUC's (Next Unit of Computing) have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this WiFi module is removable. Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
-1. A pre-built image that installs via clonezilla when booted on the target machine, downloadable at  http://xsce.org/downloads/xsce-release-6.2/nuc. 
+1. A pre-built image that installs via Clonezilla when booted on the target machine, downloadable at [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
 
-Note that these images will write two partitions to a USB stick.  The first partition contains the clonezilla tool, which uses the data from the second partition to initialize your hard disk
+Note that these images will write two partitions to a USB stick.  The first partition contains the Clonezilla tool, which uses the data from the second partition to initialize your hard disk.
 
-The image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XOs.
+The image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XO's.
 
-While these images have been developed on the Intel NUC (Next Unit of Computing), they may well work on other Intel machines.
+While these images have been developed on the Intel NUC, they may well work on other Intel machines.
 
 #### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 
