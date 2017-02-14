@@ -20,7 +20,7 @@
     * [Copy KA Lite Videos Manually](#copy-ka-lite-videos)
     * [OpenStreetMap](#openstreetmap)
     * [Local Content](#local-content)
-    * [External USB/Drive Content](#external-usb-drive-content)
+    * [External USB/Drive Content](#external-usbdrive-content)
 
 ## Overview
 
