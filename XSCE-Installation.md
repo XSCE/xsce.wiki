@@ -164,7 +164,7 @@ While these images have been developed on the Intel NUC, they may well work on o
          cd ansible
          python setup.py install
 
-  **Note**: Ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with:
+**Note**: Ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with:
 
          ansible --version
 
@@ -178,7 +178,7 @@ While these images have been developed on the Intel NUC, they may well work on o
 
 * Verify all the network interfaces are visible and have the correct interface label:
 
-         ip addr   (modern version of "ifconfig")
+         ip addr      (modern version of "ifconfig")
 
 * Optionally, verify that all network interfaces are properly autodetected:
 
