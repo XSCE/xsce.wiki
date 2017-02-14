@@ -193,7 +193,7 @@ While these images have been developed on the Intel NUC, they may well work on o
 
 At this point should should be able to connect to http://schoolserver from a browser.
 
-To begin configuring the server connect to http://schoolserver/admin (username:xsce-admin password:g0adm1n -- note the numbers 0,1).
+To begin configuring the server connect to http://schoolserver/admin (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
 
 This permits selection of options, services, languages, etc to permit additional services, and educational resources to be enabled and selected for download.
 
@@ -222,7 +222,7 @@ At this point you are ready to proceed to [Adding Content](#adding-content)
 A user can select one of three server roles:
 
    * **Lan-Controller** (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines schoolserver for all clients)
-   * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to block porn(dansguardian), site "whitelists" if wanted
+   * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn(dansguardian), site "whitelists" if wanted
    * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
 Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
@@ -245,7 +245,7 @@ Take the Install Content Menu item and view relevant **Help**.
 
 #### ZIM Files
 
-ZIM's are compressed and indexed files prepared by http://kiwix.org.  They include the Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
+ZIM's are compressed and indexed files prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
 
 Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
 
@@ -261,7 +261,7 @@ You can monitor the progress with Utilities->Display Job Status.
 
 #### Khan Academy Lite
 
-Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.
+Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at http://schoolserver:8008
 
 ### Add Content Manually
 
