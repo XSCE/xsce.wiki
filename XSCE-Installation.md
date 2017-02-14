@@ -278,15 +278,21 @@ OSM is part of the Internet in a Box set of content.  To include it copy the fol
 
 The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10 or some other level less than 15.
 
-#### Other Content
+#### Local Content
 
 Content such as PDF's, DOC files, videos, images, and HTML can be copied to /library/www/html/local_content so that users can browse any content there with a URL like [http://schoolserver/usb](http://schoolserver/usb)
 
-Similarly, teacher content (handouts, lessons, etc) placed on a USB stick, within a folder named:
+#### External USB/Drive Content
+
+As above, teacher content (handouts, lessons, etc) placed on a USB stick or drive, within a folder named:
 
 * usb
 * share
 * Share
 * Pirateshare/Share
 
-will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick is plugged into a USB port on the server.  See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information.
+...will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick/drive is plugged into a USB port on the server.
+
+Bonus: teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to cleanly/automatically unmount USB sticks/drives.
+
+See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information.
