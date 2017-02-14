@@ -293,6 +293,6 @@ As above, teacher content (handouts, lessons, etc) placed on a USB stick or driv
 
 ...will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick/drive is plugged into a USB port on the server.
 
-Bonus: teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to cleanly/automatically unmount USB sticks/drives.
+Bonus: after the lesson teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to cleanly/automatically unmount USB sticks/drives.
 
 See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information.
