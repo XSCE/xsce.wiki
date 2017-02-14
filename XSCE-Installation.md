@@ -210,11 +210,11 @@ Once the password has been set you should start with the Configure menu item.  T
 1. Click **Save Configuration**
 1. Click **Install Configured Options** 
 1. Monitor the progress of the Configuration job in Utilities->Display Job Status.
-1. ***Note*** that after Display Job Status shows "Success", in may be necessary to reboot, to enable all the selected changes.
+1. ***Note*** that after Display Job Status shows "Success", it may be necessary to reboot, to enable all the selected changes.
 
 This job can take a substantial amount of time depending on the capacity of the platform involved and how much of the software was included in the initial image.
 
-At this point you are ready to proceed to [Adding Content](#adding-content)
+At this point you are ready to proceed to [Adding Content](#adding-content).
 
 ### Supported Network Modes
 
