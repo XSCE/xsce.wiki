@@ -287,6 +287,6 @@ Similarly, any such content put onto a USB stick in a directory
 * /usb
 * /share
 * /Share
-* /PirateShare
+* /Pirateshare/Share
 
 will appear under the /usb URL when it is plugged into a USB port on the server.  See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information. 
