@@ -38,7 +38,7 @@ This is for people who already know how to do everything in these instructions a
 
 There are basically two ways to install the XSCE software:
 
-   1. Do everything from scratch. (Note that XSCE install on [raspbian]() is a combination of #1 and #2).
+   1. Do everything from scratch. (Note that XSCE install on [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is a combination of #1 and #2).
    2. Take a short cut by getting files from someone else who did everything from scratch or at least some of the steps. 
 
       There are also tools to help you create short cut files for yourself or others.
