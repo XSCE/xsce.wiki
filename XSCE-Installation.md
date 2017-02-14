@@ -18,8 +18,9 @@
     * [RACHEL](#rachel)
     * [Khan Academy Lite](#khan-academy-lite)
     * [Copy KA Lite Videos Manually](#copy-ka-lite-videos)
-    * [Open Street Maps](#open-street-maps)
-    * [Other Content](#other-content)
+    * [OpenStreetMap](#openstreetmap)
+    * [Local Content](#local-content)
+    * [External USB/Drive Content](#external-usb-drive-content)
 
 ## Overview
 
@@ -269,7 +270,7 @@ If KA Lite videos have been obtained from another install or on some storage med
 1. Copy to /library/ka-lite/content/
 1. Issue the command ``systemctl restart kalite-serve`` to restart the server
 
-#### Open Street Maps
+#### OpenStreetMap
 
 OSM is part of the Internet in a Box set of content.  To include it copy the following directories:
 
