@@ -158,14 +158,14 @@ While these images have been developed on the Intel NUC, they may well work on o
 * Flash the XO laptop with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
 * In ``My Settings->Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
-* Install git and ansible (for dependencies)::
+* Install git and Ansible (for dependencies)::
 
          su -
          git clone https://github.com/ansible/ansible --branch stable-2.2 --recursive
          cd ansible
          python setup.py install
 
-  **Note**: ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with::
+  **Note**: Ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with::
 
          ansible --version
  
