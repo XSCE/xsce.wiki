@@ -165,7 +165,7 @@ While these images have been developed on the Intel NUC, they may well work on o
          cd ansible
          python setup.py install
 
-  **Note**: ansible version 2.2 is required. Verify the version number with::
+  **Note**: ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with::
 
          ansible --version
  
