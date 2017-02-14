@@ -282,19 +282,19 @@ The openstreetmap directory is structured by zoom levels from level 0 to 15.  Yo
 
 #### Local Content
 
-Schools/Clinics often have custom/legacy content they want shared with everyone on site. PDF's, DOC files, videos, images, audio recordings and HTML (etc!) can be copied to `/library/www/html/local_content` so that users can browse it, with a URL like [http://schoolserver/usb](http://schoolserver/usb).
+Schools/Clinics often have custom learning materials they want permanently shared with everyone on site. Such PDF's, DOC files, videos, images, audio recordings and HTML (etc!) can be copied to `/library/www/html/local_content` so that users can browse it, with a URL like [http://schoolserver/usb](http://schoolserver/usb).
 
 #### External USB/Drive Content
 
-As above, teacher content (handouts, lessons, etc) placed on a USB stick or drive, within a folder named:
+For instant ad hoc access, teacher content (handouts, lessons, etc) can also be placed on a USB stick or drive, within a folder named:
 
 * usb
 * share
 * Share
 * Pirateshare/Share
 
-...will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick/drive is plugged into a USB port on the server.
+...which will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick/drive is plugged into a USB port on the server.
 
-Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to unmount USB sticks/drives cleanly and automatically.
+Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to unmount USB sticks/drives automagically.
 
 See "[Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F)" within the [Schoolserver FAQ](http://schoolserver.org/FAQ) for more information.
