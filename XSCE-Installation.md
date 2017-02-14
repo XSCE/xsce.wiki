@@ -282,11 +282,11 @@ The openstreetmap directory is structured by zoom levels from level 0 to 15.  Yo
 
 Content such as PDF's, DOC files, videos, images, and HTML can be copied to /library/www/html/local_content so that users can browse any content there with a URL like [http://schoolserver/usb](http://schoolserver/usb)
 
-Similarly, daily/teacher content placed on a USB stick, within a folder named:
+Similarly, teacher content (handouts, lessons, etc) placed on a USB stick, within a folder named:
 
 * usb
 * share
 * Share
 * Pirateshare/Share
 
-will appear under the /usb URL when it is plugged into a USB port on the server.  See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information.
+will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick is plugged into a USB port on the server.  See the [schoolserver FAQ -- Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F) for additional information.
