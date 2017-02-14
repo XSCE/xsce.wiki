@@ -168,7 +168,7 @@ While these images have been developed on the Intel NUC, they may well work on o
   **Note**: Ansible version 2.2 is required, but avoid version 2.2.1 which has issues. Verify the version number with::
 
          ansible --version
- 
+
 * Clone the XSCE git repo and cd into it::
 
          cd /opt
@@ -179,7 +179,7 @@ While these images have been developed on the Intel NUC, they may well work on o
 
 * Verify all the network interfaces are visible and have the correct interface label::
 
-         ifconfig
+         ip addr   (modern version of "ifconfig")
 
 * Optionally, verify that all network interfaces are properly autodetected::
 
@@ -225,7 +225,7 @@ A user can select one of three server roles:
    * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to block porn(dansguardian), site "whitelists" if wanted
    * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
-Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of ip addresses, that adapter will be the internet, and the other the wifi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
+Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
 
 The XSCE installation attempts to determine the network topology based on the number and types of connections it discovers. In general, it looks to see if there is a connection to a gateway and whether other wireless or wired connections are present.
 
@@ -243,15 +243,15 @@ The following can be added using the Admin Console:
 
 Take the Install Content Menu item and view relevant **Help**.
 
-#### Zims
+#### ZIM Files
 
-Zims are compressed and indexed files prepared by http://kiwix.org.  They include the Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
+ZIM's are compressed and indexed files prepared by http://kiwix.org.  They include the Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
 
 Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
 
 Monitor the progress of the download in Utilities->Display Job Status.
 
-When you have finished installing Zims, click **Restart the Kiwix Zim Server** so that it picks up the new Zims.
+When you have finished installing ZIM's, click Install Content->**Restart Kiwix Server** so that it picks up the new ZIM's.
 
 #### RACHEL
 
