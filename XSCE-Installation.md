@@ -144,11 +144,11 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD**
 
 Note that most Intel Mini PC's shipping since since 2015, including the 5th and 6th generation Intel NUC's (Next Unit of Computing) have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this WiFi module is removable. Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
-1. A pre-built image that installs via Clonezilla when booted on the target machine, downloadable at [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
+Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
 
-Note that these images will write two partitions to a USB stick.  The first partition contains the Clonezilla tool, which uses the data from the second partition to initialize your hard disk.
+Note that these images will write two partitions to a USB stick (thumb drive).  The first partition contains the Clonezilla tool, which uses the data from the second partition to initialize your hard disk.
 
-The image should be written to a USB thumb drive using the same software as for Raspberry Pi and OLPC XO's.
+The image should be written to a USB stick using the same software as for Raspberry Pi and OLPC XO's.
 
 While these images have been developed on the Intel NUC, they may well work on other Intel machines.
 
@@ -286,7 +286,7 @@ Schools/Clinics often have custom learning materials they want permanently share
 
 #### External USB/Drive Content
 
-For instant ad hoc access, teacher content (handouts, lessons, etc) can also be placed on a USB stick or drive, within a folder named:
+For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons, etc) can also be placed on a USB stick or drive, within a folder named:
 
 * usb
 * share
