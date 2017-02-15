@@ -152,9 +152,9 @@ Note that these images will write two partitions to a USB stick (thumb drive).  
 
 Finally, while these images have been developed on the Intel NUC, they may well work on other Intel machines too (do let us know!)
 
-#### Installation on OLPC XO's is not currently supported on release-6.2, due to lack of time to test the following general strategy:
+#### Installation on OLPC XO laptops is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 
-* Flash the XO laptop with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
+* Flash the XO with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
 * In ``My Settings->Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
 * Install git and Ansible (for dependencies):
