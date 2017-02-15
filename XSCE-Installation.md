@@ -234,13 +234,13 @@ Services on the XSCE School Server can be enable by checking a box in the Config
 
 ## Adding Content
 
-As of release 6.0 some, but not all, content can be added through the Admin Console. **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  You should also note that these space calculations may not reflect multiple types downloads happening simultaneously.
+As of release 6.0 some, but not all, content can be added through the Admin Console (http://box.lan/admin). **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  You should also note that these space calculations may not reflect multiple types downloads happening simultaneously.
 
 The following can be added using the Admin Console:
 
 ### Add with Admin Console
 
-Take the Install Content Menu item and view relevant **Help**.
+Login to http://box.lan/admin and take the Install Content menu item and view relevant **Help**.
 
 #### ZIM Files
 
