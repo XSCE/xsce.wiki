@@ -146,7 +146,7 @@ Note that most Intel Mini PC's shipping since since 2015, including the 5th and 
 
 Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
 
-The image (ending in .img) should be written to a USB stick using the same software as for Raspberry Pi and OLPC XO's.
+The image (ending in .img) should be written to a USB stick using the same software as for Raspberry Pi and OLPC XO laptops.
 
 Note that these images will write two partitions to a USB stick (thumb drive).  The first partition contains the Clonezilla tool, which uses the data from the second partition to initialize your hard disk.
 
