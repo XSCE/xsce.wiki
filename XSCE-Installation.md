@@ -290,7 +290,7 @@ For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons
 
 * usb
 
-...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when sticks/drives are plugged into the server's USB ports.
+...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when teachers' sticks/drives are plugged into the server's USB ports.
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system tries to unmount USB sticks/drives automagically.
 
