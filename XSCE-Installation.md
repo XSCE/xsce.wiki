@@ -178,7 +178,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * Verify all the network interfaces are visible and have the correct interface label:
 
-         ip addr      (modern version of "ifconfig")
+         ip addr                (similar to legacy command "ifconfig")
 
 * Optionally, verify that all network interfaces are properly autodetected:
 
