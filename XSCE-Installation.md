@@ -157,7 +157,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 * Flash the XO with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
 * In ``My Settings->Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
-* Install git and Ansible (for dependencies):
+* Install git and Ansible: (for dependencies)
 
          su -
          git clone https://github.com/ansible/ansible --branch stable-2.2 --recursive
