@@ -190,9 +190,9 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 ## Configuring the Server
 
-At this point should should be able to connect to http://schoolserver from a browser.
+At this point should should be able to connect to http://box from a browser.  In some cases http://box.lan, http://schoolserver.lan or http://172.18.96.1 are necessary.
 
-To begin configuring the server connect to http://schoolserver/admin (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
+To begin configuring the server connect to its Admin Console at http://box/admin (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
 
 This permits selection of options, services, languages, etc to permit additional services, and educational resources to be enabled and selected for download.
 
@@ -200,7 +200,7 @@ Please click on the **Help** link to get detailed information on configuration o
 
 ### Server Security
 
-The first time you sign into the Administrative Console would be the best time to change the password.  Select the Utilities menu option and the first item, change password.  Fill in the form and click Change Password.
+The first time you sign into the Admin Console would be the best time to change the password.  Select the Utilities menu option and the first item, change password.  Fill in the form and click Change Password.
 
 ### Configure Menu
 
@@ -220,7 +220,7 @@ At this point you are ready to proceed to [Adding Content](#adding-content).
 
 A user can select one of three server roles:
 
-   * **Lan-Controller** (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines schoolserver for all clients)
+   * **Lan-Controller** (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines "box" and "schoolserver" for all clients)
    * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn(dansguardian), site "whitelists" if wanted
    * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
@@ -240,7 +240,7 @@ The following can be added using the Admin Console:
 
 ### Add with Admin Console
 
-Login to http://box.lan/admin and take the Install Content menu item and view relevant **Help**.
+Login to http://box/admin and take the Install Content menu item and view relevant **Help**.
 
 #### ZIM Files
 
@@ -260,7 +260,7 @@ You can monitor the progress with Utilities->Display Job Status.
 
 #### Khan Academy Lite
 
-Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://schoolserver:8008](http://schoolserver:8008).
+Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://box:8008](http://box:8008).
 
 ### Add Content Manually
 
