@@ -280,7 +280,7 @@ The openstreetmap directory is structured by zoom levels from level 0 to 15.  Yo
 
 #### Local Content
 
-Schools/Clinics often have custom learning materials they want "permanently" shared with everyone on site. Such PDF's, DOC files, videos, images, audio recordings and HTML (etc!) can be copied to `/library/www/html/local_content` so that users can browse it, with a URL like [http://schoolserver/usb](http://schoolserver/usb)
+Schools/Clinics often have custom learning materials they want "permanently" shared with everyone on site. Such PDF's, DOC files, videos, images, audio recordings and HTML (etc!) can be copied to `/library/www/html/local_content` so that users can browse it, with a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb).
 
 #### External USB/Drive Content
 
@@ -291,7 +291,7 @@ For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons
 * Share
 * Pirateshare/Share
 
-...which will appear under a URL like [http://schoolserver/usb](http://schoolserver/usb) when the stick/drive is plugged into a USB port on the server.
+...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when the stick/drive is plugged into a USB port on the server.
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to unmount USB sticks/drives automagically.
 
