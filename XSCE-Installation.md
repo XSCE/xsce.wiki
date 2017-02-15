@@ -154,7 +154,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 #### Installation on OLPC XO laptops is not currently supported on release-6.2, due to lack of time to test the following general strategy:
 
-* Flash the XO with a stable image, currently [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8).
+* Install [OLPC OS 13.2.8](http://wiki.laptop.org/go/Release_notes/13.2.8) or similar onto the XO laptop
 * In ``My Settings->Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
 * Install git and Ansible: (for dependencies)
@@ -289,12 +289,15 @@ Schools/Clinics often have custom learning materials they want "permanently" sha
 For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons, etc) can also be placed on a USB stick or drive, within a folder named:
 
 * usb
+
+...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when sticks/drives are plugged into the server's USB ports.
+
+Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system tries to unmount USB sticks/drives automagically.
+
+For legacy support of the LibraryBox and PirateBox communities, teachers may also place content in these folder names on their USB sticks/drives:
+
 * share
 * Share
 * Pirateshare/Share
-
-...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when the stick/drive is plugged into a USB port on the server.
-
-Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system attempts to unmount USB sticks/drives automagically.
 
 See "[Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F)" within the [Schoolserver FAQ](http://schoolserver.org/FAQ) for more information.
