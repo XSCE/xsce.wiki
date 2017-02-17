@@ -9,6 +9,6 @@ See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms) for platf
 There is a collection of Frequently Asked Questions at [schoolserver.org/faq](http:schoolserver.org/faq)
 
 ## Our Evolution
-[Release Notes 6.2](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.2.md)
-[Release Notes 6.1](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.1.md)
-[Release Notes 6.0](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.0.md)
+ * [Release Notes 6.2](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.2.md)
+ * [Release Notes 6.1](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.1.md)
+ * [Release Notes 6.0](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.0.md)
