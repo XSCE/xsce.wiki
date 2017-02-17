@@ -18,16 +18,16 @@ By default, most software required by the XSCE server is installed during the te
 ### Detailed Description of Ansible control variables
 The ./vars/default_vars.yml is the first place to look for variables that might control the install process. But the place to make any changes is in ./vars/local_vars.yml. Any variable assignments you make in local_vars.yml will override values in ./vars/default_vars.yml
 
-In general, there is a ``<role name>_install`` and a ``<role name>_enabled`` variable for each role. (The roles can be found in the directories under /opt/schoolserver/xsce/roles/).
+In general, there is a ``<role name>_install`` and a ``<role name>_enabled`` variable for each role. (The roles can be found in the directories under /opt/schoolserver/xsce/roles/). For most roles, during the text mode install phase, the install variable is set to ``True``, and the enabled variable is set to ``False``.
 
 #### Variable Precedence
 There is a hierarchy of places to define variables in ansible (progressing from lowest to highest priority):
 
   1. The setup module explores hardware, and defines a large number of variables. All of these have the prefix: "ansible_".
-  2. Variables can be defaulted in each role by the existence of a <role name>/defaults/main.yml file.
-  1. At the root of the repo, there is a ./vars/default_vars.yml which gives initial values for repo wide settings, and also many role specific ones. **Note:** this file may be overwritten by later releases, and should not be modified by the end user.
-  1. End user changes should be made in ./vars/local_vars.yml using a text editor such as vi, nano, or emacs.
-  1. Changes made in the graphical console, at <server host name>/admin, take precedence ahead of all the above.
+  2. Variables can be defaulted in each role by the existence of a ``<role name>/defaults/main.yml`` file.
+  1. At the root of the repo, there is a ``./vars/default_vars.yml`` which gives initial values for repo wide settings, and also many role specific ones. **Note:** this file may be overwritten by later releases, and should not be modified by the end user.
+  1. End user changes should be made in ``./vars/local_vars.yml`` using a text editor such as vi, nano, or emacs.
+  1. Changes made in the graphical console, at ``<server host name>/admin``, take precedence ahead of all the above.
 
 
 
