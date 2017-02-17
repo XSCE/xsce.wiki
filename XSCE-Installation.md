@@ -184,7 +184,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
          bash roles/common/library/xsce_facts
 
-* From the xsce directory, run initial setup.  The XO will automatically reboot upon completion:
+* From the xsce directory, run initial setup.  The XO will automatically reboot early in the install and must be restarted ./runansible to complete the install process (increases size of /tmp so installs will complete successfully):
 
         ./runansible
 
