@@ -1,6 +1,6 @@
-# Most Configuration Is Performed by the Administrative Console
+## Most Configuration Is Performed by the Administrative Console
 
-## There is a HELP system built into the Administrative Console (Linked here):
+### There is a HELP system built into the Administrative Console (Linked here):
    1. [Overview.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Overview.rst)
    1. [Control.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Control.rst)
    2. [Configuration.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Config.rst)
@@ -62,28 +62,6 @@ Appliance Installation
 
 * If you choose to implement an appliance install, make a note of the XSCE's IP.  On Sugar clients, they will register just fine if you edit their /etc/hosts file for the appliance schoolserver.  For example:
 
-      * ``192.168.1.9 schoolserver schoolserver.lan``
-
-* If you're initially trying out an appliance install because you ordered a usb ethernet adapter and an AP and you're waiting on delivery, that's just fine.  You don't have to rerun the entire install when the shipment comes in.  When you get your new devices, plug them in and then simply rerun ./runansible with all the interfaces connected.
-
-* The appliance install works just fine.  Anna has tested a "totally wireless" install with no dongles and she joked that "I could put this XO 1.75 out in my backyard and that would be my server on the public internet!"  Seriously, the only cable was power and Anna could have pulled the power cable to prove a point.
-
-===========================================
-IIAB and xs-authserver Dependency conflicts
-===========================================
-
-There's currently a conflict with IIAB dependencies, so if you would like to try out xs-authserver (and this doesn't break IIAB), then simply:
-        
-            | ``pip install --upgrade --force-reinstall Werkzeug Flask``
-            | ``systemctl restart xs-authserver.service``
-
-========================================
-How to use and test Ajenti Wondershaper:
-========================================
-
-* Either use an online speedtest from a client's browser or install this directly on the XSCE:
-
-    | ``pip install speedtest-cli``
 
 * First get a baseline speed first before anything else.
 
@@ -91,50 +69,6 @@ How to use and test Ajenti Wondershaper:
 
 *  Log into Ajenti, navigate to Wondershaper, then adjust either/or/both the upload and download speeds.  Check the speed again.
 
-**************************
-Finding out available tags
-**************************
-* The easiest way to find out available tags is to try to call a tag you know doesn't exist.  Then the error will spit out all the available tags.
 
-  ``-bash-4.2# ansible-playbook -i ansible_hosts xsce.yml --connection=local --tags="whatever"``
-  ``ERROR: tag(s) not found in playbook: whatever.  possible values: activity-server,addons,ajenti,avahi,common,core,dhcpd,download,ejabberd,facts,gateway,httpd,idmgr,iiab,monit,moodle,munin,named,network,olpc,pathagar,portal,postgresql,services,squid,sugar-stats,wondershaper,xo``
 
-***********************
-Possible Errors - named
-***********************
-
-Hopefully this isn't an issue, but if you get an error with starting named during the install, get back to a prompt and do:
-
-  ``/usr/libexec/generate-rndc-key.sh``
-
-That might take 20 minutes, but after it's finished, rerun ./runansible and the install should complete successfully.
-
-****************************
-Possible Errors - XO Clients
-****************************
-
-If you've been messing around with various domains on the XSCE and get an error registering an XO, clear out the collaboration server field on the Sugar client, then try registering again.
-
-* From the "XO Guy" -> My Settings -> Network -> Collaboration -> clear out the Server field.  Then register again from the Sugar client and it should be successful.
-*  If it still fails, reboot the Sugar client and try again.
-
-***************************************************
-Checking if a Sugar client is connected to ejabberd
-***************************************************
-
-Once a Sugar client is successfully registered, you can easily see if it's connected to ejabberd from the XSCE console:
-
-| ``-bash-4.2# ejabberdctl connected-users``
-| ``7d1515bd87f609718974610eb17b9cc9e3e2c404@schoolserver.lan/sugar``
  
-************************************
-Checking out specific pull requests
-************************************
-
-To simply check out a single pull request for testing, follow `these instructions <https://help.github.com/articles/checking-out-pull-requests-locally>`_
-
-For more complicated testing situations, create a local "test" branch and merge pull requests into it.  For example:
-
-|    ``git checkout -b test``
-|    ``git merge pr/90``
-|    ``git merge pr/97``
