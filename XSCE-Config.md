@@ -7,11 +7,11 @@ Building a server requires a number of steps, and there is usually some configur
 
  There is also the option of setting a large array of variables that govern the detailed installation process. In most cases, the supplied defaults will be sufficient. Any changes to defaults should be placed in ./vars/local_vars.yml (See details of [variable precedence](#variable-precedence) below).
   3. The Administrative Console is the Graphical User Interface for making most configuration changes. There is a HELP system built into the Administrative Console (Linked here):
-   1. [Overview.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Overview.rst)
-   1. [Control.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Control.rst)
-   2. [Configuration.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Config.rst)
-   3. [Install Content.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/InstContent.rst)
-   1. [Utilities.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Utilities.rst)
+     1. [Overview.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Overview.rst)
+     1. [Control.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Control.rst)
+     2. [Configuration.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Config.rst)
+     3. [Install Content.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/InstContent.rst)
+     1. [Utilities.](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Utilities.rst)
 
 By default, most software required by the XSCE server is installed during the text mode (step #2), but not enabled.  Then the enabling of services, and loading of content is done during step #3.
  
