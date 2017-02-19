@@ -2,15 +2,16 @@
 
 ## Operating Systems
 
-* CentOS 7 64 bit version
-* Fedora 22 64 bit
+* CentOS 7.3 64 bit version
+* Raspbian Jan 11, 2017 version on rpi2 and rpi3
+* Debian 8.7 Jessie
 * Fedora 18 32 bit on XO laptops
 
 You should start with a **minimal** install of your chosen OS and read the partition scheme below.
 
 ## Hardware Platforms
 
-Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Fedora 22.
+Theoretically the XSCE School Server should run on any machine that can run Centos 7 or Debian.
 
 In practice, XSCE has been tested on the following platforms and configurations.
 
@@ -18,7 +19,7 @@ In practice, XSCE has been tested on the following platforms and configurations.
 
 Typically configured with 4 to 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal wifi adapter.
 
-- Tested with Centos 7.2 and Fedora 22.
+- Tested with Centos 7.3 and Debian 8.7
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
@@ -30,7 +31,7 @@ OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a s
 
 1 Gigabyte of RAM with an external micro SD card of 32, 64, or 128 Gigabyte capacity.  Four USB ports allow the addition of ethernet dongles, a wifi adapter, and possibly additional storage.
 
-- Tested with Fedora 22.
+- Tested with Raspbian
 
 #### VBox VM
 
