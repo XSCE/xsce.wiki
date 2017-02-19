@@ -3,7 +3,7 @@
 ## Operating Systems
 
 * CentOS 7.3 64 bit version
-* Raspbian Jan 11, 2017 version on rpi2 and rpi3
+* Raspian Jan 11, 2017 version on rpi2 and rpi3
 * Debian 8.7 Jessie
 * Fedora 18 32 bit on XO laptops
 
@@ -31,7 +31,7 @@ OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a s
 
 1 Gigabyte of RAM with an external micro SD card of 32, 64, or 128 Gigabyte capacity.  Four USB ports allow the addition of ethernet dongles, a wifi adapter, and possibly additional storage.
 
-- Tested with Raspbian
+- Tested with Raspian
 
 #### VBox VM
 
