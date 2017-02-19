@@ -15,7 +15,7 @@ Theoretically the XSCE School Server should run on any machine that can run Cent
 
 In practice, XSCE has been tested on the following platforms and configurations.
 
-#### NUC - Intel's Next Unit of Computing
+#### NUC - Intel's Next Unit of Computing and Gigabyte Brix
 
 Typically configured with 4 to 8 Gigabytes of RAM and 500G to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal wifi adapter.
 
@@ -27,7 +27,7 @@ OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a s
 
 - Only Fedora 18 available.
 
-#### Raspberry Pi 2
+#### Raspberry Pi 2/
 
 1 Gigabyte of RAM with an external micro SD card of 32, 64, or 128 Gigabyte capacity.  Four USB ports allow the addition of ethernet dongles, a wifi adapter, and possibly additional storage.
 
@@ -35,7 +35,7 @@ OLPC laptop with an external SD card of 32, 64, or 128 Gigabyte capacity and a s
 
 #### VBox VM
 
-Virtual machines with varying configurations, especially Centos 7 and Fedora, often used for testing or proof of concept.
+Virtual machines with varying configurations, especially Centos 7, often used for testing or proof of concept.
 
 #### Other Recent Intel Computers
 
