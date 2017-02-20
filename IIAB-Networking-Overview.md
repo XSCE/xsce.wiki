@@ -1,6 +1,6 @@
 # IIAB Networking Overview
 
-IIAB/XSCE has three possible modes of operation:
+IIAB/XSCE has [three possible modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Installation#supported-network-modes):
 
 * Appliance
 * Gateway
