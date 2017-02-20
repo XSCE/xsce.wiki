@@ -23,7 +23,7 @@
 
 ## Overview
 
-Setting up a working XSCE School Server requires activities that may be grouped roughly into three areas:
+Setting up a working IIAB/XSCE server requires actions grouped into roughly three areas:
 
 * Installing the Software
 * Configuring the Server - Enabling Services and Setting Parameters
@@ -35,9 +35,9 @@ This is for people who already know how to do everything in these instructions a
 
 ## Installing the Software
 
-There are basically two ways to install the XSCE software:
+There are basically two ways to install IIAB/XSCE software:
 
-   1. Do everything from scratch. (Note that XSCE install on [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is a combination of #1 and #2)
+   1. Do everything from scratch. (Note that IIAB/XSCE install on [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is a combination of #1 and #2)
    2. Take a short cut by getting files from someone else who did everything from scratch or at least some of the steps. 
 
       There are also tools to help you create short cut files for yourself or others.
@@ -53,7 +53,7 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
-      See [XSCE Platforms](https://github.com/XSCE/xsce/wiki/XSCE-Platforms#disk-partitioning) for the **partitioning scheme** and [XSCE Networking Overview](https://github.com/XSCE/xsce/wiki/XSCE-Networking-Overview).
+      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking Overview](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview).
       
       **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
@@ -88,7 +88,7 @@ Here is the complete list of the steps required. Some may already be done.
 
        NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before XSCE becomes functional. Browse to the above urls to inspect the automated steps of the installation process.
 
-       **Please note that if you need to reinstall and it has been some time since you cloned XSCE you should do the following:**
+       **Please note that if you need to reinstall and it has been some time since you cloned IIAB/XSCE you should do the following:**
 
           cd /opt/schoolserver/xsce
           git pull
@@ -140,7 +140,7 @@ You can also have a look at:
 
 Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support Raspbian but not NOOBS!)
 
-#### Intel-based NUC and Gigabyte BRIX
+#### Intel NUC and Gigabyte BRIX
 
 Note that most Intel Mini PC's shipping since since 2015, including the 5th and 6th generation Intel NUC's (Next Unit of Computing) have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this Wi-Fi module is removable. Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
@@ -168,7 +168,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
          ansible --version
 
-* Clone the XSCE git repo and cd into it:
+* Clone the IIAB/XSCE git repo and cd into it:
 
          cd /opt
          mkdir -p schoolserver
@@ -224,13 +224,13 @@ A user can select one of three server roles:
    * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn(dansguardian), site "whitelists" if wanted
    * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
 
-Based upon selection of the above mode in the Administrative Console, XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
+Based upon selection of the above mode in the Administrative Console, IIAB/XSCE software will attempt to set up network connections. If appliance mode is wanted, the network adapter will be set up. If Gateway is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector. If LanController is selected, any adapter found will be act as server to any clients that might ask to connect.
 
-The XSCE installation attempts to determine the network topology based on the number and types of connections it discovers. In general, it looks to see if there is a connection to a gateway and whether other wireless or wired connections are present.
+The IIAB/XSCE installation attempts to determine the network topology based on the number and types of connections it discovers. In general, it looks to see if there is a connection to a gateway and whether other wireless or wired connections are present.
 
 ### Enable Services
 
-Services on the XSCE School Server can be enable by checking a box in the Configure->Enable Services menu item.
+Services on the IIAB/XSCE server can be enable by checking a box in the Configure->Enable Services menu item.
 
 ## Adding Content
 
