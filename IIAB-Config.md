@@ -1,9 +1,9 @@
 ## What is Configuration?
-Building a server requires a number of steps, and there is usually some configuration required at each step.
+Building an IIAB/XSCE server requires a number of steps, and there is usually some configuration required at each step.
   1. Choice of OS (operating system), keyboard layout, disk format, and partitioning. XSCE/IIAB has [partitioning requirements](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning).
-  2. XSCE/IIAB takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "./runansible").
+  2. IIAB/XSCE takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "./runansible").
 
- There is some automatic configuration built into XSCE/IIAB, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the discussion of [server modes](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview#iiab-networking-overview).
+ There is some automatic configuration built into IIAB/XSCE, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the discussion of [server modes](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview#iiab-networking-overview).
 
  There is also the option of setting a large array of variables that govern the detailed installation process. In most cases, the supplied defaults will be sufficient. Any changes to defaults should be placed in ./vars/local_vars.yml (See details of [variable precedence](#variable-precedence) below).
   3. The Admin Console is the Graphical User Interface for making most configuration changes. There is a HELP system built into the Admin Console (Linked here):
