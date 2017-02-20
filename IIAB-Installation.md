@@ -1,4 +1,4 @@
-# Installing the XSCE School Server
+# Installing Internet-in-a-Box (IIAB)
 
 ## Quick Links
 
