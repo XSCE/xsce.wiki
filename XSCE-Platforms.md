@@ -44,9 +44,7 @@ A number of users have successfully deployed XSCE on late model desktop and lapt
 
 ## Disk Partitioning
 
-For large disks we recommend the following partitions:
-
-*** Use standard partitioning, not LVM.**
+For large disks we recommend the following partitions. **Use standard partitioning, _not_ LVM:**
 * /boot - 500 MB
 * swap - 2 G
 * / - 50 GB
