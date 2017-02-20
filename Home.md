@@ -1,6 +1,6 @@
 ## Welcome to the Internet-in-a-Box (IIAB/XSCE) Wiki!
 
-The best place to start is [IIAB Installation](https://github.com/XSCE/xsce/wiki/IIAB-Installation) which has detailed information on installing the server by several different means.
+The best place to start is [IIAB Installation](https://github.com/XSCE/xsce/wiki/IIAB-Installation) which has detailed information on installing the server in several different ways.
 
 After installation, the next step is [IIAB Configuration.](https://github.com/XSCE/xsce/wiki/IIAB-Config)
 
