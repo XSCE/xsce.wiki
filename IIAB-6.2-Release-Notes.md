@@ -1,6 +1,6 @@
 What's New?
 
-IIAB/XSCE now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) which is supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long term support.  This reorganization of the IIAB/XSCE codebase builds upon our legacy with CentOS, and ongoing support for OLPC's XO laptops.  Support will largely end for Fedora, other than for XO laptops, due its 6-month release cycle's lack and lack of LTS (Long-Term Support) with corollary support headaches.
+IIAB/XSCE now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) which is supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long term support.  This reorganization of the IIAB/XSCE codebase builds upon our legacy with CentOS, and ongoing support for OLPC's XO laptops.  Support will largely end for Fedora, other than on XO laptops, due its 6-month release cycle's lack and lack of LTS (Long-Term Support) with corollary support headaches.
 
 What's Upgraded?
 
