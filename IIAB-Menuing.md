@@ -1,6 +1,6 @@
 ## Overview
 
-XSCE has several different approaches to the home page or portal:
+IIAB/XSCE has several different approaches to the home page or portal:
 
 * /xs-portal is intended to support multiple languages via a top menu and uses php to determine which content is available. It was the first portal developed and has not had changes for some time.
 
