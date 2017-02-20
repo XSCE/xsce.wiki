@@ -142,7 +142,7 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support
 
 #### Mini PC's like Intel NUC and Gigabyte BRIX
 
-Note that most Intel Mini PC's shipping since since 2015, including the 5th and 6th generation Intel NUC's (Next Unit of Computing) have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this Wi-Fi module is removable. Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
+Note that most Intel NUCs (Next Unit of Computing) shipping since since 2015, including the 5th and 6th generation Intel NUC's, have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this Wi-Fi module is removable! Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
 Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
 
