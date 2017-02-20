@@ -2,9 +2,7 @@
 
 IIAB/XSCE has several different approaches to the home page or portal:
 
-* /xs-portal is intended to support multiple languages via a top menu and uses php to determine which content is available. It was the first portal developed and has not had changes for some time.
-
-* /home/index.html is new with Release 6.1 and dynamically generates a menu based on an array of menu items (see below) using javascript.
+* /home/index.html began with Release 6.1 and dynamically generates a menu based on an array of menu items (see below) using javascript.
 
 * /wordpress - if installed and enabled WordPress can be used as the home page.
 
@@ -16,7 +14,7 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 
 The menu is determined by an array at the top of index.html, which is expected to be /home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
-Any html files in the git repo in xsce\roles\portal\files\alt-home will be copied to /home as samples and index-dynamic.html will be copied to /home/index.html if it doesn't exist.
+The menuing system itself is in /library/www/html/iiab-menu. These files are kept in a separate git repo named iiab-menu.That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
 
 ## Menu Definitions
 
@@ -28,9 +26,9 @@ e.g. kn-wikipedia_kn_medicine.json is a menu item for the Kannada medical wiki w
 
 There is also a menu-def json file named _menudef-template.json which has the various fields with comments.
 
-These files are in **/library/www/html/common/menu-defs**
+These files are in **/library/www/html/iiab-menu/menu-defs**
 
-Editing these definitions is problematic in that a git pull will currently wipe out changes (this is not an easy problem as we have no idea how to merge possible changes from developers with possible changes from users).  So the best course for an end user is to copy the menu def you want and put a unique prefix on the name, e.g. my-kn-wikipedia_kn_medicine.json or create an entirely new name not already taken, my-cool-mod.json and then edit it.
+There is a separate directory iiab-menu/local in which locally modified versions of these files may be stored so that they will not be overwritten when cp-menus is run, but will instead be merged in.
 
 ## Html Fragments
 
@@ -41,7 +39,7 @@ The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> st
 Here is the template as of this writing:
 
     {
-    "intended_use":"", //must be one of zim, html, osm, kalite
+    "intended_use":"", //must be one of zim, html, webroot, osm, kalite
     "lang" : "en", // 2 or 3 char code of language of content; may be different from menu item
     "logo_url" : "", // assumed to be relative to /common/images
     "menu_item_name" : "", // must be the name of this file (without .json); is the unique, logical name of this menu item, e.g. en-wikipedia_ar_all, ar-osm, en-hesperian
