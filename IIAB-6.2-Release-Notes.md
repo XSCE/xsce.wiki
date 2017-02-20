@@ -1,12 +1,14 @@
 What's New?
 
-IIAB/XSCE now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) which is supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long term support.  This reorganization of the IIAB/XSCE codebase builds upon our legacy with CentOS, and ongoing support for OLPC's XO laptops.  Support will largely end for Fedora, other than on XO laptops, due its 6-month release cycle's lack and lack of LTS (Long-Term Support) with corollary support headaches.
+Internet-in-a-Box 6.2 (also known as IIAB/XSCE) now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) which is supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long term support.
+
+This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS, and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to lack of LTS (Long-Term Support).
 
 What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
 * Sugarizer bumped from 0.7 to the dramatically improved 0.8: bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately, starting at [http://box/sugarizer](http://box/sugarizer)
-* An hourly restart of kiwix-serve now eases teachers' burdens.  kiwix-serve has sometime been unreliable, preventing access to Wikipedia and educational videos.  Now it's far more reliable (for offline Wikipedia, videos etc) so teachers/librarians/learners can keep focus on learning instead of IT headaches.
+* An hourly restart of kiwix-serve now eases teachers' burdens.  kiwix-serve has sometime been unreliable, preventing access to Wikipedia and educational videos.  Now it's far more reliable (for offline Wikipedia, videos etc) so teachers/librarians/learners can keep focus on *learning* instead of IT headaches.
 * USB sticks/drives (thumb drives, or full USB-connected drives) permit teachers/librarians to [instantly share lesson materials](https://github.com/XSCE/xsce/wiki/IIAB-Installation#external-usbdrive-content) from their own USB sticks/drives.  This ad hoc content is instantly available to all kids at [http://box/usb](http://box/usb) as soon as the USB stick/drive is inserted into the server.  Better yet, teachers can take back their own USB sticks/drives whenever their need to run, without bureaucracy.
 * Training much simplified, as [http://box](http://box) almost always works to visit your Internet-in-a-Box digital library.  In the place of older long-winded URL's like http://schoolserver.lan and http://172.18.96.1
 * Many optimizations to Admin Console (http://box/admin) now permit cleaner server installation and maintenance.
