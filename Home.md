@@ -10,6 +10,8 @@ See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) for platf
 
 [IIAB Networking Overview](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview) provides the specifics of network setup including ports open.
 
+Note that we were formerly known as XSCE (OLPC School Server Community Edition).
+
 There is a collection of Frequently Asked Questions at [schoolserver.org/faq](http:schoolserver.org/faq)
 
 ## Our Evolution
