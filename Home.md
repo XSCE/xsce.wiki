@@ -15,6 +15,6 @@ Note that we were formerly known as XSCE (OLPC School Server Community Edition).
 See our [FAQ (Frequently Asked Questions)](http://schoolserver.org/faq) more answers arising from our http://IIAB.io forums an otherwise!
 
 ## Our Evolution
- * [Release Notes 6.2](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.2.md)
+ * [Release Notes 6.2](https://github.com/XSCE/xsce/wiki/IIAB-6.2-Release-Notes)
  * [Release Notes 6.1](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.1.md)
  * [Release Notes 6.0](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.0.md)
