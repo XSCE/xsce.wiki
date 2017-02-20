@@ -1,4 +1,4 @@
-This is the February 2017 release of Internet-in-a-Box, which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries WITHOUT Internet!
+This is the February 2017 release of [Internet-in-a-Box](http://internet-in-a-box.org), which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries WITHOUT Internet!
 
 ### What's New?
 
@@ -11,7 +11,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been sho
 ### What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
-* [Sugarizer](http://Sugarizer.org) bumped from 0.7 to the dramatically improved 0.8: bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately, starting at [http://box/sugarizer](http://box/sugarizer)
+* [Sugarizer](http://sugarizer.org) bumped from 0.7 to the dramatically improved 0.8: bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately, starting at [http://box/sugarizer](http://box/sugarizer)
 * An hourly restart of kiwix-serve now eases teachers' burdens.  kiwix-serve has sometime been unreliable, preventing access to Wikipedia and educational videos.  Now it's far more reliable (for offline Wikipedia, videos etc) so teachers/librarians/learners can keep focus on *learning* instead of IT headaches.
 * USB sticks/drives (thumb drives, or full USB-connected drives) permit teachers/librarians to [instantly share lesson materials](https://github.com/XSCE/xsce/wiki/IIAB-Installation#external-usbdrive-content) from their own USB sticks/drives.  This ad hoc content is instantly available to all kids at [http://box/usb](http://box/usb) as soon as the USB stick/drive is inserted into the server.  Better yet, teachers can take back their own USB sticks/drives whenever their need to run, without bureaucracy.
 * Training is much simplified, as [http://box](http://box) almost always works to visit your Internet-in-a-Box digital library.  In the place of older long-winded URL's like http://schoolserver.lan and http://172.18.96.1
