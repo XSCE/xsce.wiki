@@ -12,7 +12,7 @@ See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) for platf
 
 Note that we were formerly known as XSCE (OLPC School Server Community Edition).
 
-There is a collection of Frequently Asked Questions at [schoolserver.org/faq](http:schoolserver.org/faq)
+See our [FAQ (Frequently Asked Questions)](http://schoolserver.org/faq).
 
 ## Our Evolution
  * [Release Notes 6.2](https://github.com/XSCE/xsce/blob/release-6.2/ReleaseNotes6.2.md)
