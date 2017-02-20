@@ -1,4 +1,4 @@
-This is the February 2017 release of [Internet-in-a-Box](http://internet-in-a-box.org), which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries **Without Internet**.  We've recently merged with One Laptop Per Child's [School Server Community Edition](http://schoolserver.org) (XSCE), so please check back soon when our new web site is launched very shortly!
+This is the February 2017 release of [Internet-in-a-Box](http://internet-in-a-box.org), which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries **Without Internet**.  We've recently merged with One Laptop Per Child's [School Server Community Edition](http://schoolserver.org) (XSCE), so please check back soon when our new web site is launched very shortly, alongside our brand-new community forums: http://IIAB.io
 
 ### What's New?
 
