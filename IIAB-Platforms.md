@@ -1,4 +1,4 @@
-# XSCE School Server Platforms
+# Internet-in-a-Box / XSCE Platforms
 
 ## Operating Systems
 
@@ -12,11 +12,11 @@ You should start with a **minimal** install of your chosen OS and read the parti
 
 ## Hardware Platforms
 
-Theoretically the XSCE School Server should run on any machine that can run CentOS 7 or Debian.
+Theoretically IIAB/XSCE should run on any machine that can run CentOS 7 or Debian.
 
-In practice, XSCE has been tested on the following platforms and configurations.
+In practice, IIAB/XSCE has been tested on the following platforms and configurations.
 
-#### Intel NUC 's Next Unit of Computing and Gigabyte BRIX
+#### Intel NUC and Gigabyte BRIX
 
 Typically configured with 4 to 8 GB RAM and 500 GB to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal Wi-Fi adapter.
 
@@ -28,11 +28,11 @@ OLPC laptop with an external SD card of 32, 64, or 128 GB and a subset of the co
 
 - Only Fedora 18 available.
 
-#### Raspberry Pi 2
+#### Raspberry Pi 2 and 3
 
 1 GB RAM with an external microSD card of 32, 64, or 128 GB.  Four USB ports allow the addition of Ethernet dongles, a Wi-Fi adapter, and possibly additional storage.
 
-- Tested with Raspbian
+- Tested with Raspbian especially
 
 #### VirtualBox VM
 
@@ -40,7 +40,7 @@ Virtual machines with varying configurations, especially CentOS 7, often used fo
 
 #### Other Recent Intel Computers
 
-A number of users have successfully deployed XSCE on late model desktop and laptop computers.
+A number of users have successfully deployed IIAB/XSCE on late model desktop and laptop computers.
 
 ## Disk Partitioning
 
