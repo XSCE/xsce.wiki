@@ -244,13 +244,13 @@ Login to http://box/admin and take the Install Content menu item and view releva
 
 #### ZIM Files
 
-ZIM's are compressed and indexed files prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
+ZIM files (ZIMs) are compressed and indexed files prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
 
 Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
 
 Monitor the progress of the download in Utilities->Display Job Status.
 
-When you have finished installing ZIM's, click Install Content->**Restart Kiwix Server** so that it picks up the new ZIM's.
+When you have finished installing ZIM's, click Install Content->**Restart Kiwix Server** so that it picks up the new ZIMs.
 
 #### RACHEL
 
