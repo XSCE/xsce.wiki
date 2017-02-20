@@ -1,4 +1,4 @@
-This is the February 2017 release of Internet-in-a-Box, which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building digital libraries WITHOUT Internet!
+This is the February 2017 release of Internet-in-a-Box, which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries WITHOUT Internet!
 
 ### What's New?
 
