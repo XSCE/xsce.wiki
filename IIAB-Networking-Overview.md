@@ -1,10 +1,10 @@
-# IIAB/XSCE Networking Overview
+# IIAB Networking Overview
 
-The schoolserver community edition has three modes of operation:
+IIAB/XSCE has three possible modes of operation:
 
 * Appliance
 * Gateway
-* LanController
+* LAN Controller
 
 First one allows your server to behave like any other computer in the network,
 exposing the configured services. Can have a single network interface.
@@ -13,14 +13,14 @@ Gateway mode allows for creating a local area network, including dhcpd, content
 filtering using squid, DansGuardian and traffic shaping. Requires two or more
 network interfaces.
 
-LanController mode allows for creating a local area network, excluding dhcpd,
+LAN Controller mode allows for creating a local area network, excluding dhcpd,
 content filtering using squid and DansGuardian and traffic shaping.
 Can have a single network interface.
 
 The install by default finds the WAN device, defaulting to the "Appliance" mode.
 The install will try to find other devices for use with the LAN and if found
 defaults to "Gateway" mode. You need to make some adjustments to be able to use
-LanController as it will use all available network interfaces.
+LAN Controller as it will use all available network interfaces.
 
 ### List of open ports / services
 
