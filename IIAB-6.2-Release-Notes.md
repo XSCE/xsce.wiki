@@ -1,14 +1,14 @@
 This is the February 2017 release of Internet-in-a-Box, which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building digital libraries WITHOUT Internet!
 
-What's New?
+### What's New?
 
-Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) which is supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long-term support (LTS).
+Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, and long-term support (LTS).
 
 This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS, and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to lack of LTS (Long-Term Support).
 
 Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been shown.
 
-What's Upgraded?
+### What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
 * Sugarizer bumped from 0.7 to the dramatically improved 0.8: bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately, starting at [http://box/sugarizer](http://box/sugarizer)
@@ -20,6 +20,6 @@ What's Upgraded?
 * Improved rapid layout of content offerings (content packs appearing at http://box using) thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, allowing rapid deployment!)
 
 
-Known Problems
+### Known Problems
 
 On Raspberry Pi, when in "LAN Controller" mode (no internet connection), the Ethernet adapter does not pass data reliably. (Wi-Fi however appears reliable)
