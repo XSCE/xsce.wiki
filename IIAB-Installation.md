@@ -190,7 +190,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 ## Configuring the Server
 
-At this point should should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan or http://172.18.96.1 are instead necessary.
+At this point should should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan or http://172.18.96.1 may instead be necessary.
 
 To begin configuring the server connect to its Admin Console at http://box/admin (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
 
@@ -258,7 +258,7 @@ Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manuall
 
 #### Khan Academy Lite
 
-Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://box:8008](http://box:8008) or [http://box.lan:8008](http://box.lan:8008)
+Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://box:8008](http://box:8008) and [http://box.lan:8008](http://box.lan:8008)
 
 ### Add Content Manually
 
@@ -288,7 +288,7 @@ For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons
 
 * usb
 
-...which will appear under a URL like [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when teachers' sticks/drives are plugged into the server's USB ports.
+...which will appear under a URL like [http://box/usb](http://box/usb) when teachers' sticks/drives are plugged into the server's USB ports.  Some older phones may require [http://box.lan/usb](http://box.lan/usb) or http://172.18.96.1/usb
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system tries to unmount USB sticks/drives automagically.
 
