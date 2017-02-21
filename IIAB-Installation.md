@@ -254,9 +254,7 @@ When you have finished installing ZIM's, click Install Content->**Restart Kiwix 
 
 #### RACHEL
 
-As of release 6.0 a single set of [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) can be downloaded, unzipped, and moved to the proper directory by taking the Install Content->Get RACHEL menu option.
-
-You can monitor the progress with Utilities->Display Job Status.
+Instead [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
 
 #### Khan Academy Lite
 
