@@ -252,15 +252,15 @@ Monitor the progress of the download in Utilities->Display Job Status.
 
 When you have finished installing ZIM's, click Install Content->**Restart Kiwix Server** so that it picks up the new ZIMs.
 
-#### RACHEL
-
-Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
-
 #### Khan Academy Lite
 
 Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://box:8008](http://box:8008) and [http://box.lan:8008](http://box.lan:8008)
 
 ### Add Content Manually
+
+#### RACHEL
+
+Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
 
 #### Copy KA Lite Videos
 
