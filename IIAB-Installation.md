@@ -254,7 +254,7 @@ When you have finished installing ZIM's, click Install Content->**Restart Kiwix 
 
 #### RACHEL
 
-Instead [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
+Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
 
 #### Khan Academy Lite
 
