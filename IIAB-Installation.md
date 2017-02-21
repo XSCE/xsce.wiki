@@ -288,9 +288,9 @@ For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons
 
 * usb
 
-...which will appear under URL [http://box/usb](http://box/usb) when teachers' sticks/drives are plugged into the server's USB ports.  Warning: some older phones may require [http://box.lan/usb](http://box.lan/usb) or http://172.18.96.1/usb
+...which will appear under URL [http://box/usb](http://box/usb) when teachers' sticks/drives are plugged into the server's USB ports.  Warning: some older phones/devices may require [http://box.lan/usb](http://box.lan/usb) or http://172.18.96.1/usb
 
-Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the system tries to unmount USB sticks/drives automagically.
+Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the IIAB server should unmount USB sticks/drives automagically.
 
 For legacy support of the LibraryBox and PirateBox communities, teachers may also place content in these folder names on their USB sticks/drives:
 
