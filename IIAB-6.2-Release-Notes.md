@@ -20,6 +20,8 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been sho
 * Improved rapid layout of content offerings (content packs appearing at http://box using) thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, allowing rapid deployment!)
 
 
-### Known Problems
+### Known Issues
 
-On Raspberry Pi, when in "LAN Controller" mode (no internet connection), the Ethernet adapter does not pass data reliably. (Wi-Fi however appears reliable)
+* On Raspberry Pi, when in "LAN Controller" mode (no internet connection), the Ethernet adapter does not pass data reliably. (Wi-Fi however appears reliable)
+* "POWER OFF Server" button requently takes ~1.5 MIN in February 2017 (displaying "Deconfiguring network interfaces" for ~80 of those seconds typically, on these Medical IIAB RPi3's).  This is likely solvable, as it generally did NOT happen in January 2017, only a month prior on these very same systems.
+* "POWER OFF Server" button is visible within http://box/admin, but not clickable from an iPhone 5.  It works fine from an iPhone 6.
