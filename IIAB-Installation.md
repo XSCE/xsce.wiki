@@ -220,9 +220,9 @@ At this point you are ready to proceed to [Adding Content](#adding-content).
 
 Operator can select one of [three modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview):
 
-   * **Appliance** -- no firewall, no dhpcd, no dns, just a contributor to an already existing network
-   * **Gateway** -- does dhcpd (ip addresses),name lookup (dns), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn(dansguardian), site "whitelists" if wanted
-   * **LAN Controller** (Local Area Network) - In this mode, the server configures clients with ip addresses (dhcpd - dynamic host configuration protocol), name resolution (defines "box" and "schoolserver" for all clients)
+   * **Appliance** -- No firewall, no dhpcd, no DNS, just a contributor to an already existing network.
+   * **Gateway** -- Does dhcpd (IP addresses), name lookup (DNS), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn (DansGuardian), and site "whitelists" if wanted.
+   * **LAN Controller** (Local Area Network) -- In this mode, the server configures clients with IP addresses (dhcpd - dynamic host configuration protocol), name resolution (defines "box" and "schoolserver" for all clients, etc).
 
 Based upon selection of the above mode in the Admin Console, the IIAB/XSCE software will attempt to set up network connections. If "Appliance" mode is wanted, the network adapter will be set up. If "Gateway" is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector. If "LAN Controller" is selected, any adapter found will be act as server to any clients that might ask to connect.
 
