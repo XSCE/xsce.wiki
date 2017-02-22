@@ -13,7 +13,7 @@ You should start with a **minimal** install of your chosen OS and read the [part
 
 ## Hardware Platforms
 
-Theoretically IIAB/XSCE should run on any machine that can run CentOS 7 or Debian.
+Theoretically IIAB/XSCE should run on any machine that can run CentOS 7 or Debian, and close derivatives.
 
 In practice, IIAB/XSCE has been tested on the following platforms and configurations.
 
