@@ -30,4 +30,4 @@ There is a hierarchy of places to define variables in Ansible (progressing from 
   2. Variables can be defaulted in each role by the existence of a ``<role name>/defaults/main.yml`` file.
   1. At the root of the repo, there is a ``./vars/default_vars.yml`` which gives initial values for repo wide settings, and also many role specific ones. **Note:** this file may be overwritten by later releases, and should not be modified by the end user.
   1. End user changes should be made in ``./vars/local_vars.yml`` using a text editor such as vi, nano, or emacs.
-  1. Changes made in the Admin Console ([http://box/admin](http://box/admin)) take precedence ahead of all the above &mdash; after Configure menu -> "Install Configured Options" has completed successfully &mdash; as can be monitored within Utilities menu -> "Display Job Status".
+  1. Changes made in the Admin Console ([http://box/admin](http://box/admin)) take precedence over all above &mdash; after Configure menu -> "Install Configured Options" has completed successfully &mdash; as can be monitored within Utilities menu -> "Display Job Status".
