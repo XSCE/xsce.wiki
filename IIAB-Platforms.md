@@ -7,6 +7,7 @@
 * CentOS 7.3 64-bit version (testing greatly appreciated)
 * Fedora 22 (for XSCE 6.1)
 * Fedora 18 32-bit on XO laptops
+* Ubuntu Server 16.04.2 LTS (viable, but contact holt @ laptop.org)
 
 You should start with a **minimal** install of your chosen OS and read the [partition scheme](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) below.
 
