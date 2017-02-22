@@ -39,8 +39,8 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 
 Edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the following 2 lines:
 
-    services_externally_visible: True     (permits ports like kiwix-serve's 3000 & an KA Lite's 8008 over Ethernet, as campuses/SOHO/families often need)
-    xsce_gateway_enabled: False           (blocks free WiFi Internet to random passersby)
+    services_externally_visible: True     (opens ports like kiwix-serve's 3000 & an KA Lite's 8008 over Ethernet, as campuses/SOHO/families often need)
+    xsce_gateway_enabled: False           (blocks random passersby who connect over Wi-Fi from reaching the live Internet, while still permitting them access to all local content)
 
 Then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes about 25min to complete on RPi3, done!)
 
