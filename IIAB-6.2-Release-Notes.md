@@ -11,6 +11,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 ### What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
+* Many digital security updates.  We recommend you use a very recent version of Raspbian, Debian as your underlying OS &mdash; or help us to better test on CentOS and Ubuntu Server, if you can!
 * [Sugarizer](http://sugarizer.org) bumped from 0.7 to the dramatically improved 0.8: bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately, starting at [http://box/sugarizer](http://box/sugarizer)
 * An hourly restart of kiwix-serve now eases teachers' burdens.  kiwix-serve was sometimes unreliable, preventing access to Wikipedia and educational videos.  This is now far more reliable (for offline Wikipedia, videos etc) so teachers/librarians/learners can keep focus on *learning* instead of IT headaches.
 * USB sticks/drives (thumb drives, or full USB-connected drives) permit teachers/librarians to [instantly share lesson materials](https://github.com/XSCE/xsce/wiki/IIAB-Installation#external-usbdrive-content) from their own USB sticks/drives.  This ad hoc content is instantly available to all kids at [http://box/usb](http://box/usb) as soon as the USB stick/drive is inserted into the server.  Better yet, teachers can take back their own USB sticks/drives whenever their need to run, without bureaucracy.
