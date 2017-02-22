@@ -4,7 +4,7 @@
 
 IIAB/XSCE has several different approaches to the home page or portal:
 
-* /home/index.html - began with Release 6.1 and dynamically generates a menu based on an array of menu items (see "Dynamic Menuing" below) using JavaScript.
+* /home/index.html - began with Release 6.1 and dynamically generates a menu based on an array of menu items (see "Dynamic Menuing Overview" below) using JavaScript.
 
 * /wordpress - if installed and enabled WordPress can be used as the home page.
 
@@ -12,7 +12,7 @@ IIAB/XSCE has several different approaches to the home page or portal:
 
 Any one of these can be selected using the Admin Console option Configure->Server Portal.
 
-## Dynamic Menuing
+## Dynamic Menuing Overview
 
 Instead of hand coding /home/index.html, Dynamic Menuing allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from your peers.
 
