@@ -284,7 +284,7 @@ Schools/Clinics often have custom learning materials they want "permanently" sha
 
 #### External USB/Drive Content
 
-For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons, etc) can also be placed on a USB stick or drive, within a folder named:
+For spontaneous (ad hoc) access to materials, teacher content (handouts, lessons, etc) these can be placed on a USB stick or drive, within a folder named:
 
 * usb
 
