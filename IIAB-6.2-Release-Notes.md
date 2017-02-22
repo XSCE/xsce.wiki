@@ -16,7 +16,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 * An hourly restart of kiwix-serve now eases teachers' burdens.  kiwix-serve was sometimes unreliable, preventing access to Wikipedia and educational videos.  This is now far more reliable (for offline Wikipedia, videos etc) so teachers/librarians/learners can keep focus on *learning* instead of IT headaches.
 * USB sticks/drives (thumb drives, or full USB-connected drives) permit teachers/librarians to [instantly share lesson materials](https://github.com/XSCE/xsce/wiki/IIAB-Installation#external-usbdrive-content) from their own USB sticks/drives.  This ad hoc content is instantly available to all kids at [http://box/usb](http://box/usb) as soon as the USB stick/drive is inserted into the server.  Better yet, teachers can take back their own USB sticks/drives whenever their need to run, without bureaucracy.
 * Training is much simplified, as [http://box](http://box) almost always works to visit your Internet-in-a-Box digital library.  In the place of older long-winded URLs like http://schoolserver.lan and http://172.18.96.1
-* Many optimizations to Admin Console (http://box/admin) now permit cleaner server installation and maintenance.
+* Many optimizations to Internet-in-a-Box's Admin Console [http://box/admin](http://box/admin) now permit cleaner server installation and maintenance.
 * OpenStreetMap installation is streamlined, thanks to [xsce-factory](https://github.com/tim-moody/xsce-factory) toolkit/scripts.
 * Rapid layout of content packs on your custom [http://box](http://box) portal, thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, toward rapid deployment!)
 
