@@ -17,7 +17,7 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 The menu is determined by an array at the top of index.html, which is expected to be /home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
 The menuing system itself is in /opt/iiab-menu. These files are kept in a separate git repo named [iiab-menu](
-https://github.com/tim-moody/iiab-menu) (in future at https://github.com/iiab/iiab-menu). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
+https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
 
 ## Menu Definitions
 
@@ -25,7 +25,7 @@ A menu item definition consists of a json and an optional html fragment file, wh
 
 <2 char lang code of menu item (may be different from content)>\-\<generic zim or module name which may have inherent language embedded in it; must separate parts with underscores\>.json
 
-e.g. kn-wikipedia_kn_medicine.json is a menu item for the Kannada medical wiki where the title and description are (theoretically) in Kannada, whereas en-wikipedia_kn_medicine.json would be an English menu item for the Kannada medical wiki.  In the future we may have a CMS that allows these to be selected visually and edited, but for now the easiest method is to browse index-dynamic.html and get the name from the generated html.  **More or less all names are in index-dynamic.html .**
+e.g. kn-wikipedia_kn_medicine.json is a menu item for the medical wiki in the Kannada language, where the title and description are (theoretically) in Kannada, whereas en-wikipedia_kn_medicine.json would be an English menu item for the Kannada medical wiki.  In future we may have a CMS that allows these to be selected visually and edited, but for now the easiest method is to browse index-dynamic.html and get the name from the generated html.  **More or less all names are in index-dynamic.html**
 
 There is also a menu-def json file named _menudef-template.json which has the various fields with comments.
 
@@ -35,7 +35,7 @@ There is a separate directory iiab-menu/local in which locally modified versions
 
 ## Html Fragments
 
-The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> structures, but they can be created manually as long as they don't break ajax.  The php href code was replaced with ##HREF-BASE## when the file was extracted from rachel-index.php and is dynamically rewritten with the appropriate href at run time.
+The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> structures, but they can be created manually as long as they don't break Ajax.  The php href code was replaced with ##HREF-BASE## when the file was extracted from rachel-index.php and is dynamically rewritten with the appropriate href at run time.
 
 ## Menu Definition Template
 
