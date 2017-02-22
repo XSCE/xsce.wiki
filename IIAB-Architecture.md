@@ -37,4 +37,4 @@ There is a hierarchy of places to define variables in Ansible (progressing from 
 
 ### Documentation
 
-A growing collection of Internet-in-a-Box technical support docs (and eventually videos) are being made available for offline users as well, at [http://box/info](http://box/info)
+A growing collection of Internet-in-a-Box [technical support docs](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_technical_documentation_exists.3F) (and eventually videos) are being made available for offline users as well, at [http://box/info](http://box/info)
