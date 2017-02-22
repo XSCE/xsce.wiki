@@ -1,3 +1,5 @@
+# Internet-in-a-Box (IIAB/XSCE) Architecture
+
 ## What is Configuration?
 Building an IIAB/XSCE server requires a number of steps, and there is usually some configuration required at each step.
   1. Choice of OS (operating system), keyboard layout, disk format, and partitioning. XSCE/IIAB has [partitioning requirements](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning).
