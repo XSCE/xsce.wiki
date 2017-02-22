@@ -42,4 +42,6 @@ Edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the following 2 l
     services_externally_visible: True     (permits ports like kiwix-serve's 3000 & an KA Lite's 8008 over Ethernet, as campuses/SOHO often need)
     xsce_gateway_enabled: False           (blocks free WiFi Internet to random passersby)
 
-Then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes about 25min to complete on RPi3, done!)  The recommended way to do this is: log in to http://box/admin -> Configure menu -> Install Configured Options button.  Then monitor progress within http://box/admin -> Utilities menu -> Display Job Status.
+Then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes about 25min to complete on RPi3, done!)
+
+Operators should generally not run Ansible from the command line, but as follows: log in to http://box/admin -> Configure menu -> Install Configured Options button &mdash; then monitoring progress (about 25min on a RPi3) within http://box/admin -> Utilities menu -> Display Job Status.
