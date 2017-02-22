@@ -4,7 +4,7 @@
 
 IIAB/XSCE has several different approaches to the home page or portal:
 
-* /home/index.html - began with Release 6.1 and dynamically generates a menu based on an array of menu items (see "Dynamic Menuing Overview" below) using JavaScript.
+* /home/index.html - see "Dynamic Menuing" below: dynamically generates a menu based on an array of menu items using JavaScript.
 
 * /wordpress - if installed and enabled WordPress can be used as the home page.
 
@@ -12,9 +12,9 @@ IIAB/XSCE has several different approaches to the home page or portal:
 
 Any one of these can be selected using the Admin Console option Configure->Server Portal.
 
-## Dynamic Menuing Overview
+## Dynamic Menuing instead of hand coding index.html
 
-Instead of hand coding /home/index.html, Dynamic Menuing allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from your peers.
+Instead of hand coding /home/index.html, Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from your peers -- so they appear as your school/library/clinic wants, at [http://box](http://box).  Bonus: if users choose http://172.18.96.1 (or any other base URL!) ports like kiwix-serve's 3000 and KA Lite's 8008 are then updated live by JavaScript inside the HTML, e.g. to http://172.18.96.1:3000 and http://172.18.96.1:8008
 
 The menu is determined by an array at the top of index.html, which is expected to be /home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
