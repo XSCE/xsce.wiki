@@ -4,7 +4,7 @@
 
 IIAB/XSCE has several different approaches to the home page or portal, inside /library/www/html:
 
-* /home/index.html - see "Dynamic Menuing" below: dynamically generates a menu based on an array of menu items using JavaScript.
+* /home/index.html - dynamically generates a menu of your Content Packs: see "Dynamic Menuing" below.
 
 * /wordpress - if installed and enabled WordPress can be used as the home page.
 
@@ -14,7 +14,9 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 
 ## Dynamic Menuing instead of hand coding index.html
 
-Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from (and for) your peers -- so they appear as your school/library/clinic wants, at [http://box](http://box).  Bonus: if users prefer http://box.lan, http://172.18.96.1 or http://hogwarts (or any other base URL that works) then ports like kiwix-serve's 3000 and KA Lite's 8008 are updated live by JavaScript inside the HTML, e.g. to http://hogwarts:3000 and http://hogwarts:8008
+Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of Content Packs -- so they appear as your school/library/clinic wants, at [http://box](http://box).  Dynamic Menuing uses JavaScript to auto-generate this menu of Content Packs, based on an array of menu items.
+
+Bonus: if users prefer http://box.lan, http://172.18.96.1 or http://hogwarts (or any other base URL that works, as your network topology evolves) then important ports like kiwix-serve's 3000 and KA Lite's 8008 continue to work, as they are updated live by JavaScript inside the HTML, e.g. to http://hogwarts:3000 and http://hogwarts:8008
 
 The menu is determined by an array at the top of index.html, which is expected to be /library/www/html/home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
