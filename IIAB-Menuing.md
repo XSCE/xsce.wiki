@@ -37,7 +37,7 @@ These files are in **/library/www/html/iiab-menu/menu-defs**
 
 There is a separate directory iiab-menu/local in which locally modified versions of these files may be stored so that they will not be overwritten when cp-menus is run, but will instead be merged in.
 
-## Html Fragments
+## HTML Fragments
 
 The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> structures, but they can be created manually as long as they don't break Ajax.  The php href code was replaced with ##HREF-BASE## when the file was extracted from rachel-index.php and is dynamically rewritten with the appropriate href at run time.
 
