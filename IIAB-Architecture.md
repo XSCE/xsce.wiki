@@ -2,7 +2,7 @@
 
 ## Anatomy 101: Critical Server Internals & Configuration Overview
 
-Building an IIAB/XSCE server requires a number of steps, and there is usually some configuration required at each step.
+Building an IIAB/XSCE server requires a number of steps, and there is usually some configuration required at each step:
   1. Choice of OS (operating system), keyboard layout, disk format, and partitioning. XSCE/IIAB has [partitioning requirements](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning).
   2. IIAB/XSCE takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "cd /opt/schoolserver/xsce" then "./runansible").
 
