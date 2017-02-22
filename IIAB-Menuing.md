@@ -40,7 +40,7 @@ The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> st
 Here is the template as of February 2017:
 
     {
-    "intended_use":"", //must be one of zim, html, webroot, osm, kalite
+    "intended_use" : "", //must be one of zim, html, webroot, osm, kalite
     "lang" : "en", // 2 or 3 char code of language of content; may be different from menu item
     "logo_url" : "", // assumed to be relative to /common/images
     "menu_item_name" : "", // must be the name of this file (without .json); is the unique, logical name of this menu item, e.g. en-wikipedia_ar_all, ar-osm, en-hesperian
@@ -48,8 +48,8 @@ Here is the template as of February 2017:
     "start_url" : "" // optional suffix to base href without leading slash
     "zim_name" : "", // generic zim name with out YYYY-MM version suffix
     "title" : "", // localized title for link
-    "description":"", // expanded text for link
-    "extra_html":"<menu_item_name>.html", // optional free form html for submenu or other use
+    "description" : "", // expanded text for link
+    "extra_html" : "<menu_item_name>.html", // optional free form html for submenu or other use
                                      // be careful of embedded quotes, brackets or other characters that will break json
-    "apk_file":"<apk file without full path>" // optional
+    "apk_file" : "<apk file without full path>" // optional
     }
