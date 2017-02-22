@@ -13,7 +13,7 @@ Building an IIAB/XSCE server requires a number of steps, and there is usually so
      3. [Install Content](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/InstContent.rst)
      1. [Utilities](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Utilities.rst)
 
-By default, most software required by the IIAB/XSCE server is installed during the text mode (step #2), but not enabled.  Then the enabling of services, and loading of content is done during step #3.
+By default, most software required by the IIAB/XSCE server is installed during the text mode (step #2), but not enabled.  Then the enabling of services, and loading of content, is done during step #3.
  
 ### Detailed Description of Ansible control variables
 The ./vars/default_vars.yml is the first place to look for variables that might control the install process. But the place to make any changes is in ./vars/local_vars.yml. Any variable assignments you make in local_vars.yml will override values in ./vars/default_vars.yml
