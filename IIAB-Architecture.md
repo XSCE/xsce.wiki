@@ -24,7 +24,7 @@ The ./vars/default_vars.yml (typically within /opt/schoolserver/xsce) is the fir
 In general, there is a ``<role name>_install`` and a ``<role name>_enabled`` variable for each role. (The roles can be found in the directories under /opt/schoolserver/xsce/roles/). For most roles, during the text mode install phase, the install variable is set to ``True``, and the enabled variable is set to ``False``.
 
 #### Variable Precedence
-There is a hierarchy of places to define variables in ansible (progressing from lowest to highest priority):
+There is a hierarchy of places to define variables in Ansible (progressing from lowest to highest priority):
 
   1. The setup module explores hardware, and defines a large number of variables. All of these have the prefix: "ansible_".
   2. Variables can be defaulted in each role by the existence of a ``<role name>/defaults/main.yml`` file.
