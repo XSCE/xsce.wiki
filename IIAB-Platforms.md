@@ -1,4 +1,4 @@
-# Internet-in-a-Box / XSCE Platforms
+# Internet-in-a-Box (IIAB/XSCE) Platforms
 
 ## Operating Systems
 
