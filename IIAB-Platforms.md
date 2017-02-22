@@ -8,7 +8,7 @@
 * Fedora 22 (for XSCE 6.1)
 * Fedora 18 32-bit on XO laptops
 
-You should start with a **minimal** install of your chosen OS and read the partition scheme below.
+You should start with a **minimal** install of your chosen OS and read the [partition scheme](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) below.
 
 ## Hardware Platforms
 
