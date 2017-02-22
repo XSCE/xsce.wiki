@@ -34,3 +34,12 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 | TCP      | 8080                      |        idmgr         |
 | TCP      | 8089                      |    sugarizer         |
 | TCP      | 27018                     |    mongodb           |
+
+### Common Customizations
+
+Edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the following 2 lines:
+
+    `services_externally_visible: True`      (permits ports 3000 & 8008 over Ethernet, as campuses often need)
+    `xsce_gateway_enabled: False`            (blocks free WiFi Internet to random passersby)
+
+Then "cd /opt/schoolserver/xsce" followed by "./runansible" (takes about 25min to complete on RPi3, done!)
