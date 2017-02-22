@@ -14,7 +14,7 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 
 The menu is determined by an array at the top of index.html, which is expected to be /home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
-The menuing system itself is in /opt/iiab-menu. These files are kept in a separate git repo named iiab-menu. That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
+The menuing system itself is in /opt/iiab-menu. These files are kept in a separate git repo named [iiab-menu](https://github.com/iiab/iiab-menu). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
 
 ## Menu Definitions
 
