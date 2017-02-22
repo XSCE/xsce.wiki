@@ -4,7 +4,7 @@
 
 IIAB/XSCE has several different approaches to the home page or portal, inside /library/www/html:
 
-* /home/index.html - dynamically generates a menu of your Content Packs: see "Dynamic Menuing" below.
+* /home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
 
 * /wordpress - if installed and enabled WordPress can be used as the home page.
 
