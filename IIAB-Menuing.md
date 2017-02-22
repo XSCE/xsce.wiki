@@ -50,6 +50,6 @@ Here is the template as of February 2017:
     "title" : "", // localized title for link
     "description" : "", // expanded text for link
     "extra_html" : "<menu_item_name>.html", // optional free form html for submenu or other use
-                                     // be careful of embedded quotes, brackets or other characters that will break json
+                   // be careful of embedded quotes, brackets or other characters that will break json
     "apk_file" : "<apk file without full path>" // optional
     }
