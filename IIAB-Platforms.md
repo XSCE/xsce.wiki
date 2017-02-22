@@ -2,7 +2,7 @@
 
 ## Operating Systems
 
-* Raspbian on Raspberry Pi 2 and 3 (2017-1-11 versions, desktop or headless)
+* Raspbian on Raspberry Pi 2 and 3 (2017-01-11 versions, desktop or headless)
 * Debian 8.7 Jessie
 * CentOS 7.3 64-bit version (testing greatly appreciated)
 * Fedora 22 (for XSCE 6.1)
