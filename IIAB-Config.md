@@ -1,7 +1,7 @@
 ## What is Configuration?
 Building an IIAB/XSCE server requires a number of steps, and there is usually some configuration required at each step.
   1. Choice of OS (operating system), keyboard layout, disk format, and partitioning. XSCE/IIAB has [partitioning requirements](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning).
-  2. IIAB/XSCE takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "./runansible").
+  2. IIAB/XSCE takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "cd /opt/schoolserver/xsce" then "./runansible").
 
  There is some automatic configuration built into IIAB/XSCE, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the discussion of [server modes](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview#iiab-networking-overview).
 
@@ -16,7 +16,7 @@ Building an IIAB/XSCE server requires a number of steps, and there is usually so
 By default, most software required by the IIAB/XSCE server is installed during the text mode (step #2), but not enabled.  Then the enabling of services, and loading of content, is done during step #3.
  
 ### Detailed Description of Ansible control variables
-The ./vars/default_vars.yml is the first place to look for variables that might control the install process. But the place to make any changes is in ./vars/local_vars.yml. Any variable assignments you make in local_vars.yml will override values in ./vars/default_vars.yml
+The ./vars/default_vars.yml (typically within /opt/schoolserver/xsce) is the first place to look for variables that might control the install process. But the place to make any changes is in ./vars/local_vars.yml. Any variable assignments you make in local_vars.yml will override values in ./vars/default_vars.yml
 
 In general, there is a ``<role name>_install`` and a ``<role name>_enabled`` variable for each role. (The roles can be found in the directories under /opt/schoolserver/xsce/roles/). For most roles, during the text mode install phase, the install variable is set to ``True``, and the enabled variable is set to ``False``.
 
