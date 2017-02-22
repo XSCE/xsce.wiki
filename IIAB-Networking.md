@@ -1,3 +1,5 @@
+# Internet-in-a-Box (IIAB/XSCE) Networking
+
 IIAB/XSCE has [three possible modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Installation#supported-network-modes):
 
 * Appliance
