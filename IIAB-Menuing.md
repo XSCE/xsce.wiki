@@ -2,7 +2,7 @@
 
 ## Overview
 
-IIAB/XSCE has several different approaches to the home page or portal:
+IIAB/XSCE has several different approaches to the home page or portal, inside /library/www/html:
 
 * /home/index.html - see "Dynamic Menuing" below: dynamically generates a menu based on an array of menu items using JavaScript.
 
@@ -14,12 +14,12 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 
 ## Dynamic Menuing instead of hand coding index.html
 
-Instead of hand coding /home/index.html, Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from your peers -- so they appear as your school/library/clinic wants, at [http://box](http://box).  Bonus: if users choose http://172.18.96.1 (or any other base URL!) ports like kiwix-serve's 3000 and KA Lite's 8008 are then updated live by JavaScript inside the HTML, e.g. to http://172.18.96.1:3000 and http://172.18.96.1:8008
+Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of Content Packs that you've downloaded and obtained from (and for) your peers -- so they appear as your school/library/clinic wants, at [http://box](http://box).  Bonus: if users prefer http://box.lan, http://172.18.96.1 or http://hogwarts (or any other base URL that works) then ports like kiwix-serve's 3000 and KA Lite's 8008 are updated live by JavaScript inside the HTML, e.g. to http://hogwarts:3000 and http://hogwarts:8008
 
-The menu is determined by an array at the top of index.html, which is expected to be /home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
+The menu is determined by an array at the top of index.html, which is expected to be /library/www/html/home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
 The menuing system itself is in /opt/iiab-menu. These files are kept in a separate git repo named [iiab-menu](
-https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home.
+https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home
 
 ## Menu Definitions
 
