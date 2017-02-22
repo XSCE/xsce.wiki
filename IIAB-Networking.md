@@ -2,18 +2,12 @@
 
 IIAB/XSCE has [three possible modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Installation#supported-network-modes):
 
-* Appliance
-* Gateway
-* LAN Controller
-
-"Appliance" mode allows your server to behave like any other computer in the network,
-exposing the configured services. Can have a single network interface.
-
-"Gateway" mode allows for creating a local area network, including dhcpd, content
+* **Appliance** - allows your server to behave like any other computer in the network,
+exposing the configured services. Can have a single network interface. 
+* **Gateway** - allows for creating a local area network, including dhcpd, content
 filtering using squid, DansGuardian and traffic shaping. Requires two or more
 network interfaces.
-
-"LAN Controller" mode allows for creating a local area network, excluding dhcpd,
+* **LAN Controller** - allows for creating a local area network, excluding dhcpd,
 content filtering using squid and DansGuardian and traffic shaping.
 Can have a single network interface.
 
