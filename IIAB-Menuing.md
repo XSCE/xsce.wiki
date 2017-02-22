@@ -42,10 +42,10 @@ The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> st
 Here is the template as of February 2017:
 
     {
-    "intended_use" : "", //must be one of zim, html, webroot, osm, kalite
+    "intended_use" : "", // must be one of zim, html, webroot, osm, kalite
     "lang" : "en", // 2 or 3 char code of language of content; may be different from menu item
     "logo_url" : "", // assumed to be relative to /common/images
-    "menu_item_name" : "", // must be the name of this file (without .json); is the unique, logical name of this menu item, e.g. en-wikipedia_ar_all, ar-osm, en-hesperian
+    "menu_item_name" : "", // MUST be the name of this file (without .json); is the unique, logical name of this menu item, e.g. en-wikipedia_ar_all, ar-osm, en-hesperian
     "moddir" : "", // for html modules is the directory under /modules
     "start_url" : "" // optional suffix to base href without leading slash
     "zim_name" : "", // generic zim name with out YYYY-MM version suffix
