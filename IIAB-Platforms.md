@@ -25,13 +25,13 @@ Mini PC's are typically configured with 4 to 8 GB RAM and 500 GB to 1TB of inter
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
-OLPC laptop with an external SD card of 32, 64, or 128 GB and a subset of the content found on machines with more storage or with an external hard drive.
+OLPC laptop with an SD card of 32, 64, or 128 GB and a subset of the content found on machines with more storage or with an external hard drive.
 
 - Only Fedora 18 available.
 
 #### Raspberry Pi 2 and 3
 
-1 GB RAM with an external microSD card of 32, 64, or 128 GB.  Four USB ports allow the addition of Ethernet dongles, a Wi-Fi adapter, and possibly additional storage.
+1 GB RAM with a microSD card of 32, 64, or 128 GB.  Four USB ports allow the addition of Ethernet dongles, a Wi-Fi adapter, and possibly additional storage.
 
 - Tested with Raspbian especially
 
