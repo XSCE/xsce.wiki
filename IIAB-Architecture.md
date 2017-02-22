@@ -35,6 +35,6 @@ There is a hierarchy of places to define variables in Ansible (progressing from 
   1. End user changes should be made in ``./vars/local_vars.yml`` using a text editor such as vi, nano, or emacs.
   1. Changes made in the Admin Console ([http://box/admin](http://box/admin)) take precedence over all above &mdash; after Configure menu -> "Install Configured Options" has completed successfully &mdash; as can be monitored within Utilities menu -> "Display Job Status".
 
-#### Documentation
+### Documentation
 
 A growing collection of Internet-in-a-Box technical support docs (and eventually videos) are being made available for offline users as well, at [http://box/info](http://box/info)
