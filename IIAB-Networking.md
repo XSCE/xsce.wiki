@@ -23,7 +23,7 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 | TCP      | 22                        |    sshd                           |
 | TCP      | 80                        | web server                        |
 | TCP      | 631                       | cups                              |
-| TCP      | 873                       | xs-rsync (xinetd, for legacy XOs) |
+| TCP      | 873                       | xinetd (xs-rsync, for legacy XOs) |
 | TCP      | 3000                      |     kiwix-serve                   |
 | TCP      | 3128                      | squid / dansguardian              |
 | TCP      | 3130                      |       squid                       |
