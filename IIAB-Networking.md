@@ -42,4 +42,4 @@ Many of us edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the fo
 
 Note the above will likely be unnecessary starting early/mid-2017, as this is likely to become the default.  In any case, remember to then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes ~30min to complete on RPi3, done!)
 
-Or, the essential 6 "post-install" roles of Ansible 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (about 25min on RPi3) within Utilities menu -> Display Job Status.
+Or, the essential 6 "post-install" roles of Ansible 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (~25min on RPi3) within Utilities menu -> Display Job Status.
