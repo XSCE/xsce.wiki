@@ -40,6 +40,6 @@ Many of us edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the fo
     services_externally_visible: True     (opens ports over WAN/Ethernet for kiwix-serve [3000] & KA Lite [8008], as campuses/SOHO/families often need)
     xsce_gateway_enabled: False           (blocks all users connecting via LAN/Wi-Fi from reaching the live Internet, while still permitting them access to all local content)
 
-Note the above will likely be unnecessary starting in the spring of 2017, as this is likely to become the default.  In any case, remember to then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes ~30min to complete on RPi3, done!)
+Note the above will likely be unnecessary starting early/mid-2017, as this is likely to become the default.  In any case, remember to then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes ~30min to complete on RPi3, done!)
 
 Or, the essential 6 "post-install" roles of Ansible 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (about 25min on RPi3) within Utilities menu -> Display Job Status.
