@@ -4,7 +4,7 @@
 
 * Raspbian on Raspberry Pi 2 and 3 (2017-01-11 versions, desktop or headless)
 * Debian 8.7 Jessie
-* CentOS 7.3 64-bit version (testing greatly appreciated)
+* CentOS 7.3 64-bit version (testing would be greatly appreciated)
 * Fedora 22 (for XSCE 6.1)
 * Fedora 18 32-bit on XO laptops
 * Ubuntu Server 16.04.2 LTS (viable, but contact holt @ laptop.org)
