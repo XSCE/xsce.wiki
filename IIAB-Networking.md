@@ -18,22 +18,20 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 
 ### List of open ports / services
 
-|Protocol  | Port                      |Service               |
-|:--------:|:-------------------------:|----------------------|
-| TCP      | 22                        |    sshd              |
-| TCP      | 80                        | httpd-xs             |
-| TCP      | 631                       | cups                 |
-| TCP      | 873                       | xs-rsync (xinetd)    |
-| TCP      | 3000                      |     kiwix-serve      |
-| TCP      | 3128                      | squid / dansguardian |
-| TCP      | 3130                      |       squid          |
-| TCP      | 5000                      |     xs-authserver    |
-| TCP      | 4369,47893,5280,5222,5223 |    ejabberd-xs       |
-| TCP      | 8000                      | sugar-stats-server   |
-| TCP      | 8008                      |  kalite-serve        |
-| TCP      | 8080                      |        idmgr         |
-| TCP      | 8089                      |    sugarizer         |
-| TCP      | 27018                     |    mongodb           |
+|Protocol  | Port                      |Service                 |
+|:--------:|:-------------------------:|------------------------|
+| TCP      | 22                        |    sshd                |
+| TCP      | 80                        | web server             |
+| TCP      | 631                       | cups                   |
+| TCP      | 873                       | xs-rsync (xinetd)      |
+| TCP      | 3000                      |     kiwix-serve        |
+| TCP      | 3128                      | squid / dansguardian   |
+| TCP      | 3130                      |       squid            |
+| TCP      | 4369,47893,5280,5222,5223 |    ejabberd-xs         |
+| TCP      | 8008                      |  kalite-serve          |
+| TCP      | 8080                      | idmgr (for lefacy XOs) |
+| TCP      | 8089                      |    sugarizer           |
+| TCP      | 27018                     |    mongodb             |
 
 ### Common Customizations
 
