@@ -10,7 +10,7 @@ Building an IIAB/XSCE server requires a number of steps, and there is usually so
 
  There is some automatic configuration built into IIAB/XSCE, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the discussion of [server modes](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview#iiab-networking-overview).
 
- There is also the option of setting a large array of variables that govern the detailed installation process. In most cases, the supplied defaults will be sufficient. Any changes to defaults should be placed in [``./vars/local_vars.yml``](https://github.com/XSCE/xsce/blob/master/docs/VARIABLES.rst) within /opt/schoolserver/xsce (See details of [variable precedence](#variable-precedence) below).
+ There is also the option of setting a large array of variables that govern the detailed installation process. In most cases, the supplied defaults will be sufficient. Any changes to defaults should be placed in [``./vars/local_vars.yml``](http://wiki.laptop.org/go/XS_Community_Edition/local_vars.yml) within /opt/schoolserver/xsce (See details of [variable precedence](#variable-precedence) below).
 
   3. The Admin Console is the Graphical User Interface (when you log in to [http://box/admin](http://box/admin)) for making most configuration changes.  There is also a HELP menu system in the Admin Console itself, reproduced in full here:
      1. [Overview](https://github.com/XSCE/xsce/blob/release-6.2/roles/xsce-admin/files/console/help/Overview.rst)
