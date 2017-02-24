@@ -44,4 +44,4 @@ Note the above will likely be unnecessary starting early/mid-2017, as this is li
 
 Or, the essential 6 "post-install" roles of Ansible's 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (~25min on RPi3) within Utilities menu -> Display Job Status.
 
-Read more about local_vars.yml within [IIAB Architecture](https://github.com/XSCE/xsce/wiki/IIAB-Architecture) and our [Frequently Asked Questions](http://schoolserver.org/faq).
+Read more about `local_vars.yml` within [IIAB Architecture](https://github.com/XSCE/xsce/wiki/IIAB-Architecture) and our [Frequently Asked Questions](http://schoolserver.org/faq).
