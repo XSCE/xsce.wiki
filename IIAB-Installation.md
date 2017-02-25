@@ -292,10 +292,6 @@ For spontaneous (ad hoc) access to materials and teacher content (handouts, less
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the IIAB server should unmount USB sticks/drives automagically.
 
-For legacy support of the LibraryBox and PirateBox communities, teachers may also place content in these folder names on their USB sticks/drives:
-
-* share
-* Share
-* Pirateshare/Share
+For legacy support of the LibraryBox and PirateBox communities, teachers may also place content in folder names {share, Share, Pirateshare/Share} on their USB sticks/drives.
 
 See "[Can teachers display their own content?](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#Can_teachers_display_their_own_content.3F)" within the [FAQ (Frequently Asked Questions)](http://schoolserver.org/FAQ) for more information.
