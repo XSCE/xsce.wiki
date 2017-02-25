@@ -19,7 +19,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 * Many optimizations to Internet-in-a-Box's Admin Console [http://box/admin](http://box/admin) now permit cleaner server installation and maintenance.
 * OpenStreetMap installation is streamlined, thanks to [xsce-factory](https://github.com/tim-moody/xsce-factory) toolkit/scripts.
 * Rapid layout of content packs on your custom [http://box](http://box) portal, thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, toward rapid deployment!)
-* Dramatically improved documentation available for offline operators/contributors as well, at [http://box/info](http://box/info)
+* Dramatically improved documentation available for in-field offline operators/contributors, at [http://box/info](http://box/info)
 
 ### Known Issues
 
