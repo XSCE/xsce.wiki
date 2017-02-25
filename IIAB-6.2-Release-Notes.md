@@ -18,7 +18,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 * Training is much simplified, as [http://box](http://box) works as a universal portal/menu for users of your Internet-in-a-Box digital library, for most every personal device.  In the place of older long-winded URLs like http://schoolserver.lan.  _Note however that [http://box.lan](http://box.lan) or http://172.18.96.1 is sometimes still necessary when visiting from older smartphones and browsers._
 * Many optimizations to Internet-in-a-Box's Admin Console [http://box/admin](http://box/admin) now permit cleaner server installation and maintenance.
 * OpenStreetMap installation is streamlined, thanks to [iiab-factory](https://github.com/iiab/iiab-factory) toolkit/scripts.
-* Rapid layout of content packs on your custom [http://box](http://box) portal, thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, toward rapid deployment!)
+* Rapid customization of your server's home page layout (i.e. re-ordering of your Content Packs at [http://box](http://box)) thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, toward rapid deployment!)
 * Our [FAQ (Frequently Asked Questions)](http://schoolserver.org/FAQ) was completely overhauled.  Also [dramatically improved documentation](https://github.com/xsce/xsce/wiki) is now available to in-field offline operators/contributors, at [http://box/info](http://box/info)
 
 ### Known Issues
