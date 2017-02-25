@@ -19,7 +19,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 * Many optimizations to Internet-in-a-Box's Admin Console [http://box/admin](http://box/admin) now permit cleaner server installation and maintenance.
 * OpenStreetMap installation is streamlined, thanks to [iiab-factory](https://github.com/iiab/iiab-factory) toolkit/scripts.
 * Rapid layout of content packs on your custom [http://box](http://box) portal, thanks to improved [Dynamic Menuing](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) (no more HTML coding required, toward rapid deployment!)
-* Our [FAQ (Frequently Asked Questions)](http://schoolserver.org/FAQ) was completely overhauled.  Also dramatically improved documentation is now available to in-field offline operators/contributors, at [http://box/info](http://box/info)
+* Our [FAQ (Frequently Asked Questions)](http://schoolserver.org/FAQ) was completely overhauled.  Also [dramatically improved documentation](https://github.com/xsce/xsce/wiki) is now available to in-field offline operators/contributors, at [http://box/info](http://box/info)
 
 ### Known Issues
 
