@@ -72,14 +72,14 @@ Here is the complete list of the steps required. Some may already be done.
          cd /opt/schoolserver
          git clone https://github.com/xsce/xsce --branch release-6.2 --depth 1
          cd /opt/schoolserver/xsce
-         # install ansible
+         # the following will install the correct version of ansible
          ./scripts/ansible
          ./runansible
 
       Or this can be automated via the following:
    
-           apt-get install -y curl
-           curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
+         apt-get install -y curl
+         curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
       
    1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
 
