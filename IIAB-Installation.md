@@ -83,7 +83,7 @@ Here is the complete list of the steps required. Some may already be done.
       
    1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
 
-        curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
+        curl http://xsce.org/downloads/xsce-release-6.2/rpi-load.txt | sudo bash
         
 
        NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before XSCE becomes functional. Browse to the above urls to inspect the automated steps of the installation process.
