@@ -24,5 +24,5 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 ### Known Issues
 
 * On Raspberry Pi, when in "LAN Controller" mode (no internet connection), the Ethernet adapter does not pass data reliably. (Wi-Fi however appears reliable)
-* "POWER OFF Server" button frequently takes ~1.5 MIN in February 2017 (displaying "Deconfiguring network interfaces" for ~80 of those seconds typically, on these Medical IIAB RPi3's).  This is likely solvable, as it generally did not happen in January 2017, only a month prior on these very same systems.
+* "POWER OFF Server" button frequently takes ~1.5 MIN in February 2017 (displaying "Deconfiguring network interfaces" for ~80 of those seconds typically, on these Medical IIAB RPi3's).  This is likely solvable, as it generally did not happen in January 2017, only a month prior on these very same systems.  A similar issue sometimes happens on boot, also for ~80 seconds.
 * "POWER OFF Server" button is properly visible within [http://box/admin](http://box/admin), but not clickable from an iPhone 5.  It works fine from an iPhone 6.
