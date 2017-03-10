@@ -192,7 +192,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 At this point should should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan or http://172.18.96.1 may instead be necessary.
 
-To begin configuring the server connect to its Admin Console at http://box/admin (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
+To begin configuring the server connect to its Admin Console at [http://box/admin](http://box/admin) (username: xsce-admin password: g0adm1n -- note the numbers 0,1).
 
 This permits selection of options, services, languages, etc to permit additional services, and educational resources to be enabled and selected for download.
 
