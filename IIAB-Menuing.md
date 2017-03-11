@@ -2,15 +2,15 @@
 
 ## Overview
 
-IIAB/XSCE has several different approaches to the home page or portal, inside /library/www/html:
+IIAB/XSCE has several different approaches to the home page or portal accessed via the following URLs:
 
-* /home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
+* http://<host>/home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
 
-* /wordpress - if installed and enabled WordPress can be used as the home page.
+* http://<host>/wordpress - if installed and enabled WordPress can be used as the home page.
 
-* /wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
+* http://<host>/wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
 
-Any one of these can be selected using the Admin Console option Configure->Server Portal.
+Any one of these can be selected using the Admin Console option Configure->Server Portal. A redirect from http://<host>/ is created to the URL selected.
 
 ## Dynamic Menuing instead of hand coding index.html
 
@@ -29,13 +29,13 @@ A menu item definition consists of a json and an optional html fragment file, wh
 
 <2 char lang code of menu item (may be different from content)>\-\<generic zim or module name which may have inherent language embedded in it; must separate parts with underscores\>.json
 
-e.g. kn-wikipedia_kn_medicine.json is a menu item for the medical wiki in the Kannada language, where the title and description are (theoretically) in Kannada, whereas en-wikipedia_kn_medicine.json would be an English menu item for the Kannada medical wiki.  In future we may have a CMS that allows these to be selected visually and edited, but for now the easiest method is to browse index-dynamic.html and get the name from the generated html.  **More or less all names are in index-dynamic.html**
+e.g. kn-wikipedia_kn_medicine.json is a menu item for the medical wiki in the Kannada language, where the title and description are (theoretically) in Kannada, whereas en-wikipedia_kn_medicine.json would be an English menu item for the Kannada medical wiki.  In future we may have a CMS that allows these to be selected visually and edited, but for now the easiest method is to browse index-dynamic.html and get the name from the generated html.  **More or less all names are in content-ready-index.html, though they have been commented out to reduce clutter.**
 
 There is also a menu-def json file named _menudef-template.json which has the various fields with comments.
 
-These files are in **/library/www/html/iiab-menu/menu-defs**
+After cp-menus has run these files will be in **/library/www/html/iiab-menu/menu-defs**
 
-There is a separate directory iiab-menu/local in which locally modified versions of these files may be stored so that they will not be overwritten when cp-menus is run, but will instead be merged in.
+There is a separate directory /library/www/html/iiab-menu/local in which locally modified versions of these files may be stored so that they will not be overwritten when cp-menus is run, but will instead be merged in.
 
 ## HTML Fragments
 
