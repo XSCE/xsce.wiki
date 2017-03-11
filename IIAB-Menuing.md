@@ -10,7 +10,7 @@ IIAB/XSCE has several different approaches to the home page or portal accessed v
 
 * http://\<host\>/wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
 
-Any one of these can be selected using the Admin Console option Configure->Server Portal. A redirect from http://<host>/ is created to the URL selected.
+Any one of these can be selected using the Admin Console option Configure->Server Portal. A redirect from http://\<host>\/ is created to the URL selected.
 
 ## Dynamic Menuing instead of hand coding index.html
 
