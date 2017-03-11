@@ -16,12 +16,11 @@ Any one of these can be selected using the Admin Console option Configure->Serve
 
 Dynamic Menuing (introduced with IIAB/XSCE 6.1, improved with IIAB/XSCE 6.2) allows you to rapidly rearrange the presentation of all your Content Packs &mdash; so they appear as your school/library/clinic wants at [http://box](http://box).  Dynamic Menuing uses JavaScript to auto-generate this menu of Content Packs, based on an array of menu items.
 
-Bonus: if users prefer http://box.lan, http://172.18.96.1 or [http://hogwarts](http://hogwarts) (or any other base URL that works, as your network topology evolves) then important ports like kiwix-serve's 3000 and KA Lite's 8008 continue to work, as they are updated live by JavaScript inside the HTML, e.g. to [http://hogwarts:3000](http://hogwarts:3000) and [http://hogwarts:8008](http://hogwarts:8008)
-
 The menu is determined by an array at the top of index.html, which is expected to be /library/www/html/home/index.html, but can be anywhere and can be named anything (e.g. /test/medlib.html).
 
-The menuing system itself is in /opt/iiab-menu. These files are kept in a separate git repo named [iiab-menu](
-https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)). That repo contains a script cp-menus to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home
+Bonus: if users prefer http://box.lan, http://172.18.96.1 or [http://hogwarts](http://hogwarts) (or any other base URL that works, as your network topology evolves) then important ports like kiwix-serve's 3000 and KA Lite's 8008 continue to work, as they are updated live by JavaScript inside the HTML, e.g. to [http://hogwarts:3000](http://hogwarts:3000) and [http://hogwarts:8008](http://hogwarts:8008)
+
+The source for the menuing system is in a git repo named [iiab-menu](https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)), which must be cloned to /opt/iiab-menu (most downloadable images have this already done). That repo contains a script **cp-menus** to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home
 
 ## Menu Definitions
 
