@@ -2,7 +2,7 @@
 
 ## Overview
 
-IIAB/XSCE has several different approaches to the home page or portal accessed via the following URLs:
+IIAB/XSCE has several different approaches to the home page or portal, accessed via the following URLs:
 
 * http://\<host\>/home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
 
