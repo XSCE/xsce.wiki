@@ -4,11 +4,11 @@
 
 IIAB/XSCE has several different approaches to the home page or portal accessed via the following URLs:
 
-* http://<host>/home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
+* http://\<host\>/home/index.html - dynamically generates a menu of your Content Packs (see _Dynamic Menuing_ below)
 
-* http://<host>/wordpress - if installed and enabled WordPress can be used as the home page.
+* http://\<host\>/wordpress - if installed and enabled WordPress can be used as the home page.
 
-* http://<host>/wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
+* http://\<host\>/wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
 
 Any one of these can be selected using the Admin Console option Configure->Server Portal. A redirect from http://<host>/ is created to the URL selected.
 
