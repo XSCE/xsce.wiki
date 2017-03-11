@@ -44,7 +44,7 @@ The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> st
 
 ## Menu Definition Template
 
-Here is the template as of February 2017:
+Here is the template as of March 2017:
 
     {
     "intended_use" : "", // must be one of zim, html, webroot, osm, kalite
