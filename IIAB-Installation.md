@@ -181,7 +181,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * Verify all the network interfaces are visible and have the correct interface label:
 
-         ip addr                (similar to legacy command "ifconfig")
+         ip addr            (similar to legacy command "ifconfig")
 
 * Optionally, verify that all network interfaces are properly autodetected:
 
@@ -189,7 +189,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * From the xsce directory, run initial setup.  The XO will automatically reboot early in the install and must be restarted ./runansible to complete the install process (increases size of /tmp so installs will complete successfully):
 
-        ./runansible      (Try to rerun this if it fails!)
+        ./runansible        (try to rerun this if it fails!)
 
 ## Configuring the Server
 
