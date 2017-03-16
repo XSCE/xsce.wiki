@@ -237,23 +237,29 @@ Services on the IIAB/XSCE server can be enable by checking a box in the Configur
 
 ## Add Content
 
-As of release 6.0 some, but not all, content can be added through the Admin Console (http://box.lan/admin). **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  You should also note that these space calculations may not reflect multiple types downloads happening simultaneously.
-
-The following can be added using the Admin Console:
+As of release 6.0 some, but not all, content can be added through the Admin Console (http://box.lan/admin). **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  Note that space calculations may not reflect multiple types of downloads happening simultaneously.
 
 ### Add with Admin Console
 
-Login to http://box/admin and take the Install Content menu item and view relevant **Help**.
+Most Content Packs below can be downloaded and installed automatically using your IIAB/XSCE server's Admin Console.
+
+Log in (http://box.lan/admin) and take the Install Content menu item and view relevant **Help**.
 
 #### ZIM Files
 
-ZIM files (ZIMs) are compressed and indexed files prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
+ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
 
-Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download and install them on your server.
+1. Within your Admin Console -> Install Content, hit button "Refresh Kiwix Catalog" to update your list of available ZIMs with the very latest from Kiwix.org
 
-Monitor the progress within Utilities->Display Job Status.  If you are curious, each ZIM dispatches 3 jobs which, (1) download, (2) unzip, then (3) moved its components into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
+2. Within Install Content, take menu option "Get ZIM Files from Kiwix".  Before making your selection of ZIM Content Packs, click Select Languages -> More Languages so be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
-Still, there are situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console (http://box/admin) -> Install Content -> Refresh ZIMs Installed List.  This will fix the above "Get ZIM Files from Kiwix" so that it correctly shows which ZIMs you truly have installed.
+3. Finalize your selection of ZIM Content Packs.  WARNING: avoid downloading/installing more than 10 at once!
+
+4. Hit button **Install Selected ZIMs** to begin downloading and installing them on your server.  This can take a long time, during which times your system may appear unresponsive.
+
+5. Monitor the progress within Utilities -> Display Job Status.  If you are curious, each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move its components into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
+
+Still, there are situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console -> Install Content -> Refresh ZIMs Installed List.  This will fix the above "Get ZIM Files from Kiwix" downloader, so that it correctly shows which ZIMs are downloadable, and which you truly have installed.
 
 #### Khan Academy Lite
 
