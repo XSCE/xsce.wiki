@@ -249,11 +249,11 @@ Login to http://box/admin and take the Install Content menu item and view releva
 
 ZIM files (ZIMs) are compressed and indexed files prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and other reference and educational materials in multiple languages.
 
-Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
+Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download and install them on your server.
 
-Monitor the progress within Utilities->Display Job Status.  If you are curious, each ZIM is (1) downloaded, (2) unzipped, then (3) all its components are moved into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
+Monitor the progress within Utilities->Display Job Status.  If you are curious, each ZIM dispatches 3 jobs which, (1) download, (2) unzip, then (3) moved its components into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
 
-Still, there are situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run http://box/admin -> Install Content -> Refresh ZIMs Installed List.  This will fix the above "Get ZIM Files from Kiwix" so that it correctly shows those ZIMs you truly have installed.
+Still, there are situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console (http://box/admin) -> Install Content -> Refresh ZIMs Installed List.  This will fix the above "Get ZIM Files from Kiwix" so that it correctly shows which ZIMs you truly have installed.
 
 #### Khan Academy Lite
 
