@@ -251,9 +251,11 @@ ZIM files (ZIMs) are compressed and indexed files prepared by http://kiwix.org. 
 
 Take the Install Content->Get Zim Files from Kiwix menu option and select content by language.  Click **Install Selected Zims** to download, unzip, and move to the proper directory on the server.
 
-Monitor the progress of the download in Utilities->Display Job Status.
+Monitor the progress within Utilities->Display Job Status.  Each ZIM will be (1) downloaded, (2) unzipped, then (3) all components moved into position.
 
-When you have finished installing ZIM's, click Install Content->**Restart Kiwix Server** so that it picks up the new ZIMs.
+Traditionally after installing ZIMs, you needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary.
+
+Still, there are situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a ZIM failed to install its index) where you need to click http://box/admin -> Install Content -> Refresh ZIMs Installed List.  This will fix the above "Get ZIM Files from Kiwix" so that it correctly shows those ZIMs you truly have installed.
 
 #### Khan Academy Lite
 
