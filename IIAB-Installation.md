@@ -96,7 +96,7 @@ Or this can be automated via the following:
           cd /opt/schoolserver/xsce
           git pull
 
-      Also recommended: On Debian or Raspbian, download and install the latest security/package revisions by running `apt-get update` followed by `apt-get upgrade` (or `apt-get dist-upgrade` for more complete kernel changes).  In the past, `rpi-update` was required to update RPi firmware.  On CentOS, run `yum update`<BR>
+      Also recommended: On Debian or Raspbian, download and install the latest security/package revisions by running `apt-get update` followed by `apt-get upgrade` (or `apt-get dist-upgrade` for more complete kernel changes).  In the past, `rpi-update` was required to update RPi firmware.  On CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`.<BR>
 
       **Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
