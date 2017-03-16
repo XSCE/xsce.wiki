@@ -73,10 +73,10 @@ Here is the complete list of the steps required. Some may already be done.
          git clone https://github.com/xsce/xsce --branch release-6.2 --depth 1
          cd /opt/schoolserver/xsce
 
-         # The following command will install the correct version of ansible
+         # The following command will install the correct version of Ansible:
          ./scripts/ansible
 
-         # IMPORTANT: rerun the following step if it fails!
+         # Try to rerun the following step if it fails!
          ./runansible
 ```
 Or this can be automated via the following:
@@ -189,7 +189,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * From the xsce directory, run initial setup.  The XO will automatically reboot early in the install and must be restarted ./runansible to complete the install process (increases size of /tmp so installs will complete successfully):
 
-        ./runansible    (IMPORTANT: rerun this if it fails!)
+        ./runansible      (Try to rerun this if it fails!)
 
 ## Configuring the Server
 
