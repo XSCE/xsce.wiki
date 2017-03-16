@@ -40,7 +40,7 @@ There are basically two ways to install IIAB/XSCE software:
    1. Do everything from scratch. (Note that IIAB/XSCE install on [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is a combination of #1 and #2)
    2. Take a short cut by getting files from someone else who did everything from scratch or at least some of the steps. 
 
-      There are also tools to help you create short cut files for yourself or others.
+      See our [suggestions on how to create short cut image files](http://tinyurl.com/iiabimages) for yourself or to help others.
 
 The **advantage** of doing everything from scratch is that you will get exactly what you want and you will get the latest version
 of the software.  The **disadvantage** is that it is more work.
