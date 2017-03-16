@@ -73,13 +73,13 @@ Here is the complete list of the steps required. Some may already be done.
          git clone https://github.com/xsce/xsce --branch release-6.2 --depth 1
          cd /opt/schoolserver/xsce
 
-         # The following command will install the correct version of ansible 
+         # The following command will install the correct version of ansible
          ./scripts/ansible
 
          # IMPORTANT: rerun the following step if it fails!
          ./runansible
 ```
-      Or this can be automated via the following:
+Or this can be automated via the following:
    
          apt-get install -y curl
          curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
@@ -96,7 +96,7 @@ Here is the complete list of the steps required. Some may already be done.
           cd /opt/schoolserver/xsce
           git pull
 
-      `apt-get update` followed by `apt-get upgrade` (on Debian or Raspbian) is also recommended.<BR>
+      Also recommended: On Debian or Raspbian, download and install the latest security/package revisions by running `apt-get update` followed by `apt-get upgrade` (or `apt-get dist-upgrade` for more complete kernel changes).  In the past, `rpi-update` was required to update RPi firmware.  On CentOS, run `yum update`<BR>
 
       **Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
