@@ -255,7 +255,7 @@ ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs p
 
 3. Carefully finalize your selection of ZIM Content Packs, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
-4. Hit button **Install Selected ZIMs** to begin downloading and installing them on your server.  _This can take a very long time, during which times your system may appear unresponsive, even while it's continuing to work!_
+4. Hit button **Install Selected ZIMs** to begin downloading and installing them on your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) even while it's continuing to work!_
 
 5. Monitor the progress within Utilities -> **Display Job Status**.  If you are curious, each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
 
