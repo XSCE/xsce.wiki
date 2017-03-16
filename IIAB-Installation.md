@@ -63,7 +63,7 @@ Here is the complete list of the steps required. Some may already be done.
 
        ping yahoo.com
    
-   1. On Debian (including Raspbian), everything from scratch involves a few simple steps:
+   1. On Debian (including Raspbian), doing everything from scratch involves a few simple steps:
 ```
          apt-get -y update
          apt-get -y upgrade
