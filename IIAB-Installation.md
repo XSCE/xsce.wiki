@@ -273,7 +273,7 @@ Username/password is Admin/changeme upon installation.
 
 #### RACHEL
 
-Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync to `/library/www/html/modules`.
+Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync, to `/library/www/html/modules`
 
 #### Copy KA Lite Videos
 
@@ -284,12 +284,14 @@ If KA Lite videos have been obtained from another install or on some storage med
 
 #### OpenStreetMap
 
-OSM is part of the Internet in a Box set of content.  To include it copy the following directories:
+Internet in a Box enable OpenStreetMap (much like Google Maps) to be viewable offline.  Currently there are 16 levels of zoom, from level 0 to 15.  These map tiles are about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the layers posted to http://xsce.org/downloads/content are insufficient.
+
+To include it, the following directories need to be copied:
 
 * geonames_index to /library/knowledge/modules/geonames_index
 * openstreetmap to /library/knowledge/modules/openstreetmap
 
-The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10 or some other level less than 15.
+The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10, or some other level less than 15.  Note that each zoom level requires exponentially larger amounts of storage, and that [newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing this.
 
 #### Local Content
 
