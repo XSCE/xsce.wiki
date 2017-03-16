@@ -7,12 +7,12 @@
 * [Install the Software](#install-the-software)
     * [Do Everything from Scratch](#do-everything-from-scratch)
     * [Take a Short Cut](#take-a-short-cut)
-* [Configuring the Server](#configuring-the-server)
+* [Configure the Server](#configure-the-server)
     * [Server Security](#server-security)
     * [Configure Menu](#configure-menu)
     * [Supported Network Modes](#supported-network-modes)
     * [Enable Services](#enable-services)
-* [Adding Content](#adding-content)
+* [Add Content](#add-content)
     * [ZIM Files](#zim-files)
     * [RACHEL](#rachel)
     * [Khan Academy Lite](#khan-academy-lite)
@@ -191,7 +191,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
         ./runansible        (try to rerun this if it fails!)
 
-## Configuring the Server
+## Configure the Server
 
 At this point should should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan or http://172.18.96.1 may instead be necessary.
 
@@ -235,7 +235,7 @@ The IIAB/XSCE installation attempts to determine the network topology based on t
 
 Services on the IIAB/XSCE server can be enable by checking a box in the Configure->Enable Services menu item.
 
-## Adding Content
+## Add Content
 
 As of release 6.0 some, but not all, content can be added through the Admin Console (http://box.lan/admin). **Warning:** some of this content is quite large and you should pay attention to the space available and space required displayed on each screen.  You should also note that these space calculations may not reflect multiple types downloads happening simultaneously.
 
