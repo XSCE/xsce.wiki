@@ -31,7 +31,7 @@ Setting up a working IIAB/XSCE server requires actions grouped into roughly thre
 
 ## Expert Mode
 
-This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. <u>If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) as many miss this part.</u>  Reading about [networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview) will probably come in handy as well.
+This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. **If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) as so many miss this part.**  Reading about [networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview) will probably come in handy as well.
 
 ## Installing the Software
 
