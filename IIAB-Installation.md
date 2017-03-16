@@ -241,7 +241,7 @@ As of release 6.0 some, but not all, content can be added through the Admin Cons
 
 ### Add with Admin Console
 
-Most Content Packs below can be downloaded and installed automatically using your IIAB/XSCE server's Admin Console.
+Many Content Packs below can be downloaded and installed automatically using your IIAB/XSCE server's Admin Console.
 
 Log in (http://box.lan/admin) and take the Install Content menu item and view relevant **Help**.
 
@@ -263,7 +263,11 @@ WARNING: there are certain situations (particularly if you've removed a ZIM from
 
 #### Khan Academy Lite
 
-Take Install Content->Download Khan Academy Videos to launch KA Lite which has an administrative user interface to help with getting videos in various languages.  Username/password defaults to Admin/changeme on installation at [http://box:8008](http://box:8008) and [http://box.lan:8008](http://box.lan:8008)
+Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite also has a downloader, in this case to get Khan Academy videos in various languages.
+
+You can also access this directly using [http://box:8008](http://box:8008) and [http://box.lan:8008](http://box.lan:8008).
+
+Username/password is Admin/changeme upon installation.
 
 ### Add Content Manually
 
