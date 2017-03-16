@@ -251,15 +251,15 @@ ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs p
 
 1. Within Admin Console -> Install Content, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org
 
-2. Within Install Content, take menu option **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, click Select Languages -> More Languages so be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
+2. Within Install Content, take menu option **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, click Select Languages -> More Languages to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
 3. Carefully finalize your selection of ZIM Content Packs, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
 4. Hit button **Install Selected ZIMs** to begin downloading and installing them on your server.  _This can take a very long time, during which times your system may appear unresponsive, even while it's continuing to work!_
 
-5. Monitor the progress within Utilities -> Display Job Status.  If you are curious, each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
+5. Monitor the progress within Utilities -> **Display Job Status**.  If you are curious, each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  Traditionally after installing ZIMs, you also needed to run "xsce-make-kiwix-lib; systemctl restart kiwix-serve" but FYI this is no longer necessary as of IIAB/XSCE 6.2.
 
-WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console -> Install Content -> Refresh ZIMs Installed List.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
+WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console -> Install Content -> **Refresh ZIMs Installed List**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
 
 #### Khan Academy Lite
 
