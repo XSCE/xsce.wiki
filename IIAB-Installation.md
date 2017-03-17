@@ -293,17 +293,17 @@ http://OpenStreetMap.org (OSM) is much like Google Maps, but more democratic &md
 
 Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
-Currently there are 16 levels of zoom, from level 0 to 15.  These are about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
+Currently in 2017, 16 levels of zoom are possible, from level 0 to 15.  This is about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
 
-Either way, the following directories needed:
+Either way, the following directories and their contents are needed:
 * /library/knowledge/modules/geonames_index
 * /library/knowledge/modules/openstreetmap
 
-You can reduce OSM's storage needs, by eliminating high-zoom levels within directory openstreetmap, where each zoom level is contained within its own subdirectory.
+Implementers can reduce OSM's storage needs by eliminating high-zoom levels within directory openstreetmap, where each zoom level is contained within its own subdirectory.
 
 Example 1: [newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server.
 
-Example 2: http://xsce.org/downloads/content/osm12.tar.gz includes layers 0 to 12 (8.2GB) showing many towns worldwide, not just cities.
+Example 2: http://xsce.org/downloads/content/osm12.tar.gz includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
 
 As you can see, each increasing zoom level requires exponentially ever larger amounts of storage!
 
