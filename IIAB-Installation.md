@@ -267,7 +267,7 @@ KA Lite is the most popular platform to experience Khan Academy videos, and a hu
 
 To download the Khan Academy videos of your choosing, in various languages, use KA Lite's downloader available in these places:
 * Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite
-* [http://box:8008](http://box:8008) ([http://box.lan:8008](http://box.lan:8008) or [http://172.18.96.1:8008](http://172.18.96.1:8008) on older smartphones/browsers)
+* [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008), or [http://172.18.96.1:8008](http://172.18.96.1:8008) on older smartphones/browsers)
 
 Username/password is Admin/changeme [upon installation](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_the_default_passwords.3F).
 
