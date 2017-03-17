@@ -239,7 +239,7 @@ Services on the IIAB/XSCE server can be enable by checking a box in the Configur
 
 Since IIAB/XSCE 6.0, many kinds of content (but not all!) can be downloaded and installed through your Internet-in-a-Box server's Admin Console (http://box.lan/admin).
 
-**Warning:** some of these Content Packs are quite large and you should pay attention to the space available and space required displayed on each screen.  Note that space calculations may not reflect multiple types of downloads happening simultaneously.
+WARNING: some of these Content Packs are quite large and you should pay attention to the space available and space required displayed on each screen.  Note that space calculations may not reflect multiple types of downloads happening simultaneously.
 
 ### Add with Admin Console
 
@@ -263,11 +263,15 @@ WARNING: there are certain situations (particularly if you've removed a ZIM from
 
 #### Khan Academy Lite
 
-Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite also has a downloader, in this case to get Khan Academy videos in various languages.
+KA Lite is the most popular platform to experience Khan Academy videos, and a huge collection or associated exercises.  Accounts may be created for students and teachers if you choose to use KA Lite's LMS functionality as well.
 
-You may choose to access this directly using [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008)).
+More immediately, Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite also has a downloader, in this case to download the Khan Academy videos of your choosing, in various languages.
+
+You may choose to access KA Lite directly using [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008)).
 
 Username/password is Admin/changeme [upon installation](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_the_default_passwords.3F).
+
+Note: KA Lite's English exercises (about 800MB) MUST be downloaded and installed, even if you are not using English videos, as was further clarified starting with KA Lite 0.17.0.  Starting in late March 2017, [new IIAB/XSCE 6.2 install images](http://tinyurl.com/iiabimages) have already completed this step, so you don't have to!
 
 ### Add Content Manually
 
