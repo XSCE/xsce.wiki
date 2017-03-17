@@ -243,7 +243,7 @@ As of release 6.0 some, but not all, content can be added through the Admin Cons
 
 Many Content Packs below can be downloaded and installed automatically using your IIAB/XSCE server's Admin Console.
 
-Log in (http://box.lan/admin) and take the Install Content menu item and view relevant **Help**.
+Log in (http://box.lan/admin) and take the Install Content menu item, and view relevant **Help**.
 
 #### ZIM Files
 
