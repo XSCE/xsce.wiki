@@ -289,22 +289,25 @@ If KA Lite videos have been obtained from another install or on some storage med
 
 #### OpenStreetMap
 
-http://OpenStreetMap.org is much like Google Maps, but more democratic &mdash; anybody can change it, much like Wikipedia only for maps!
+http://OpenStreetMap.org (OSM) is much like Google Maps, but more democratic &mdash; anybody can change it, much like Wikipedia only for maps.
 
-Internet-in-a-Box enables OpenStreetMap to be viewable fully offline.
+Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
-Currently there are 16 levels of zoom, from level 0 to 15.  These map tiles are about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the layers posted to http://xsce.org/downloads/content are insufficient.
+Currently there are 16 levels of zoom, from level 0 to 15.  These are about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
 
-To include it, the following directories need to be copied:
+Either way, the following directories needed:
+* /library/knowledge/modules/geonames_index
+* /library/knowledge/modules/openstreetmap
 
-* geonames_index to /library/knowledge/modules/geonames_index
-* openstreetmap to /library/knowledge/modules/openstreetmap
+You can reduce OSM's storage needs, by eliminating high-zoom levels within directory openstreetmap, where each zoom level is contained within its own subdirectory.
 
-The openstreetmap directory is structured by zoom levels from level 0 to 15.  You can reduce the space requirements by only copying up to level 10, or some other level less than 15.  Naturally, each zoom level requires exponentially larger amounts of storage!
+Example 1: [newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server.
 
-[Newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server!
+Example 2: http://xsce.org/downloads/content/osm12.tar.gz includes layers 0 to 12 (8.2GB) showing many towns worldwide, not just cities.
 
-_ASIDE: there is a very dedicated group of people working to improve the quality, vividness, searchability (and usability) of OpenStreetMap for the entire developing world.  Please do make contact with holt @ laptop.org if you too can help here._
+As you can see, each increasing zoom level requires exponentially ever larger amounts of storage!
+
+_ASIDE: there is a very dedicated group of people coming together to improve the quality, compactness, vividness, searchability (and UX) of OpenStreetMap for the entire developing world in 2017.  Please do make contact with holt @ laptop.org if you too can help here._
 
 #### Local Content
 
