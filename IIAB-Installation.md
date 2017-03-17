@@ -249,7 +249,7 @@ To begin, [log in](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_t
 
 ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and many other educational/reference materials in multiple languages.  Download and install these as follows:
 
-1. Within Admin Console -> Install Content, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org
+1. Within Admin Console -> Install Content, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org.
 
 2. Within Install Content, take menu option **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, click Select Languages -> More Languages to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
