@@ -265,7 +265,7 @@ WARNING: there are certain situations (particularly if you've removed a ZIM from
 
 Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite also has a downloader, in this case to get Khan Academy videos in various languages.
 
-You can also access this directly using [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008)).
+You may choose to access this directly using [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008)).
 
 Username/password is Admin/changeme [upon installation](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_the_default_passwords.3F).
 
