@@ -293,7 +293,7 @@ http://OpenStreetMap.org (OSM) is much like Google Maps, but more democratic &md
 
 Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
-Currently in 2017, 16 levels of zoom are possible, from level 0 to 15.  This is about 110GB total, so you may need to mail order a drive from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
+Currently in 2017, 16 levels of zoom are possible, from level 0 to 15.  This is about 110GB total, so you may need to [mail order a physical drive](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
 
 Either way, the following directories and their contents are needed:
 * /library/knowledge/modules/geonames_index
