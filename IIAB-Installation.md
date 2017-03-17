@@ -284,7 +284,7 @@ If KA Lite videos have been obtained from another install or on some storage med
 
 #### OpenStreetMap
 
-http://OpenStreetMap.org is much like Google Maps, but more democratic &mdash; as anybody can change it, much like Wikipedia only for maps!
+http://OpenStreetMap.org is much like Google Maps, but more democratic &mdash; anybody can change it, much like Wikipedia only for maps!
 
 Internet-in-a-Box enables OpenStreetMap to be viewable fully offline.
 
