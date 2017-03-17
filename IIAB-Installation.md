@@ -237,7 +237,7 @@ Services on the IIAB/XSCE server can be enable by checking a box in the Configur
 
 ## Add Content
 
-Since IIAB/XSCE 6.0, many kinds of content (but not all!) can be downloaded and installed through your Internet-in-a-Box server's Admin Console (http://box.lan/admin).
+Since IIAB/XSCE 6.0, many kinds of content (but not all) can be downloaded and installed through your Internet-in-a-Box server's Admin Console (http://box.lan/admin).
 
 WARNING: some of these Content Packs are quite large and you should pay attention to the space available and space required displayed on each screen.  Note that space calculations may not reflect multiple types of downloads happening simultaneously.
 
