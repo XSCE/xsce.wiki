@@ -8,7 +8,7 @@ See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) for platf
 
 After installation, the Admin Console provides tools for selecting and downloading content. After that is done, the user will probably want to provide a [menu or portal](https://github.com/XSCE/xsce/wiki/IIAB-Menuing) page for direct access to the selected content.
 
-[IIAB Networking Overview](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview) provides the specifics of network setup including ports open.
+[IIAB Networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) overviews common network setups/topologies and TCP/UDP ports.
 
 N.B.: Internet-in-a-Box was formerly known as the OLPC [School Server Community Edition](http://schoolserver.org) (XSCE).
 
