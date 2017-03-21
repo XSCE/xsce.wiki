@@ -2,20 +2,22 @@
 
 ## Operating Systems
 
-* Raspbian on Raspberry Pi 2 and 3 (2017-01-11 versions, desktop or headless)
+Our [FAQ](http://schoolserver.org/FAQ) documents [OS implementation trends](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F) among these choices:
+
+* Raspbian on Raspberry Pi 2 and 3 (desktop or headless)
 * Debian 8.7 Jessie
 * CentOS 7.3 64-bit version (testing would be greatly appreciated)
 * Fedora 22 (for XSCE 6.1)
 * Fedora 18 32-bit on XO laptops
-* Ubuntu Server 16.04.2 LTS (viable, but contact holt @ laptop.org)
+* Ubuntu Server 16.04.2 LTS (viable, but [contact us]())
 
 You should start with a **minimal** install of your chosen OS and read the [partition scheme](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) below.
 
 ## Hardware Platforms
 
-Theoretically IIAB/XSCE should run on any machine that can run CentOS 7 or Debian, and close derivatives.
+Theoretically IIAB/XSCE should run on any machine that can run Debian 8+ or CentOS 7, and close derivatives.
 
-In practice, IIAB/XSCE has been tested on the following platforms and configurations.
+In practice, IIAB/XSCE has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_hardware_should_I_use.3F) within our [FAQ](http://schoolserver.org/FAQ).
 
 #### Intel NUC and Gigabyte BRIX
 
