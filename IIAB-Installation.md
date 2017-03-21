@@ -31,7 +31,7 @@ Setting up a working IIAB/XSCE server requires actions grouped into roughly thre
 
 ## Expert Mode
 
-This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. **If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) as so many miss this part.**  Reading about [networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview) will probably come in handy as well.
+This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. **If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) as so many miss this part.**  Reading about [networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) will probably come in handy as well.
 
 ## Install the Software
 
@@ -53,7 +53,7 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
-      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Network](https://github.com/XSCE/xsce/wiki/IIAB-Network) overview.
+      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) overview.
       
       **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
@@ -221,7 +221,7 @@ At this point you are ready to proceed to [Adding Content](#adding-content).
 
 ### Supported Network Modes
 
-Operator can select one of [three modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview):
+Operator can select one of [three modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Networking):
 
    * **Appliance** - No firewall, no dhpcd, no DNS, just a contributor to an already existing network.
    * **Gateway** - Does dhcpd (IP addresses), name lookup (DNS), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn (DansGuardian), and site "whitelists" if wanted.
