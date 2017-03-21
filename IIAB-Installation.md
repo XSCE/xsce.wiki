@@ -53,7 +53,7 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
-      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking Overview](https://github.com/XSCE/xsce/wiki/IIAB-Networking-Overview).
+      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Network](https://github.com/XSCE/xsce/wiki/IIAB-Network) overview.
       
       **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
