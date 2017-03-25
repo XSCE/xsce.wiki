@@ -25,9 +25,9 @@
 
 Setting up a working IIAB/XSCE server requires actions grouped into roughly three areas:
 
-* Installing the Software
-* Configuring the Server - Enabling Services and Setting Parameters
-* Adding Content
+* Install the Software
+* Configure the Server - Enabling Services and Setting Parameters
+* Add Content
 
 ## Expert Mode
 
@@ -105,7 +105,7 @@ Or this can be automated via the following:
 
       cat /opt/schoolserver/xsce/xsce-install.log
 
-   1. Proceed to [Configuring the Server](#configuring-the-server).
+   1. Proceed to [Configure the Server](#configure-the-server).
 
 ### Take a Short Cut
 
