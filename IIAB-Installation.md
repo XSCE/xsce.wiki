@@ -218,7 +218,7 @@ Once the password has been set you should start with the Configure menu item.  T
 
 This job can take a substantial amount of time depending on the capacity of the platform involved and how much of the software was included in the initial image.
 
-At this point you are ready to proceed to [Adding Content](#adding-content).
+At this point you are ready to proceed to [Add Content](#add-content).
 
 ### Supported Network Modes
 
