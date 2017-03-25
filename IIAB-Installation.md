@@ -66,7 +66,8 @@ Here is the complete list of the steps required. Some may already be done.
    1. On Debian (including Raspbian), doing everything from scratch involves a few simple steps:
 ```
          apt-get -y update
-         apt-get -y upgrade
+         apt-get -y dist-upgrade
+         apt-get -y clean
          apt-get install -y git
          mkdir -p /opt/schoolserver
          cd /opt/schoolserver
