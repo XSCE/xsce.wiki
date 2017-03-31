@@ -57,7 +57,7 @@ Here is the complete list of the steps required. Some may already be done.
 
       **Please note that LVM partitioning will not work. You need to use the Standard partitioning scheme.** (See above reference!)
 
-   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the Raspbian OS (Pixel and Lite version) on Raspberry Pi 3. Likewise, use OLPC's latest OS (based on Fedora 18) on XO laptops. _WARNING: Installation onto other Linux distributions MAY NOT WORK!_ See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms).
+   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the Raspbian OS (Pixel and Lite version) on Raspberry Pi 3. Likewise, use OLPC's latest OS (based on Fedora 18) on XO laptops. _WARNING: Installation onto other Linux distributions MAY NOT WORK!_ See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) and in our [FAQ](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F).
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
