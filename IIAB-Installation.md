@@ -52,7 +52,7 @@ be files available for every platform and every configuration and the files may 
 
 Here is the complete list of the steps required. Some may already be done.
 
-   1. Assemble your hardware with your [chosen amount of RAM, storage, and network devices](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_hardware_should_I_use.3F).
+   1. Assemble your hardware with your chosen amount of [RAM, storage, and network devices](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_hardware_should_I_use.3F).
       See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) overview.
 
       **Please note that LVM partitioning will not work. You need to use the Standard partitioning scheme.** (See above reference.)
