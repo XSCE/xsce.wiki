@@ -52,12 +52,12 @@ be files available for every platform and every configuration and the files may 
 
 Here is the complete list of the steps required. Some may already be done.
 
-   1. Assemble your hardware with your chosen amount of RAM, storage, and network devices.
+   1. Assemble your hardware with your [chosen amount of RAM, storage, and network devices](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_hardware_should_I_use.3F).
       See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) overview.
-      
-      **Please note that the LVM will not work. You need to use the Standard partitioning scheme.** (See the reference above for partition details.)
 
-   1. Install Debian on that hardware using a **minimal** install (do check the box to include ssh, but uncheck the boxes for Apache and everything else). Different OS's are possible, including both Pixel-or-Lite versions of Raspbian (on Raspberry Pi 3) and Debian Jessie (8.7+), along with Fedora 18 on XO laptops. See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms).
+      **Please note that LVM partitioning will not work. You need to use the Standard partitioning scheme.** (See above reference.)
+
+   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but uncheck the boxes for Apache and everything else!) Or, install the Raspbian OS (Pixel and Lite version) on Raspberry Pi 3. Likewise, use OLPC's latest OS (based on Fedora 18) on XO laptops. WARNING: Installation onto other Linux distributions MAY NEED WORK! See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms).
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
