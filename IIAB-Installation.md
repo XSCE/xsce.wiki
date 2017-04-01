@@ -74,7 +74,7 @@ Here is the complete list of the steps required. Some may already be done.
          git clone https://github.com/xsce/xsce --branch release-6.2 --depth 1
          cd /opt/schoolserver/xsce
 
-         # The following command will install the correct version of Ansible:
+         # The following command will install the correct version of Ansible
          ./scripts/ansible
 
          # Try to rerun the following step if it fails!
