@@ -57,13 +57,13 @@ Here is the complete list of the steps required. Some may already be done.
 
       **Please note that LVM partitioning will not work. You need to use the Standard partitioning scheme.** (See above reference!)
 
-   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the Raspbian OS (Pixel and Lite version) on Raspberry Pi 3. If installing onto XO laptops, use OLPC's latest OS (based on Fedora 18). See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) and in our [FAQ](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F). _WARNING: Installation onto other Linux distributions MAY NOT WORK!_
+   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the Raspbian OS (Pixel and Lite version) on Raspberry Pi 3. If installing onto XO laptops, use OLPC's latest OS (based on Fedora 18). See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) and in our [FAQ](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F). _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
    1. Log into the machine locally or via ssh.
    1. Verify your internet connection by typing:
 
        ping yahoo.com
    
-   1. On Debian (including Raspbian), doing everything from scratch involves a few simple steps:
+   1. On Debian (and Raspbian), doing everything from scratch involves a few simple steps:
 ```
          apt-get -y update
          apt-get -y dist-upgrade
@@ -85,7 +85,7 @@ Or this can be automated via the following:
          apt-get install -y curl
          curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
       
-   1. And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
+And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
 
         curl http://xsce.org/downloads/xsce-release-6.2/rpi-load.txt | sudo bash
         
@@ -105,7 +105,7 @@ Or this can be automated via the following:
 
       cat /opt/schoolserver/xsce/xsce-install.log
 
-   1. Proceed to [Configure the Server](#configure-the-server).
+      **Proceed to [Configure the Server](#configure-the-server).**
 
 ### Take a Short Cut
 
