@@ -275,7 +275,7 @@ To download the Khan Academy videos of your choosing, in various languages, use 
 
 Username/password is Admin/changeme [upon installation](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_the_default_passwords.3F).
 
-KA Lite's English exercises (about 800MB) MUST be downloaded and installed, even if you are not using English videos, particularly starting with KA Lite 0.17.0.  Thankfully starting in late March 2017, [more polished IIAB/XSCE 6.2 install images](http://tinyurl.com/iiabimages) will include this essential piece out-of-the-box.
+KA Lite's English exercises (about 800MB) MUST be downloaded and installed, even if you are not using English videos, particularly starting with KA Lite 0.17.0.  Thankfully starting in April 2017, [more polished IIAB/XSCE 6.2 install images](http://tinyurl.com/iiabimages) will include this essential piece out-of-the-box.
 
 ### Add Content Manually
 
