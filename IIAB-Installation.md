@@ -87,7 +87,7 @@ Or this can be automated via the following:
       
 And on the Raspberry Pi, the "Do Everything from Scratch" approach begins with installing the Raspbian OS from https://www.raspberrypi.org/downloads/raspbian/ (curl and git are both already in these images).  Then run:
 
-         curl http://xsce.org/downloads/xsce-release-6.2/rpi-load.txt | sudo bash
+         curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
         
 NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
 
