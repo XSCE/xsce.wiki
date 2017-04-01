@@ -68,6 +68,7 @@ Here is the complete list of the steps required. Some may already be done.
          apt-get -y update
          apt-get -y dist-upgrade
          apt-get -y clean
+
          apt-get install -y git
          mkdir -p /opt/schoolserver
          cd /opt/schoolserver
