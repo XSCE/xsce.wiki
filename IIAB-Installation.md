@@ -88,7 +88,7 @@ Or this can be automated via the following:
 
 An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
 
-On the Raspberry Pi, the "Do Everything from Scratch" approach begins with installing the Raspbian OS from https://www.raspberrypi.org/downloads/raspbian/ (curl and git are both already in these images).  Then run:
+On the Raspberry Pi, the "Do Everything from Scratch" approach begins with installing the Raspbian OS from https://www.raspberrypi.org/downloads/raspbian/ &mdash; curl and git are included within Raspbian.  Then run:
 
          curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
 
