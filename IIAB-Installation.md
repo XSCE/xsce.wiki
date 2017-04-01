@@ -281,9 +281,11 @@ KA Lite's English exercises (about 800MB) MUST be downloaded and installed, even
 
 #### RACHEL
 
-Install [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync, to `/library/www/html/modules`
+Download [RACHEL modules](http://dev.worldpossible.org/cgi/rachelmods.pl) manually using rsync, to `/library/www/html/modules`
 
-After your download complete, content will be available from your server at: `http://box/modules/<module-name>`
+After a module has been downloaded successfully (rerun rsync if there are connectivity issues) local/offline users can access it with URL:
+
+      http://box/modules/<module-name>
 
 #### Copy KA Lite Videos
 
