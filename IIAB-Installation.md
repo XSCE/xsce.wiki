@@ -85,18 +85,18 @@ Or this can be automated via the following:
          apt-get install -y curl
          curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
       
-And on the Raspberry Pi, the "from scratch" process starts from an image provided by the Raspberry Pi Foundation (see https://www.raspberrypi.org/downloads/raspbian/). Curl and git are both already in the image.
+And on the Raspberry Pi, the "Do Everything from Scratch" approach begins with installing the Raspbian OS from https://www.raspberrypi.org/downloads/raspbian/ (curl and git are both already in these images).  Then run:
 
          curl http://xsce.org/downloads/xsce-release-6.2/rpi-load.txt | sudo bash
         
-NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before XSCE becomes functional. Browse to the above urls to inspect the automated steps of the installation process.
+NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
 
 **Please note that if you need to reinstall and it has been some time since you cloned IIAB/XSCE you should do the following:**
 
          cd /opt/schoolserver/xsce
          git pull
 
-Also recommended: On Debian or Raspbian, download and install the latest security/package revisions by running `apt-get update` followed by `apt-get upgrade` (or `apt-get dist-upgrade` for more complete kernel changes).  In the past, `rpi-update` was required to update RPi firmware.  On CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`.<BR>
+Also recommended: On Debian or Raspbian, download and install the latest security/package revisions by running `apt-get update` followed by `apt-get upgrade` (or `apt-get dist-upgrade` for more complete kernel changes).  In the past, `rpi-update` was required to update RPi firmware.  On CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`.
 
 **Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one. The server may also disconnect during the install in which case you will need to reconnect in order to continue.**
 
