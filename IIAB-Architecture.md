@@ -8,7 +8,7 @@ Building an IIAB/XSCE server requires a number of steps, and there is usually so
 
   2. IIAB/XSCE takes over after the OS is functioning on the target hardware. This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS. (If all the requirements are in place, this step can be as simple as typing "cd /opt/schoolserver/xsce" then "./runansible").
 
- There is some automatic configuration built into IIAB/XSCE, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the discussion of [server modes](https://github.com/XSCE/xsce/wiki/IIAB-Networking#iiab-networking-overview).
+ There is some automatic configuration built into IIAB/XSCE, during this text mode phase. There will almost always be a network connection to the internet left over from the first step. If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance". See the [Networking document](https://github.com/XSCE/xsce/wiki/IIAB-Networking) which reviews _three possible modes of operation._
 
  There is also the option of setting a large array of variables that govern the detailed installation process. In most cases, the supplied defaults will be sufficient. Any changes to defaults should be placed in [``./vars/local_vars.yml``](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) within /opt/schoolserver/xsce (See details of [variable precedence](#variable-precedence) below).
 
