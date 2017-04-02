@@ -86,13 +86,13 @@ Or this can be automated via the following:
          apt-get install -y curl
          curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
 
-An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
-
 On the Raspberry Pi, the "Do Everything from Scratch" approach begins with installing the Raspbian OS from https://www.raspberrypi.org/downloads/raspbian/ &mdash; curl and git are included within Raspbian.  Then run:
 
          curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
 
-NOTE: After each of the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
+An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
+
+NOTE: After the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
 
 **Please note that if you need to reinstall and it has been some time since you cloned IIAB/XSCE you should do the following:**
 
