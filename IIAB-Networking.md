@@ -33,6 +33,7 @@ The ip address of the WAN device will normally be assigned by whatever device ma
 | TCP      | 3130                      |       squid                       |
 | TCP      | 4369,47893,5280,5222,5223 |    ejabberd-xs                    |
 | TCP      | 8008                      |  kalite-serve                     |
+| TCP      | 8010                      | calibre-server                    | 
 | TCP      | 8080                      | idmgr (for legacy XOs)            |
 | TCP      | 8089                      |    sugarizer                      |
 | TCP      | 27018                     |    mongodb                        |
