@@ -92,7 +92,7 @@ On the Raspberry Pi, curl and git are already included within the Raspbian OS, s
 
 An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
 
-Beware "./runansible" takes about 2-to-3 hours to complete on a RPi3, the 1st time you run it. Subsequent runs of "./runansible" generally take 25 minutes (or possibly more, depending what's changed).
+Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
 NOTE: After the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
 
