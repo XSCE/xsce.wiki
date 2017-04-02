@@ -81,16 +81,18 @@ Here is the complete list of the steps required. Some may already be done.
          # Try to rerun the following step if it fails!
          ./runansible
 ```
-Or this can be automated via the following:
+The above ~10 commands can be automated with the following:
    
          apt-get install -y curl
          curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
 
-On the Raspberry Pi, curl and git are already included within the Raspbian OS, so run:
+On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
          curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
 
 An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
+
+Beware "./runansible" takes about 2 hours to complete on a RPi3, the 1st time you run it. Subsequent runs of "./runansible" generally take 25 minutes (or possibly more, depending what's changed).
 
 NOTE: After the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
 
