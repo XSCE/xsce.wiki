@@ -42,8 +42,8 @@ The ip address of the WAN device will normally be assigned by whatever device ma
 
 Many of us edit /opt/schoolserver/xsce/vars/local_vars.yml so it contains the following 2 lines:
 
-    services_externally_visible: True     (opens ports over WAN/Ethernet for kiwix-serve [3000], KA Lite [8008] and calibre-server [8010] as campuses/SOHO/families often need. See [xs-gen-iptables](https://github.com/XSCE/xsce/blob/release-6.2/roles/network/templates/gateway/xs-gen-iptables) if more ports are needed.)
-    xsce_gateway_enabled: False           (blocks all users connecting via LAN/Wi-Fi from reaching the live Internet, while still permitting them access to all local content)
+* services_externally_visible: True &nbsp; &nbsp; (Opens ports over WAN/Ethernet for kiwix-serve [3000], KA Lite [8008] and calibre-server [8010] as campuses/SOHO/families often need. See [xs-gen-iptables](https://github.com/XSCE/xsce/blob/release-6.2/roles/network/templates/gateway/xs-gen-iptables) if more ports are needed.)
+* xsce_gateway_enabled: False &nbsp; &nbsp; (Blocks all users connecting over LAN/Wi-Fi from reaching the Internet, while still permitting them access to local content)
 
 Note the above will likely be unnecessary starting early/mid-2017, as this is likely to become the default.  In any case, remember to then run "cd /opt/schoolserver/xsce" followed by "./runansible" (takes ~30min to complete on RPi3, done!)
 
