@@ -88,7 +88,7 @@ The above ~10 commands can be automated with the following:
 
 On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
-         curl http://xsce.org/downloads/xsce-release-6.2/rpi/rpi-load.txt | sudo bash
+         curl http://xsce.org/downloads/6.2/rpi/rpi-load.txt | sudo bash
 
 An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
 
