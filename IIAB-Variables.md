@@ -1,1 +1,1 @@
-Coming Soon, possibly derived from https://github.com/XSCE/xsce/blob/master/docs/VARIABLES.rst
+Coming Soon, possibly derived from https://github.com/XSCE/xsce/blob/master/docs/VARIABLES.rst or https://github.com/XSCE/xsce/blob/release-6.1/docs/VARIABLES.rst
