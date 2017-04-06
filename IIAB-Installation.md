@@ -84,13 +84,13 @@ Here is the complete list of the steps required. Some may already be done.
 The above ~10 commands can be automated with the following:
    
          apt-get install -y curl
-         curl http://xsce.org/downloads/xsce-release-6.2/nuc/debian-load.txt | sudo bash
+         curl http://xsce.org/downloads/6.2/minipc/debian-load.txt | sudo bash
 
 On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
          curl http://xsce.org/downloads/6.2/rpi/rpi-load.txt | sudo bash
 
-An experimental http://xsce.org/downloads/xsce-release-6.2/nuc/centos-load.txt is also included for those attempting to install onto CentOS.
+An experimental http://xsce.org/downloads/6.2/minipc/centos-load.txt is also included for those attempting to install onto CentOS.
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
@@ -138,7 +138,7 @@ Instructions for specific platforms follow.  Please also see the README files ac
 
 Raspberry Pi 2 should also work, but is slower, and lacks internal Wi-Fi.
 
-The most recent images (based on Raspian Pixel Lite, or the full Raspbian Pixel including X Windows and desktop apps) can be downloaded from http://xsce.org/downloads/xsce-release-6.2/rpi/.
+The most recent images (based on Raspian Pixel Lite, or the full Raspbian Pixel including X Windows and desktop apps) can be downloaded from http://download.iiab.io/6.2/rpi
 
 There is also a README with instructions.
 
@@ -152,7 +152,7 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support
 
 Note that most Intel NUCs (Next Unit of Computing) shipping since since 2015, including the 5th and 6th generation Intel NUC's, have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this Wi-Fi module is removable! Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
-Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://xsce.org/downloads/xsce-release-6.2/nuc](http://xsce.org/downloads/xsce-release-6.2/nuc).
+Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://download.iiab.io/6.2/minipc](http://download.iiab.io/6.2/minipc).
 
 The image (ending in .img) should be written to a USB stick using the same software as for Raspberry Pi and OLPC XO laptops.
 
@@ -302,7 +302,7 @@ http://OpenStreetMap.org (OSM) is much like Google Maps, but more democratic &md
 
 Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
-Currently in 2017, 16 levels of zoom are possible, from level 0 to 15.  This is about 110GB total, so you may need to [mail order a physical drive](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) from the volunteers at http://unleashkids.org if the levels posted to http://xsce.org/downloads/content are insufficient.
+Currently in 2017, 16 levels of zoom are possible, from level 0 to 15.  This is about 110GB total, so you may need to [mail order a physical drive](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) from the volunteers at http://unleashkids.org if the levels posted to http://download.iiab.io/content are insufficient.
 
 Either way, the following directories and their contents are needed:
 * /library/knowledge/modules/geonames_index
