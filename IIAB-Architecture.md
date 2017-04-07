@@ -23,7 +23,7 @@ By default, most software required by the IIAB/XSCE server is installed during t
 
 ### Detailed Description of Ansible control variables
 
-Legacy documentation exists in https://github.com/XSCE/xsce/blob/master/docs/VARIABLES.rst (equivalent to https://github.com/XSCE/xsce/blob/release-6.2/docs/XSCE-Variables.md) but we hope to move this to Internet-in-the-Box's official new wiki in 2017.
+Please see the [IIAB Variables](https://github.com/XSCE/xsce/wiki/IIAB-Variables) document, for a more comprehensive take than the 2 sections below.
 
 The ./vars/default_vars.yml (typically within /opt/schoolserver/xsce) is the first place to look for variables that might control the install process. But the place to make any changes is in ./vars/local_vars.yml. Any variable assignments you make in local_vars.yml will override values in default_vars.yml
 
