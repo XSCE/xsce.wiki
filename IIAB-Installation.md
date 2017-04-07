@@ -78,8 +78,8 @@ Here is the complete list of the steps required. Some may already be done.
          # The following command will install the correct version of Ansible
          ./scripts/ansible
 
-         # Try to rerun the following step if it fails!
          ./runansible
+         # Try to rerun the above line if it fails!
 ```
 The above ~10 commands can be automated with the following:
    
