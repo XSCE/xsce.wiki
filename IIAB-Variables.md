@@ -28,7 +28,7 @@ After ansible has gathered its facts and loaded the variables files, it starts r
 Role Variables
 ==============
 
-Ansible allows roles to have variables in a var/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants.
+Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants.
 
 Install and Enable
 ==================
@@ -57,10 +57,10 @@ Order of Execution and Precedence
 
 From lowest precedence to highest:
 
+* Load any vars particular to roles
 * Get ansible facts
 * Load default_vars.yml
 * Load local_vars.yml
 * Load config_vars.yml
 * Run local_facts script (part of 1-prep)
 * Run computed_vars.yml (part of 1-prep)
-* Load any vars particular to roles
