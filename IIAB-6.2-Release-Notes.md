@@ -6,14 +6,15 @@ This is the April 2017 release of [Internet-in-a-Box](http://internet-in-a-box.o
 
 Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi computer's Raspbian OS, supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, with long-term support (LTS).
 
-This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS (LTS), and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to its 6-month release cycle and lack of LTS (Long-Term Support).
-
 Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been demonstrated.  Please contact holt @ laptop.org if you'd like to assist.
+
+This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS (LTS), and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to its 6-month release cycle and lack of LTS (Long-Term Support).
 
 ### What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
 * Many [digital security](http://wiki.laptop.org/go/XS_Community_Edition/Security) updates.  We recommend you use a very recent version of Raspbian or Debian as your underlying OS &mdash; or help us to better test on CentOS or Ubuntu Server, if you can!
+* [WordPress](http://wordpress.org) 4.7.3 instead of 4.3.1 for modern blogging and community publishing.
 * [Sugarizer](http://sugarizer.org) bumped from 0.7 to the dramatically improved 0.8, bringing One Laptop per Child's Sugar activities to laptops, tablets and smartphones.  Kids can explore & build immediately after their Internet-in-a-Box is turned on, starting at [http://box/sugarizer](http://box/sugarizer)
 * KA Lite is upgraded to the new [Version 0.17.0](http://ka-lite.readthedocs.io/en/latest/installguide/release_notes.html).
 * [http://box](http://box) works as a universal portal/menu to your Internet-in-a-Box digital library, for most every user and their personal devices.  Consequently training is much simplified going forward, without the need for long-winded URLs like http://schoolserver.lan.  _Note however that [http://box.lan](http://box.lan) or http://172.18.96.1 are sometimes still necessary when using older smartphones and browsers._
@@ -27,7 +28,7 @@ Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been dem
 
 ### Known Issues
 
-* Chrome 56+ (and Chromium 56+) [fail to display most ZIMs](https://github.com/kiwix/tools/issues/1), due to strict JavaScript parsing of JQuery characters at the end of ZIM files.  WORKAROUND: Use the Firefox browser instead, or revert to Chrome/Chromium 55 temporarily.  PROGNOSIS: kiwix-serve improvements should solve this in 2017, thanks to a more recent version of JQuery (3.x instead of 1.x) also handling legacy ZIM files we hope.
-* "POWER OFF Server" button frequently takes ~1.5 minutes in February 2017 (displaying "Deconfiguring network interfaces" for ~80 of those seconds typically, on IIAB RPi3's).  A similar LSB networking issue sometimes happens on boot, also for ~80 seconds.  [These issues](http://lists.laptop.org/pipermail/server-devel/2017-February/008111.html) are likely solvable, as they generally did not happen in January 2017, only a month prior on these very same systems (prior to git and apt-get updates).  Work is ongoing in March/April towards resolving these delays.
+* Chrome 56+ (and Chromium 56+) [fail to display certain ZIMs](https://github.com/kiwix/tools/issues/1), due to strict JavaScript parsing of JQuery characters at the end of ZIM files.  WORKAROUND: Use the Firefox browser instead, or revert to Chrome/Chromium 55 temporarily.  PROGNOSIS: kiwix-serve improvements should solve this in 2017, thanks to a more recent version of JQuery (3.x instead of 1.x) also handling legacy ZIM files we hope.
+* "POWER OFF Server" button frequently takes ~1.5 minutes in February 2017 (displaying "Deconfiguring network interfaces" for ~80 of those seconds typically, on IIAB RPi3's).  A similar LSB networking issue happens on boot, also for ~80 seconds.  [These issues](http://lists.laptop.org/pipermail/server-devel/2017-February/008111.html) are likely solvable, as they generally did not happen in January 2017, only a month prior on these very same systems (prior to git and apt-get updates).  Work is ongoing in March/April towards resolving these delays.
 * "POWER OFF Server" button within [http://box/admin](http://box/admin) is visible but not clickable from an iPhone 5.  It works fine from an iPhone 6.
 * On Raspberry Pi, when in "LAN Controller" mode (no internet connection), the Ethernet adapter does not pass data reliably (Wi-Fi however appears reliable).
