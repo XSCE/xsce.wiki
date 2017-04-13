@@ -1,10 +1,10 @@
 ### _**DRAFT**_
 
-This is the April 2017 release of [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and those building community digital libraries **Without Internet**.  We've recently merged with One Laptop Per Child's [School Server Community Edition](http://schoolserver.org) ([XSCE](http://xsce.org)), so please check back soon when our new web site is launched very shortly, alongside our brand-new community forums: http://IIAB.io
+This is the April 2017 release of [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) which is used in schools/libraries/clinics worldwide, to bring Wikipedia, OpenStreetMap and the best open learning jewels to kids and all building community digital libraries **Without Internet**.  We've recently merged with One Laptop Per Child's [School Server Community Edition](http://schoolserver.org) ([XSCE](http://xsce.org)), so please check back soon when our new web site is launched, alongside our new community forums: http://IIAB.io
 
 ### What's New?
 
-Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi 2 and 3 computers' mainstream OS (Raspbian) supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, with long-term support (LTS).
+Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi computer's Raspbian OS, supported by the Raspberry Pi Foundation.  Raspbian is built upon Debian GNU/Linux, the granddaddy of community Linux distros, often preferred in commercial hosting environments for its stability, with long-term support (LTS).
 
 This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS (LTS), and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to its 6-month release cycle and lack of LTS (Long-Term Support).
 
