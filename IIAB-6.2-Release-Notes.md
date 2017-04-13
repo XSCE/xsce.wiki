@@ -8,7 +8,7 @@ Internet-in-a-Box 6.2 (IIAB/XSCE) now runs on the $35 Raspberry Pi computer's Ra
 
 Preliminary/experimental support for Ubuntu Server 16.04.2 LTS has also been demonstrated.  Please contact holt @ laptop.org if you'd like to assist.
 
-This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS (LTS), and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora OS's being end-of-lifed within a year typically, with corollary support headaches due to its 6-month release cycle and lack of LTS (Long-Term Support).
+This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Hat-supported CentOS (LTS), and ongoing support for OLPC's XO laptops (Fedora 18).  Support will largely end for Fedora, other than on XO laptops, due to Fedora being end-of-lifed within a year typically, with corollary support headaches due to its 6-month release cycle and lack of LTS (Long-Term Support).
 
 ### What's Upgraded?
 
