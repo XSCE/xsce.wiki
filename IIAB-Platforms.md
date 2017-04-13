@@ -21,15 +21,15 @@ In practice, IIAB/XSCE has been tested on the platforms and configurations below
 
 #### Intel NUC and Gigabyte BRIX
 
-Mini PC's are typically configured with 4 to 8 GB RAM and 500 GB to 1TB of internal hard disk. Most models have a minimum of four USB ports and some have an internal Wi-Fi adapter.
+Mini PC's also include MSI and Zotac etc, typically configured with 4 to 8 GB RAM and a 1TB of internal hard disk, or 200+ GB SSD. Most models have a minimum of four USB ports and some have an internal Wi-Fi adapter.
 
-- Installs with CentOS 7.3 and Debian 8.7 (Debian testing is more thorough as of mid-February 2017)
+- Installs with CentOS 7.3 and Debian 8.7 (Debian testing is more thorough as of April 2017)
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
 OLPC laptop with an SD card of 32, 64, or 128 GB and a subset of the content found on machines with more storage or with an external hard drive.
 
-- Only Fedora 18 available.
+- Only Fedora 18 has been tested, arising from OLPC OS
 
 #### Raspberry Pi 2 and 3
 
@@ -39,7 +39,7 @@ OLPC laptop with an SD card of 32, 64, or 128 GB and a subset of the content fou
 
 #### VirtualBox VM
 
-Virtual machines with varying configurations, especially CentOS 7, often used for testing or proof of concept.
+Virtual machines with varying configurations, especially Debian and CentOS 7, are often used for testing or proof of concept.
 
 #### Other Recent Intel/AMD Computers
 
