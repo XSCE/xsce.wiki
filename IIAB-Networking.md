@@ -22,21 +22,21 @@ The ip address of the WAN device will normally be assigned by whatever device ma
 
 ### List of open ports / services
 
-|Protocol  | Port                      |Service                            |
-|:--------:|:-------------------------:|-----------------------------------|
-| TCP      | 22                        | sshd                              |
-| TCP      | 80                        | web server                        |
-| TCP      | 631                       | CUPS (printing)                   |
-| TCP      | 873                       | xinetd (xs-rsync, for legacy XOs) |
-| TCP      | 3000                      | kiwix-serve                       |
-| TCP      | 3128                      | squid / dansguardian              |
-| TCP      | 3130                      | squid                             |
-| TCP      | 4369,47893,5280,5222,5223 | ejabberd-xs                       |
-| TCP      | 8008                      | kalite-serve                      |
-| TCP      | 8010                      | calibre-server                    | 
-| TCP      | 8080                      | idmgr (for legacy XOs)            |
-| TCP      | 8089                      | sugarizer                         |
-| TCP      | 27018                     | mongodb                           |
+|Protocol  | Port                      |Service                                   |
+|:--------:|:-------------------------:|------------------------------------------|
+| TCP      | 22                        | sshd                                     |
+| TCP      | 80                        | web server                               |
+| TCP      | 631                       | CUPS (printing)                          |
+| TCP      | 873                       | xinetd (xs-rsync, for legacy XOs)        |
+| TCP      | 3000                      | kiwix-serve                              |
+| TCP      | 3128                      | squid / dansguardian                     |
+| TCP      | 3130                      | squid                                    |
+| TCP      | 4369,47893,5280,5222,5223 | ejabberd-xs                              |
+| TCP      | 8008                      | kalite-serve                             |
+| TCP      | 8010                      | calibre-server (to avoid 8080 conflicts) |
+| TCP      | 8080                      | idmgr (for legacy XOs) OR calibre-server |
+| TCP      | 8089                      | sugarizer                                |
+| TCP      | 27018                     | mongodb                                  |
 
 ### Common Customizations
 
