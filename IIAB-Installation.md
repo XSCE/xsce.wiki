@@ -312,7 +312,7 @@ Implementers can reduce OSM's storage needs by eliminating high-zoom levels with
 
 Example 1: [newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server.
 
-Example 2: osm12.tar.gz in http://download.iiab.io/content includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
+Example 2: osm12.tar.gz from http://download.iiab.io/content includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
 
 As you can see, each increasing zoom level requires exponentially ever larger amounts of storage!
 
