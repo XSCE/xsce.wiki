@@ -84,13 +84,13 @@ Here is the complete list of the steps required. Some may already be done.
 The above ~10 commands can be automated with the following:
    
          apt-get install -y curl
-         curl http://xsce.org/downloads/6.2/minipc/debian-load.txt | sudo bash
+         curl http://xsce.org/downloads/6.2/x86/debian-load.txt | sudo bash
 
 On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
          curl http://xsce.org/downloads/6.2/rpi/rpi-load.txt | sudo bash
 
-An experimental http://xsce.org/downloads/6.2/minipc/centos-load.txt is also included for those attempting to install onto CentOS.
+An experimental http://xsce.org/downloads/6.2/x86/centos-load.txt is also included for those attempting to install onto CentOS.
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
@@ -152,7 +152,7 @@ Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support
 
 Note that most Intel NUCs (Next Unit of Computing) shipping since since 2015, including the 5th and 6th generation Intel NUC's, have a soldered-in Wi-Fi chip limited to 12 clients maximum. Its competitor the Gigabyte BRIX suffers from the same limitation out of the box (factory units arrive with an Intel Wi-Fi module) but thankfully this Wi-Fi module is removable! Specifically, the Gigabyte BRIX's Wi-Fi socket has been tested to accept less-constrained Wi-Fi cards, such as Atheros modules available for less than $10.
 
-Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://download.iiab.io/6.2/minipc](http://download.iiab.io/6.2/minipc).
+Consider a pre-built image that installs via Clonezilla when booted on the target machine, downloadable from [http://download.iiab.io/6.2/x86](http://download.iiab.io/6.2/x86).
 
 The image (ending in .img) should be written to a USB stick using the same software as for Raspberry Pi and OLPC XO laptops.
 
@@ -312,7 +312,7 @@ Implementers can reduce OSM's storage needs by eliminating high-zoom levels with
 
 Example 1: [newer install images](http://tinyurl.com/iiabimages) include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server.
 
-Example 2: http://xsce.org/downloads/content/osm12.tar.gz includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
+Example 2: osm12.tar.gz in http://download.iiab.io/content includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
 
 As you can see, each increasing zoom level requires exponentially ever larger amounts of storage!
 
