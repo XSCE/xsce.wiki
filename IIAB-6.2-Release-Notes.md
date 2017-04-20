@@ -11,6 +11,7 @@ This reorganization of the IIAB/XSCE codebase builds upon our legacy with Red Ha
 ### What's Upgraded?
 
 * Emphasizing our new name, as we transition from XSCE to IIAB (Internet-in-a-Box!)
+* Tested install images are consolidating on a much cleaner download site: http://download.iiab.io
 * Many [digital security](http://wiki.laptop.org/go/XS_Community_Edition/Security) updates.  We recommend you use a very recent version of Raspbian or Debian as your underlying OS &mdash; or help us to better test on CentOS or Ubuntu Server, if you can!
 * [WordPress](http://wordpress.org) 4.7.3 instead of 4.3.1 for modern blogging and community publishing.
 * [Moodle](http://moodle.org) 3.1.5 with LTS support (security fixes) offered by Moodle until 2019-5-13.
