@@ -84,13 +84,13 @@ Here is the complete list of the steps required. Some may already be done.
 The above ~10 commands can be automated with the following:
    
          apt-get install -y curl
-         curl http://xsce.org/downloads/6.2/x86/debian-load.txt | sudo bash
+         curl http://download.iiab.io/6.2/x86/debian-load.txt | sudo bash
 
 On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
-         curl http://xsce.org/downloads/6.2/rpi/rpi-load.txt | sudo bash
+         curl http://download.iiab.io/6.2/rpi/rpi-load.txt | sudo bash
 
-An experimental http://xsce.org/downloads/6.2/x86/centos-load.txt is also included for those attempting to install onto CentOS.
+An experimental http://download.iiab.io/downloads/6.2/x86/centos-load.txt is also included for those attempting to install onto CentOS.
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
