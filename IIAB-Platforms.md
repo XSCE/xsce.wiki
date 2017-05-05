@@ -59,7 +59,7 @@ Please note that installers for Fedora often put the remaining disk space into /
 
 ## Network Adapters
 
-Each of the above devices may have one or more network adapters.  These may be internal Ethernet, internal or external Wi-Fi, or Ethernet dongles.  The role the server is able to play in the [network](https://github.com/XSCE/xsce/wiki/IIAB-Networking) will depend on what adapters and connections it has.
+Each of the above devices may have one or more network adapters.  These may be internal Ethernet, internal or external Wi-Fi, or Ethernet dongles.  The role the server is able to play in the [network](https://github.com/xsce/xsce/wiki/IIAB-Networking) will depend on what adapters and connections it has.
 
 #### Sample Gateway Configurations
 
