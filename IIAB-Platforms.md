@@ -11,7 +11,7 @@ Our [FAQ](http://schoolserver.org/FAQ) documents [OS implementation trends](http
 * Fedora 18 32-bit on XO laptops
 * Ubuntu Server 16.04.2 LTS (experimental, [contact us](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_are_the_best_places_for_community_support.3F))
 
-You should start with a **minimal** install of your chosen OS and read the [partition scheme](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) below.
+You should start with a **minimal** install of your chosen OS and read the [partition scheme](https://github.com/xsce/xsce/wiki/IIAB-Platforms#disk-partitioning) below.
 
 ## Hardware Platforms
 
