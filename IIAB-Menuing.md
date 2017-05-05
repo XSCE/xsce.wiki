@@ -20,7 +20,7 @@ The menu is determined by an array at the top of index.html, which is expected t
 
 Bonus: if users prefer http://box.lan, http://172.18.96.1 or [http://hogwarts](http://hogwarts) (or any other base URL that works, as your network topology evolves) then important ports like kiwix-serve's 3000 and KA Lite's 8008 continue to work, as they are updated live by JavaScript inside the HTML, e.g. to [http://hogwarts:3000](http://hogwarts:3000) and [http://hogwarts:8008](http://hogwarts:8008)
 
-The source for the menuing system is in a git repo named [iiab-menu](https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)), which must be cloned to /opt/iiab-menu (most [downloadable images](http://xsce.org/downloads) have this already done). That repo contains a script **cp-menus** to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home/index.html if you are using the /home home page redirect selection.
+The source for the menuing system is in a git repo named [iiab-menu](https://github.com/tim-moody/iiab-menu) (in future at [github.com/iiab/iiab-menu](https://github.com/iiab/iiab-menu)), which must be cloned to /opt/iiab-menu (most [downloadable images](http://download.iiab.io) have this already done). That repo contains a script **cp-menus** to install the requisite files and dependencies. There are several sample menus that can be copied as is to /library/www/html/home/index.html if you are using the /home home page redirect selection.
 
 ## Menu Definitions
 
