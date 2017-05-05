@@ -31,7 +31,7 @@ Setting up a working IIAB/XSCE server requires actions grouped into roughly thre
 
 ## Expert Mode
 
-This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. **If you are an expert, at least read about [PARTITIONING](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) as so many miss this part.**  Reading about [networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) will probably come in handy as well.
+This is for people who already know how to do everything in these instructions and enjoy doing them multiple times by missing the nuances that make this install different from things they have done before. **If you are an expert, at least read about [PARTITIONING](https://github.com/xsce/xsce/wiki/IIAB-Platforms#disk-partitioning) as so many miss this part.**  Reading about [networking](https://github.com/xsce/xsce/wiki/IIAB-Networking) will probably come in handy as well.
 
 ## Install the Software
 
@@ -53,11 +53,11 @@ be files available for every platform and every configuration and the files may 
 Here is the complete list of the steps required. Some may already be done.
 
    1. Assemble your hardware with your chosen amount of [RAM, storage, and network devices](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_hardware_should_I_use.3F).
-      See [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/XSCE/xsce/wiki/IIAB-Networking) overview.
+      See [IIAB Platforms](https://github.com/xsce/xsce/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/xsce/xsce/wiki/IIAB-Networking) overview.
 
       **Please note that LVM partitioning will not work. You need to use the Standard partitioning scheme.** (See above reference!)
 
-   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the [Raspbian OS](https://www.raspberrypi.org/downloads/raspbian/) (Pixel or Lite non-graphical version) onto a microSD for a Raspberry Pi 3. If installing onto XO laptops, use OLPC's latest OS (based on Fedora 18). See more at [IIAB Platforms](https://github.com/XSCE/xsce/wiki/IIAB-Platforms) and in our [FAQ](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F). _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
+   1. Install the OS (e.g. Debian 8.7+) using a **minimal** install (check the box to include ssh, but **uncheck** the boxes for Apache and everything else). Or, install the [Raspbian OS](https://www.raspberrypi.org/downloads/raspbian/) (Pixel or Lite non-graphical version) onto a microSD for a Raspberry Pi 3. If installing onto XO laptops, use OLPC's latest OS (based on Fedora 18). See more at [IIAB Platforms](https://github.com/xsce/xsce/wiki/IIAB-Platforms) and in our [FAQ](http://wiki.laptop.org/go/XS_Community_Edition/FAQ#What_OS_should_I_use.3F). _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
    1. Log into the machine locally or via ssh.  Escalate to root using "sudo su -" or similar.
    1. Verify your internet connection by typing:
 
@@ -181,7 +181,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
          cd /opt
          mkdir -p schoolserver
          cd schoolserver
-         git clone --branch release-6.2 --depth 1 https://github.com/XSCE/xsce
+         git clone --branch release-6.2 --depth 1 https://github.com/xsce/xsce
          cd xsce
 
 * Verify all the network interfaces are visible and have the correct interface label:
@@ -226,7 +226,7 @@ At this point you are ready to proceed to [Add Content](#add-content).
 
 ### Supported Network Modes
 
-Operator can select one of [three modes of operation](https://github.com/XSCE/xsce/wiki/IIAB-Networking):
+Operator can select one of [three modes of operation](https://github.com/xsce/xsce/wiki/IIAB-Networking):
 
    * **Appliance** - No firewall, no dhpcd, no DNS, just a contributor to an already existing network.
    * **Gateway** - Does dhcpd (IP addresses), name lookup (DNS), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn (DansGuardian), and site "whitelists" if wanted.
