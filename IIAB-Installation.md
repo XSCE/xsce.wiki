@@ -90,7 +90,7 @@ On the Raspberry Pi, curl and git are already included within the Raspbian OS, s
 
          curl http://download.iiab.io/6.2/rpi/rpi-load.txt | sudo bash
 
-Similarly, if you want to help with testing Internet-in-a-Box 6.3: (write to bugs @ iiab.io if you find bugs!)
+Similarly, if you want to try the master branch of Internet-in-a-Box 6.3 to help with testing: (write to bugs @ iiab.io if you find bugs!)
 
          curl http://download.iiab.io/6.3/rpi/load-master.txt | sudo bash
 
