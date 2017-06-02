@@ -88,7 +88,7 @@ The above ~10 commands can be automated with the following:
 
 On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
 
-         curl http://download.iiab.io/6.2/rpi/rpi-load.txt | sudo bash
+         curl http://download.iiab.io/6.2/rpi/load.txt | sudo bash
 
 If you want the very latest (also on Raspbian) and are willing to try the master branch of Internet-in-a-Box 6.3 to help with testing: (write to bugs @ iiab.io if you find bugs!)
 
