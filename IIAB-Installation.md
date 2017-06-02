@@ -90,7 +90,7 @@ On the Raspberry Pi, curl and git are already included within the Raspbian OS, s
 
          curl http://download.iiab.io/6.2/rpi/rpi-load.txt | sudo bash
 
-A similar (but experimental) recipe http://download.iiab.io/6.2/x86/centos-load.txt is also posted for those attempting to install onto CentOS.
+Similar (but experimental) recipes http://download.iiab.io/6.3/rpi/rpi-load-master.txt (for testing IIAB 6.3 master) and http://download.iiab.io/6.2/x86/centos-load.txt (for testing CentOS) are also posted.
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
