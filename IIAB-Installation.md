@@ -78,6 +78,8 @@ Here is the complete list of the steps required. Some may already be done.
          # The following command will install the correct version of Ansible
          ./scripts/ansible
 
+         # Read http://wiki.laptop.org/go/XS_Community_Edition/local_vars.yml before running the last/slow step!
+
          ./runansible
          # Try to rerun the above line if it fails!
 ```
