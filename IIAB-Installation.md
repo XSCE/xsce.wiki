@@ -100,15 +100,17 @@ On the Raspberry Pi, curl and git are already included within the Raspbian OS, s
 
          curl http://download.iiab.io/6.2/rpi/load.txt | sudo bash
 
-If you want the very latest (also on Raspbian) and are willing to try the master branch of Internet-in-a-Box 6.3 to help with testing: (write to bugs @ iiab.io if you find bugs!)
+_If you want the very latest (master branch of Internet-in-a-Box) on Raspbian, and are willing to help with testing, then run:_
 
          curl http://download.iiab.io/6.3/rpi/load-master.txt | sudo bash
 
-Similarly, if you want to help test CentOS, consider this experimental recipe: http://download.iiab.io/6.2/x86/centos-load.txt
+_Write to bugs @ iiab.io if you find bugs, Thanks!!_
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
-NOTE: After the above "curl <url>" commands, a reboot seems to be necessary before IIAB/XSCE becomes functional. Browse the above URLs to inspect the automated steps of the installation process.
+Similarly, if you want to help test CentOS, consider this experimental recipe: http://download.iiab.io/6.2/x86/centos-load.txt
+
+NOTE: After the above "curl <url>" commands, a reboot is generally necessary before IIAB/XSCE becomes fully functional, e.g. to put host name change into effect, etc.  In All Cases: browse the above URLs to inspect and learn from the automated steps of the installation process!
 
 **Please note that if you need to reinstall and it has been some time since you cloned IIAB/XSCE you should do the following:**
 
