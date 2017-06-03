@@ -91,12 +91,12 @@ Here is the complete list of the steps required. Some may already be done.
          ./runansible
          # Try to rerun the above line if it fails!
 ```
-A basic version of the above ~10 commands can be automated as follows:
+For Debian, a basic version of the above ~10 commands can be automated as follows:
 
          apt-get install -y curl
          curl http://download.iiab.io/6.2/x86/debian-load.txt | sudo bash
 
-On the Raspberry Pi, curl and git are already included within the Raspbian OS, so you can run:
+On the Raspberry Pi, curl and git are already included within the Raspbian OS, so run:
 
          curl http://download.iiab.io/6.2/rpi/load.txt | sudo bash
 
