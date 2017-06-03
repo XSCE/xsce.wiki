@@ -78,13 +78,21 @@ Here is the complete list of the steps required. Some may already be done.
          # The following command will install the correct version of Ansible
          ./scripts/ansible
 
-         # Read http://wiki.laptop.org/go/XS_Community_Edition/local_vars.yml before running the last/slow step!
+         cd /opt/schoolserver/iiab/vars
+         wget http://download.iiab.io/6.3/rpi/local_vars.yml
+         # Above line assumes a virgin RPi system (wget will NOT overwrite existing files)
+
+         # In general please examine local_vars.yml carefully (and modify as nec)
+         # before running Ansible (below, which takes ~2.5 hours the first time!)
+
+         # NOTE: you can change many/most settings after install too, using the
+         # Admin Console (http://box/admin) as documented at: http://FAQ.IIAB.IO
 
          ./runansible
          # Try to rerun the above line if it fails!
 ```
-The above ~10 commands can be automated with the following:
-   
+A basic version of the above ~10 commands can be automated as follows:
+
          apt-get install -y curl
          curl http://download.iiab.io/6.2/x86/debian-load.txt | sudo bash
 
@@ -96,7 +104,7 @@ If you want the very latest (also on Raspbian) and are willing to try the master
 
          curl http://download.iiab.io/6.3/rpi/load-master.txt | sudo bash
 
-Similarly, if you want to help test CentOS, consider the very experimental recipe: http://download.iiab.io/6.2/x86/centos-load.txt
+Similarly, if you want to help test CentOS, consider this experimental recipe: http://download.iiab.io/6.2/x86/centos-load.txt
 
 Beware "./runansible" takes about 2.5 hours to complete on a RPi3, the 1st time you run it. Subsequent runs (via Admin Console -> Configure -> Install Configured Options) generally take ~25 minutes.
 
