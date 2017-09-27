@@ -1,3 +1,9 @@
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Menuing](https://github.com/iiab/iiab/wiki/IIAB-Menuing)
+
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
+
 # Internet-in-a-Box (IIAB/XSCE) Menuing
 
 ## Overview
