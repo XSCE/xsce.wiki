@@ -1,6 +1,6 @@
 # SEE THE NEW https://github.com/iiab/iiab/wiki
 
-# THANKS! EVERYTHING BELOW IS DEPRECATED
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
 
 <br><br><br>
 
