@@ -1,3 +1,9 @@
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms)
+
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
+
 # Internet-in-a-Box (IIAB/XSCE) Platforms
 
 ## Operating Systems
