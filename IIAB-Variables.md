@@ -1,3 +1,9 @@
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Variables](https://github.com/iiab/iiab/wiki/IIAB-Variables)
+
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
+
 Configuration Variables
 =======================
 
