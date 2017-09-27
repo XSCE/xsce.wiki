@@ -1,6 +1,8 @@
 # SEE THE NEW https://github.com/iiab/iiab/wiki
 
-# EVERYTHING BELOW IS DEPRECATED, THANKS!
+# THANKS! EVERYTHING BELOW IS DEPRECATED
+
+<br><br><br>
 
 ## Welcome to the Internet-in-a-Box (IIAB/XSCE) Wiki!
 
