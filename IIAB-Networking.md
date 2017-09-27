@@ -1,3 +1,9 @@
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking)
+
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
+
 # Internet-in-a-Box (IIAB/XSCE) Networking
 
 IIAB/XSCE has [three possible modes of operation](https://github.com/xsce/xsce/wiki/IIAB-Installation#supported-network-modes):
