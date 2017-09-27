@@ -1,6 +1,8 @@
-# SEE THE NEW<br>https://github.com/iiab/iiab/wiki/IIAB-Architecture
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture)
 
-# EVERYTHING BELOW IS DEPRECATED, THANKS!
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
 
 # Internet-in-a-Box (IIAB/XSCE) Architecture
 
