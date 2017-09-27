@@ -1,4 +1,4 @@
-# PLEASE SEE THE NEW https://github.com/iiab/iiab/wiki
+# SEE THE NEW https://github.com/iiab/iiab/wiki
 
 # EVERYTHING BELOW IS DEPRECATED, THANKS!
 
