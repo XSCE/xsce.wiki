@@ -1,3 +1,9 @@
+# SEE THE NEW<br>[github.com/iiab/iiab/wiki/IIAB-Installation](https://github.com/iiab/iiab/wiki/IIAB-Installation)
+
+# THANKS! EVERYTHING BELOW IS DEPRECATED.
+
+<br><br><br>
+
 # Installing Internet-in-a-Box (IIAB/XSCE)
 
 ## Quick Links
