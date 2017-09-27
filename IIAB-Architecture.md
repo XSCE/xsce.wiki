@@ -1,3 +1,7 @@
+# SEE THE NEW https://github.com/iiab/iiab/wiki/IIAB-Architecture
+
+# EVERYTHING BELOW IS DEPRECATED, THANKS!
+
 # Internet-in-a-Box (IIAB/XSCE) Architecture
 
 ## Anatomy 101: Critical Server Internals & Configuration Overview
